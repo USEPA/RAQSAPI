@@ -289,51 +289,6 @@ checkaqsparams <- function(...) {
 }
 
 
-#' @title format.terms.for.api
-#' @description A helper function that accepts a named list of
-#'                 parameters and returns a string vector of
-#'                 delimiter separated variables for use in
-#'                 sending parameters to AQS RESTFUL API calls,
-#'                 All NA and NULL values will be removed. This
-#'                 function is not intended for use by end users.
-#' @param x a named list of variables, all values will be coerced to
-#'          strings.
-#' @inheritParams RAQSAPI_parameters delimiter
-#' @return a string that is properly formatted for use in AQS RESTFUL API
-#'            calls.
-#' @importFrom magrittr %>%
-#' @importFrom purrr map_chr
-#' @importFrom stringr str_c
-#' @keywords internal
-#' @noRd
-format_variables_for_api <- function(x, delimiter = "&") {
-  if (length(x) == 0) {
-    return("")
-  }
-  # first check for NULLs, if found remove them
-
-  x[vapply(x, is.null, FUN.VALUE = NA)] <- NULL
-  # don't forget to remove NAs
-  x[vapply(x, is.na, FUN.VALUE = NA)] <- NULL
-  x <- purrr::map_chr(x, as.character)
-  # Filter out zero-length values before building the query string
-  # This prevents empty parameters like "email=" from being included
-  x <- x[nzchar(x)]
-
-  if (length(x) == 0) {
-    return("")
-  }
-
-  stringr::str_c(
-    names(x),
-    "=",
-    x,
-    collapse = delimiter
-  ) %>%
-    return()
-}
-
-
 #' @title format_multiple_params_for_api
 #' @backref R/RAQSAPI/listfunctions.R
 #' @description A helper function that accepts a list of parameters
@@ -341,9 +296,7 @@ format_variables_for_api <- function(x, delimiter = "&") {
 #'                 for use in sending parameters to AQS RESTFUL API calls, All
 #'                 NA and NULL values will be removed. This function is not
 #'                 intended for use by end users and is specifically designed
-#'                 for use with API code with multiple pollution codes for other
-#'                 use cases use the generic form of this function use the
-#'                 helper function @seealso format_variables_for_api.
+#'                 for use with API code with multiple pollution codes.
 #' @param x a named list of variables, all values will be coerced to
 #'          strings.
 #' @inheritParams RAQSAPI_parameters
@@ -429,11 +382,11 @@ RAQSAPI_error_msg <- function(AQSresponse) {
 #' @importFrom magrittr %>% %<>%
 #' @importFrom dplyr mutate arrange
 #' @importFrom lubridate ymd_hm
-#' @importFrom glue glue
+#' @importFrom glue glue glue_safe
 #' @importFrom tibble tibble
 #' @importFrom rlang caller_call abort
 #' @importFrom httr2 request req_user_agent req_url_path_append resp_body_json req_perform
-#' @importFrom httr2 req_error req_verbose req_options req_retry req_throttle
+#' @importFrom httr2 req_error req_verbose req_options req_retry req_throttle req_url_query
 #' @return a AQS_DATAMART_APIv2 S3 object that is the return value from the
 #'            AQS API. A AQS_DATAMART_APIv2 is a 2 item named list in which the
 #'            first item ($Header) is a tibble of header information from the
@@ -454,25 +407,15 @@ aqs <- function(service, filter = NULL, user = NA, user_key = NA, variables = NU
           please refer to '?aqs_credentials()' for useage infomation \n"
     )
   }
-
+  #convert NA values in variables list into NULL (mostly for cedate, cbdate and duration parameters)
+  variables[which(is.na(variables))] = NULL
   # AQS DataMart API does not accept headers so user_agent not working
   # user_agent <- glue('User:{user} via
   # RAQSAPI-{packageVersion('RAQSAPI')} library for R')
-  AQSpath <- glue::glue("https://{AQS_domain}/data/api/{service}/{filter}?") %>%
-    glue::glue(
-      format_variables_for_api(
-        c(
-          list(
-            email = I(user),
-            key = user_key
-          ),
-          variables
-        )
-      )
-    )
-
-  AQSrequest <- AQSpath %>%
-    httr2::request() %>%
+  AQSrequest <- glue::glue_safe("https://{AQS_domain}/data/api/{service}/{filter}?") %>%
+    request() %>%
+    req_url_query(!!!list(email = I(user), key = user_key)) %>%
+    req_url_query(!!!variables) %>%
     # Please refer to the section Request Limits and Terms of Service at https://aqs.epa.gov/aqsweb/documents/data_api.html
     # for more information regarding how RAQSAPI handles throttleing and retries.
     httr2::req_throttle(capacity = 10, fill_time_s = 60, realm = "RAQSAPI") %>%
@@ -485,7 +428,7 @@ aqs <- function(service, filter = NULL, user = NA, user_key = NA, variables = NU
 
   if (httr2::resp_is_error(AQSresponse)) {
     message(
-      glue::glue(
+      glue::glue_safe(
         "RAQSAPI experienced an error with in aqs function from
                    {rlang::caller_call(n=2)} /n
                    url: {AQSpath}"

@@ -51,7 +51,7 @@ Useful links:
 Authors:
 \itemize{
   \item Clinton Mccrowey \email{mccrowey.clinton@epa.gov} (\href{https://orcid.org/0009-0001-1802-1518}{ORCID}) (employer: United States Environmental Protection Agency, Region 3)
-  \item United States Environmental Protection Agency (\href{https://ror.org/03tns0030}{ROR}) (https://www.epa.gov) [copyright holder, contributor, data contributor, funder, reviewer]
+  \item United States Environmental Protection Agency (ROR: 03tns0030, \verb{https://ror.org/03tns0030}) (https://www.epa.gov) [copyright holder, contributor, data contributor, funder, reviewer]
 }
 
 Other contributors:
@@ -68,10 +68,10 @@ Other contributors:
   \item Neptune and Company (https://www.neptuneinc.org/) [contractor, reviewer]
   \item Edward Andrews \email{edwards.andrews@wv.gov} (employer: West Virginia Department of Environmental Protection) [reviewer, contributor]
   \item Maria Morresi \email{Morresi.Maria@epa.gov} (employer: ASRC Federal Analytical Service) [contractor, reviewer]
-  \item ASRC Federal Analytical Service (\href{https://ror.org/02fnwes63}{ROR}) (https://www.asrcfederal.com/) [reviewer]
+  \item ASRC Federal Analytical Service (ROR: 02fnwes63, \verb{https://ror.org/02fnwes63}) (https://www.asrcfederal.com/) [reviewer]
   \item Milan Malfait \email{milan.malfait94@gmail.com} (\href{https://orcid.org/0000-0001-9144-3701}{ORCID}) [reviewer]
   \item Rainer M Krug \email{Rainer@krugs.de} \email{Rainer.Krug@sib.swiss} [reviewer]
-  \item SIB Swiss Institute of Bioinformatics (\href{https://ror.org/002n09z45}{ROR}) (https://www.sib.swiss) [reviewer]
+  \item SIB Swiss Institute of Bioinformatics (ROR: 002n09z45, \verb{https://ror.org/002n09z45}) (https://www.sib.swiss) [reviewer]
   \item Mark Padgham \email{mark.padgham@email.com} (\href{https://orcid.org/0000-0003-2172-5265}{ORCID}) [reviewer]
 }
 

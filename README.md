@@ -41,7 +41,7 @@ status](https://www.r-pkg.org/badges/version/RAQSAPI)](https://CRAN.R-project.or
 downloads](https://cranlogs.r-pkg.org/badges/RAQSAPI)](https://cran.r-project.org/package=RAQSAPI)
 [![lifecycle](https://img.shields.io/badge/lifecycle-maturing-blue.svg)](https://lifecycle.r-lib.org/articles/stages.html)
 [![license](https://img.shields.io/badge/license-MIT-green)](https://choosealicense.com/licenses/mit/)
-[![Last-changedate](https://img.shields.io/badge/last%20change-%202026--10--21-yellowgreen.svg)](/commits/master)
+[![Last-changedate](https://img.shields.io/badge/last%20change-%202026--12--29-yellowgreen.svg)](/commits/master)
 [![pkgcheck](https://github.com/USEpa/RAQSAPI/workflows/pkgcheck/badge.svg)](https://github.com/USEpa/\%20/RAQSAPI/.github/workflows/pkgcheck.yaml)
 [![Status at rOpenSci Software Peer
 Review](https://badges.ropensci.org/744_status.svg)](https://github.com/ropensci/software-review/issues/744)
@@ -257,7 +257,7 @@ for an in depth explanation on using the `keyring` package.
 ## RAQSAPI usage demonstration
 
 Here is a short usage demonstration of RAQSAPI: \[1\] FALSE \[1\]
-“/workspaces/RAQSAPI/vignettes/includes”
+“D:/R/RAQSAPI/vignettes/includes”
 <img src="../../man/figures/RAQSAPI-demo.gif" alt="A short animated gif that demonstrates how to use RAQSAPI"  />
 
 RAQSAPI functions are named according to the service and filter
@@ -362,7 +362,7 @@ those sources without them RAQSAPI would not be possible.
 - R package `formatR`<sup>12</sup> was used to form code in this
   repository
 - R package `testthat`<sup>13</sup> is used for unit testing
-- unit tests are mocked using R package `httptest2`<sup>14</sup>
+- unit tests are mocked using R package `vcr`<sup>14</sup>
 - Additional code formatting was accomplished using Air
   formatter<sup>15</sup>
 - codemeta.json file was generated using R package
@@ -509,12 +509,12 @@ R Journal* **2011**, *3*, 5–10.</span>
 
 </div>
 
-<div id="ref-package:httptest2" class="csl-entry">
+<div id="ref-package:vcr" class="csl-entry">
 
 <span class="csl-left-margin">(14)
-</span><span class="csl-right-inline">Richardson, N. *Httptest2: Test
-Helpers for Httr2*; 2025.
-<https://doi.org/10.32614/CRAN.package.httptest2></span>
+</span><span class="csl-right-inline">Chamberlain, S.; Wolen, A.;
+Salmon, M.; Possenriede, D.; Wickham, H. *Vcr: Record ’HTTP’ Calls to
+Disk*; 2025. <https://doi.org/10.32614/CRAN.package.vcr></span>
 
 </div>
 

@@ -259,7 +259,7 @@ references:
   - family-names: Hester
     given-names: Jim
     email: james.f.hester@gmail.com
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.covr
 - type: software
   title: 'devtools: Tools to Make Developing R Packages Easier'
@@ -325,18 +325,6 @@ references:
     orcid: https://orcid.org/0000-0002-5756-0223
   year: '2026'
   doi: 10.32614/CRAN.package.goodpractice
-- type: software
-  title: 'httptest2: Test Helpers for ''httr2'''
-  notes: Suggests
-  url: https://enpiar.com/httptest2/
-  repository: https://CRAN.R-project.org/package=httptest2
-  authors:
-  - family-names: Richardson
-    given-names: Neal
-    email: neal.p.richardson@gmail.com
-    orcid: https://orcid.org/0009-0002-7992-3520
-  year: '2025'
-  doi: 10.32614/CRAN.package.httptest2
 - type: software
   title: 'keyring: Access the System Credential Store from R'
   notes: Suggests
@@ -487,4 +475,28 @@ references:
     orcid: https://orcid.org/0000-0002-7840-692X
   year: '2026'
   doi: 10.32614/CRAN.package.usethis
+- type: software
+  title: 'vcr: Record ''HTTP'' Calls to Disk'
+  notes: Suggests
+  url: https://github.com/ropensci/vcr/
+  repository: https://CRAN.R-project.org/package=vcr
+  authors:
+  - family-names: Chamberlain
+    given-names: Scott
+    email: myrmecocystus@gmail.com
+    orcid: https://orcid.org/0000-0003-1444-9135
+  - family-names: Wolen
+    given-names: Aaron
+    orcid: https://orcid.org/0000-0003-2542-2202
+  - family-names: Salmon
+    given-names: Maëlle
+    orcid: https://orcid.org/0000-0002-2815-0399
+  - family-names: Possenriede
+    given-names: Daniel
+    orcid: https://orcid.org/0000-0002-6738-9845
+  - family-names: Wickham
+    given-names: Hadley
+    email: hadley@posit.co
+  year: '2025'
+  doi: 10.32614/CRAN.package.vcr
 

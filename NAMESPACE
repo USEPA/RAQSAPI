@@ -96,7 +96,10 @@ importFrom(dplyr,
   select,
   vars
 )
-importFrom(glue,glue)
+importFrom(glue,
+  glue,
+  glue_safe
+)
 importFrom(httr2,
   last_response,
   req_error,
@@ -105,6 +108,7 @@ importFrom(httr2,
   req_retry,
   req_throttle,
   req_url_path_append,
+  req_url_query,
   req_user_agent,
   req_verbose,
   request,
@@ -134,7 +138,6 @@ importFrom(magrittr,
 )
 importFrom(methods,setOldClass)
 importFrom(purrr,
-  map_chr,
   map_lgl,
   pmap
 )

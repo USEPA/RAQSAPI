@@ -49,8 +49,6 @@ test_that("helperfunctions (checkaqsparams()) functions", {
     expect_error()
   RAQSAPI:::checkaqsparams(duration = "not a valid duration") %>%
     expect_error()
-  RAQSAPI:::format_variables_for_api(x = list()) %>%
-    expect_identical("")
   RAQSAPI:::format_multiple_params_for_api(x = list()) %>%
     expect_identical("")
   RAQSAPI:::aqsmultiyearparams(
@@ -60,6 +58,4 @@ test_that("helperfunctions (checkaqsparams()) functions", {
     service = "not a service"
   ) %>%
     expect_error()
-  RAQSAPI:::format_variables_for_api(x = list()) %>%
-    expect_identical("")
 })

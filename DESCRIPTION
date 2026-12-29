@@ -109,7 +109,6 @@ Suggests: cli,
     devtools,
     formatR,
     goodpractice,
-    httptest2,
     keyring,
     knitr,
     pak,
@@ -117,7 +116,8 @@ Suggests: cli,
     roxygen2,
     spelling,
     testthat (>= 3.0.0),
-    usethis
+    usethis,
+    vcr
 SystemRequirements: package manual and Vignettes require pandoc
                     (>= 1.14) (http://pandoc.org)
 VignetteBuilder: knitr
@@ -156,5 +156,5 @@ Config/testthat/edition: 3
 Config/testthat/load-all: list(export_all = TRUE, helpers = TRUE)
 Config/testthat/parallel: false
 Config/build/clean-inst-doc: true
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
 Config/roxygen2/markdown: TRUE

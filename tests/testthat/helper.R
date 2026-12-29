@@ -1,6 +1,4 @@
-library(httptest2)
-httptest2::stop_mocking()
-
+#' @importFrom vcr vcr_configure
 RAQSAPItestsetup_helper <- function() {
   path <- NA
   if (file.exists("local.R")) {
@@ -17,4 +15,31 @@ RAQSAPItestsetup_helper <- function() {
     AQScredentials <- list(datamartAPI_user = datamartAPI_user, datamartAPI_key = datamartAPI_key)
     return(AQScredentials)
   }
+
+  list(
+    datamartAPI_user = Sys.getenv("RAQSAPIUSERNAME"),
+    datamartAPI_key = Sys.getenv("RAQSAPIKEY")
+  )
 }
+
+test_credentials <- RAQSAPItestsetup_helper()
+filter_sensitive_data <- list()
+
+if (nzchar(test_credentials$datamartAPI_user)) {
+  filter_sensitive_data <- append(
+    filter_sensitive_data,
+    list("<redacted>" = test_credentials$datamartAPI_user)
+  )
+}
+
+if (nzchar(test_credentials$datamartAPI_key)) {
+  filter_sensitive_data <- append(
+    filter_sensitive_data,
+    list("<redacted>" = test_credentials$datamartAPI_key)
+  )
+}
+
+vcr::vcr_configure(
+  filter_query_parameters = list(email = "<redacted>", key = "<redacted>"),
+  filter_sensitive_data = filter_sensitive_data
+)
