@@ -912,7 +912,7 @@ aqs_qa_annualperformanceevaltransaction_by_state <- function(parameter, bdate, e
     bdate = bdate,
     edate = edate,
     stateFIPS = stateFIPS,
-    service = "qaAnnualPerformanceEvaluations"
+    service = "transactionsQaAnnualPerformanceEvaluations"
   )
 
   tqaape <- purrr::pmap(.l = params, .f = aqs_services_by_state)
