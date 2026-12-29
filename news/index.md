@@ -15,7 +15,7 @@
 - resume using package:goodpractice, goodpractice is now maintained by
   rOpenSci
 - code formatting now done using the air formatter
-- Mocked unit tests using package:httptest2
+- Mocked unit tests using package:vcr
 - Many improvements to project documentation thanks to Maria Morresi of
   ASRC Federal and Cynthia Sthal from the EPA.
 - Many improvement to project code thanks to rOpenSci Review by Milan

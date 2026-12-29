@@ -51,9 +51,9 @@ Authors:
   ([ORCID](https://orcid.org/0009-0001-1802-1518)) (employer: United
   States Environmental Protection Agency, Region 3)
 
-- United States Environmental Protection Agency
-  ([ROR](https://ror.org/03tns0030)) (https://www.epa.gov) \[copyright
-  holder, contributor, data contributor, funder, reviewer\]
+- United States Environmental Protection Agency (ROR: 03tns0030,
+  `https://ror.org/03tns0030`) (https://www.epa.gov) \[copyright holder,
+  contributor, data contributor, funder, reviewer\]
 
 Other contributors:
 
@@ -95,17 +95,17 @@ Other contributors:
 - Maria Morresi <Morresi.Maria@epa.gov> (employer: ASRC Federal
   Analytical Service) \[contractor, reviewer\]
 
-- ASRC Federal Analytical Service ([ROR](https://ror.org/02fnwes63))
-  (https://www.asrcfederal.com/) \[reviewer\]
+- ASRC Federal Analytical Service (ROR: 02fnwes63,
+  `https://ror.org/02fnwes63`) (https://www.asrcfederal.com/)
+  \[reviewer\]
 
 - Milan Malfait <milan.malfait94@gmail.com>
   ([ORCID](https://orcid.org/0000-0001-9144-3701)) \[reviewer\]
 
 - Rainer M Krug <Rainer@krugs.de> <Rainer.Krug@sib.swiss> \[reviewer\]
 
-- SIB Swiss Institute of Bioinformatics
-  ([ROR](https://ror.org/002n09z45)) (https://www.sib.swiss)
-  \[reviewer\]
+- SIB Swiss Institute of Bioinformatics (ROR: 002n09z45,
+  `https://ror.org/002n09z45`) (https://www.sib.swiss) \[reviewer\]
 
 - Mark Padgham <mark.padgham@email.com>
   ([ORCID](https://orcid.org/0000-0003-2172-5265)) \[reviewer\]

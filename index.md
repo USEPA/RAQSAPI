@@ -270,7 +270,7 @@ for an in depth explanation on using the `keyring` package.
 ## RAQSAPI usage demonstration
 
 Here is a short usage demonstration of RAQSAPI: \[1\] FALSE \[1\]
-“/workspaces/RAQSAPI/vignettes/includes” ![A short animated gif that
+“D:/R/RAQSAPI/vignettes/includes” ![A short animated gif that
 demonstrates how to use
 RAQSAPI](../../reference/figures/RAQSAPI-demo.gif)
 
@@ -378,7 +378,7 @@ those sources without them RAQSAPI would not be possible.
 - R package `goodpractice`¹¹ was used for static code checking
 - R package `formatR`¹² was used to form code in this repository
 - R package `testthat`¹³ is used for unit testing
-- unit tests are mocked using R package `httptest2`¹⁴
+- unit tests are mocked using R package `vcr`¹⁴
 - Additional code formatting was accomplished using Air formatter¹⁵
 - codemeta.json file was generated using R package `codemetar`¹⁶
 - animated GIF of demo was created using `Asciinema`¹⁷
@@ -479,8 +479,9 @@ Journal* **2011**, *3*, 5–10.
 
 \(14\)
 
-Richardson, N. *Httptest2: Test Helpers for Httr2*; 2025.
-<https://doi.org/10.32614/CRAN.package.httptest2>
+Chamberlain, S.; Wolen, A.; Salmon, M.; Possenriede, D.; Wickham, H.
+*Vcr: Record ’HTTP’ Calls to Disk*; 2025.
+<https://doi.org/10.32614/CRAN.package.vcr>
 
 \(15\)
 

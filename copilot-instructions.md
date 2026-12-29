@@ -35,12 +35,11 @@ lintr::lint_package() # requires lintr
 
 `devtools::test(filter = "helperfunctions")` runs the matching test
 file; replace `helperfunctions` with another test filename stem to focus
-on that file. The test suite uses `testthat` and `httptest2` response
-fixtures under `tests/testthat/`. Tests that exercise authenticated
-endpoints still check that credentials are available: set
-`RAQSAPIUSERNAME` and `RAQSAPIKEY` in the local environment, or
-configure the test-only `local.R` keyring helper. Do not commit
-credentials.
+on that file. The test suite uses `testthat` and `vcr` response fixtures
+under `tests/testthat/`. Tests that exercise authenticated endpoints
+still check that credentials are available: set `RAQSAPIUSERNAME` and
+`RAQSAPIKEY` in the local environment, or configure the test-only
+`local.R` keyring helper. Do not commit credentials.
 
 ## Project conventions
 

@@ -130,7 +130,7 @@ Perssonnel Management Memorandum issued on July 10, 2025 entittled
 \[“Updated Guidance Regarding Executive Order 14168, Defending Women
 from Gender Ideology Extremism and Restoring Biological Truth to the
 Federal
-Government”\]{[https://www.opm.gov/chcoc/latest-memos/\\](https://www.opm.gov/chcoc/latest-memos/%5C)
+Government”\]{[https://www.opm.gov/chcoc/latest-memos/\\](https://www.opm.gov/chcoc/latest-memos/\)
 updated-guidance-regarding-executive-order-14168-defending-women-from-gender-ideology-extremism-and-restoring-biological-  
 truth-to-the-federal-government.pdf}.
 
