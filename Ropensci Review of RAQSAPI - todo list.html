@@ -59,7 +59,7 @@
 <th align="center">Why it matters</th>
 <th align="center">Source(s)</th>
 <th align="center">submitter comments</th>
-</tr></thead><tbody><tr><td align="center">[◪]</td>
+</tr></thead><tbody><tr><td align="center">✓</td>
 <td align="center">Fix <code>checkaqsparams()</code> so validation actually runs for the production wrapper calls</td>
 <td align="center">Right now positional calls appear to skip validation, so invalid inputs may pass silently</td>
 <td align="center">Milan Malfait (@milanmlft); Rainer M Krug (@rkrug)</td>
@@ -103,7 +103,7 @@
 <td align="center">Milan Malfait (@milanmlft); Rainer M Krug (@rkrug)</td>
 <td align="center">When Unit tests are run on any function that hits the API (with the exception of the aqs_sign_up function: <br> * the checkaqsparams function is called to verify that input parameters to the function called are the correct type, length and have acceptable values<br> * The aqs function is called which uses the <code>httr2</code> to make API calls, httr2 uses the <code>jsonlite</code> package to verify that the returned json data is valid, <code>jsonlite</code> then converts the json data to a <code>tibble</code> which has it’s own internal data verification.<br> * The AQS function throws an error if the API itself returns an error.<br> * even though unit test pass the result of the call to functions that hit the API directly to testthat::expect_no_error,<br> it is important to understand that the returned object is a AQSAPIV2 object.<br> - creating a new AQSAPI_V2 object automatically invokes a call to the internal AQS_DATAMART_APIv2_validator function which verifies the structure of the returned object and throws an error if the object returned is not structured properly, also addressed in <a href="https://github.com/USEPA/RAQSAPI/commit/fbeac72eee074d2e6b04277d671ff9791add9e04" class="external-link">commit fbeac72</a>
 </td>
-</tr><tr><td align="center"><span class="emoji" data-emoji="question">❓</span></td>
+</tr><tr><td align="center">✓</td>
 <td align="center">Add tests for validation failure paths, especially <code>checkaqsparams()</code>
 </td>
 <td align="center">This would catch the validation bugs and protect future fixes</td>
@@ -295,7 +295,7 @@
 <td align="center">This could help detect upstream API changes over time</td>
 <td align="center">Rainer M Krug (@rkrug)</td>
 <td align="center">I request assistance with this suggestion.</td>
-</tr><tr><td align="center">[X]</td>
+</tr><tr><td align="center">✓</td>
 <td align="center">Improve the README with a usage demo</td>
 <td align="center">gives people interested in what this project does a quick example of how this package works</td>
 <td align="center">Rainer M Krug (@rkrug)</td>

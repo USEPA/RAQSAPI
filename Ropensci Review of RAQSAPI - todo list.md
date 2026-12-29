@@ -24,7 +24,7 @@ todo list of issues that are to be addressed.
 | \[X\] | Consider improving package structure and file length by splitting very long source files | This may make future maintenance easier | Milan Malfait (@milanmlft) | can’t fix/won’t fix, See above comment |
 | 🤔 | Consider lighter use of tidyverse dependencies overall | This is mostly a style and maintenance preference, but could simplify the package | Rainer M Krug (@rkrug) | I may be able to remove some tidyverse dependencies, Until base R implements a replacement for the assignment pipe you will have a hard time convincing me to drop magrittr |
 | ❓ | Consider additional API-drift checks outside CI | This could help detect upstream API changes over time | Rainer M Krug (@rkrug) | I request assistance with this suggestion. |
-| \[X\] | Improve the README with a usage demo | gives people interested in what this project does a quick example of how this package works | Rainer M Krug (@rkrug) | addressed in [commit 161cadb](https://github.com/USEPA/RAQSAPI/commit/161cadb2b213b1d7672574b5e6193eec84fa7a1c) |
+| ✓ | Improve the README with a usage demo | gives people interested in what this project does a quick example of how this package works | Rainer M Krug (@rkrug) | addressed in [commit 161cadb](https://github.com/USEPA/RAQSAPI/commit/161cadb2b213b1d7672574b5e6193eec84fa7a1c) |
 
 ## Suggested order of attack
 
