@@ -59,3 +59,33 @@ test_that("helperfunctions (checkaqsparams()) functions", {
   ) %>%
     expect_error()
 })
+
+test_that("aqsmultiyearparams keeps the requested ending date", {
+  params <- RAQSAPI:::aqsmultiyearparams(
+    parameter = "99999",
+    bdate = as.Date("2000-01-01"),
+    edate = as.Date("2001-10-31"),
+    service = "not a service"
+  )
+
+  expect_identical(
+    params[["bdate"]],
+    as.Date(c("2000-01-01", "2001-01-01"))
+  )
+  expect_identical(
+    params[["edate"]],
+    as.Date(c("2000-12-31", "2001-10-31"))
+  )
+
+  params <- RAQSAPI:::aqsmultiyearparams(
+    parameter = "99999",
+    bdate = as.Date("2000-01-01"),
+    edate = as.Date("2001-12-30"),
+    service = "not a service"
+  )
+
+  expect_identical(
+    params[["edate"]],
+    as.Date(c("2000-12-31", "2001-12-30"))
+  )
+})

@@ -1081,7 +1081,7 @@ aqsmultiyearparams <- function(parameter, bdate, edate, service, ...) {
         by = "year"
       )
     )
-    if (lubridate::month(edate) != 12 && lubridate::day(edate) != 31) {
+    if (lubridate::month(edate) != 12 || lubridate::day(edate) != 31) {
       edatevector <- c(
         seq.Date(
           from = lubridate::ymd(glue::glue("{year(bdate)}-12-31")),
