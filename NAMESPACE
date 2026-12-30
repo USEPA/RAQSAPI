@@ -137,10 +137,7 @@ importFrom(magrittr,
   "%>%"
 )
 importFrom(methods,setOldClass)
-importFrom(purrr,
-  map_lgl,
-  pmap
-)
+importFrom(purrr,pmap)
 importFrom(rlang,
   "!!",
   ":=",

@@ -5,7 +5,6 @@
 #' @inheritParams RAQSAPI_parameters
 #' @importFrom tibble is_tibble
 #' @importFrom rlang is_list inherits_any
-#' @importFrom purrr map_lgl
 #' @note The aqsobject must be a two item list each containing a tibble with the
 #'       first item named 'Header' and the second 'Data'.
 #' @seealso AQS_DATAMART_APIv2-S3-class
@@ -13,26 +12,35 @@
 #' @noRd
 #' @keywords internal
 AQS_DATAMART_APIv2_validator <- function(.AQSobject) {
-  if (length(.AQSobject[[1]]) == 1) {
+  if (
+    rlang::is_list(.AQSobject) &&
+      length(.AQSobject) > 0 &&
+      all(vapply(.AQSobject, inherits, logical(1), what = "AQS_DATAMART_APIv2"))
+  ) {
+    for (object in .AQSobject) {
+      AQS_DATAMART_APIv2_validator(object)
+    }
+    return(invisible())
+  }
+
+  header <- .AQSobject[["Header"]]
+  data <- .AQSobject[["Data"]]
+
+  stopifnot(
+    rlang::is_list(.AQSobject),
+    length(.AQSobject) == 2,
+    identical(names(.AQSobject), c("Header", "Data")),
+    tibble::is_tibble(header),
+    tibble::is_tibble(data)
+  )
+
+  if (inherits(.AQSobject, "AQS_DATAMART_APIv2")) {
     stopifnot(
-      rlang::inherits_any(x = .AQSobject, class = c("AQS_DATAMART_APIv2_Data", "AQS_DATAMART_APIv2_Header"))
-    )
-  } else {
-    stopifnot(
-      length(.AQSobject[[1]]) == 2 |
-        all(names(.AQSobject) == list("Header", "Data")) |
-        rlang::is_list(.AQSobject) |
-        tibble::is_tibble(.AQSobject$Header) |
-        tibble::is_tibble(.AQSobject$Data) |
-        inherits(x = .AQSobject, what = "AQS_DATAMART_APIv2") |
-        #check each item in .AQSobject to check if they have a class of "AQS_DATAMART_APIv2_Header"
-        # or "AQS_DATAMART_APIv2_Data"
-        .AQSobject %>%
-          purrr::every(\(x) {
-            all(rlang::inherits_any(x = .AQSobject, class = c("AQS_DATAMART_APIv2_Data", "AQS_DATAMART_APIv2_Header")))
-          })
+      inherits(header, "AQS_DATAMART_APIv2_Header"),
+      inherits(data, "AQS_DATAMART_APIv2_Data")
     )
   }
+
   return(invisible())
 }
 
@@ -78,8 +86,10 @@ new_AQS_DATAMART_APIv2 <- function(x) {
   if (!(rlang::is_list(x) & length(x) == 2)) {
     rlang::abort(message = "x should be a two item list")
   }
-  class(x) <- "AQS_DATAMART_APIv2"
-  names(x) <- list("Header", "Data")
+  names(x) <- c("Header", "Data")
+  x[[1]] %<>% tibble::new_tibble(class = c("AQS_DATAMART_APIv2_Header"))
+  x[[2]] %<>% tibble::new_tibble(class = c("AQS_DATAMART_APIv2_Data"))
+  class(x) <- c("AQS_DATAMART_APIv2")
   AQS_DATAMART_APIv2_validator(x)
   return(x)
 }

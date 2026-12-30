@@ -12,7 +12,10 @@ RAQSAPItestsetup_helper <- function() {
     AQScredentials <- RAQSAPItestsetup_local() #nolint: object_usage_linter
     datamartAPI_user <- AQScredentials$AQSusername
     datamartAPI_key <- AQScredentials$AQSkey
-    AQScredentials <- list(datamartAPI_user = datamartAPI_user, datamartAPI_key = datamartAPI_key)
+    AQScredentials <- list(
+      datamartAPI_user = datamartAPI_user,
+      datamartAPI_key = datamartAPI_key
+    )
     return(AQScredentials)
   }
 

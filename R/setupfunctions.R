@@ -26,7 +26,12 @@ aqs_credentials <- function(username = NA_character_, key = NA_character_) {
   # nocov The code simply stores the credentials as a R option. Since the Data Mart server only issues a 'key' and not a
   # 'password' we don't need to worry about securing the credentials with complicated code such as involving salt and hashes
   # and etc.
-  if (rlang::is_character(username) && rlang::is_character(key) && !is.na(username) && !is.na(key)) {
+  if (
+    rlang::is_character(username) &&
+      rlang::is_character(key) &&
+      !is.na(username) &&
+      !is.na(key)
+  ) {
     .RAQSAPI_env$aqs_username <- username
     .RAQSAPI_env$aqs_key <- key
   } else {

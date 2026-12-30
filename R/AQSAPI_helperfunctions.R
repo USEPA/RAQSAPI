@@ -85,14 +85,20 @@ checkaqsparams <- function(...) {
     if (!ellipsis_args$service %in% listofservices) {
       error <- TRUE
       errmessage %<>%
-        c(x = glue::glue("service must be one of the following: {glue(listofservices, collapse = ', ')}"))
+        c(
+          x = glue::glue(
+            "service must be one of the following: {glue(listofservices, collapse = ', ')}"
+          )
+        )
     }
   }
 
   if (any(is.null(names(ellipsis_args)))) {
     error <- TRUE
     errmessage %<>%
-      c("All arguments passed via ... must be named (no positional arguments allowed).")
+      c(
+        "All arguments passed via ... must be named (no positional arguments allowed)."
+      )
   }
 
   if ("parameter" %in% names(ellipsis_args)) {
@@ -103,12 +109,17 @@ checkaqsparams <- function(...) {
     ) {
       error <- TRUE
       errmessage %<>%
-        c(x = "parameter must be a 5 digit number (represented as a character string)")
+        c(
+          x = "parameter must be a 5 digit number (represented as a character string)"
+        )
     }
   }
 
   if ("stateFIPS" %in% names(ellipsis_args)) {
-    if (nchar(ellipsis_args$stateFIPS) != 2 || !is.character(ellipsis_args$stateFIPS)) {
+    if (
+      nchar(ellipsis_args$stateFIPS) != 2 ||
+        !is.character(ellipsis_args$stateFIPS)
+    ) {
       error <- TRUE
       errmessage %<>%
         c(
@@ -120,7 +131,10 @@ checkaqsparams <- function(...) {
   }
 
   if ("countycode" %in% names(ellipsis_args)) {
-    if (nchar(ellipsis_args$countycode) != 3 || !is.character(ellipsis_args$countycode)) {
+    if (
+      nchar(ellipsis_args$countycode) != 3 ||
+        !is.character(ellipsis_args$countycode)
+    ) {
       error <- TRUE
       errmessage %<>%
         c(
@@ -142,7 +156,11 @@ checkaqsparams <- function(...) {
   }
 
   if ("MA_code" %in% names(ellipsis_args)) {
-    if ((nchar(ellipsis_args$MA_code) != 4 && nchar(ellipsis_args$MA_code) != 3) || !is.character(ellipsis_args$MA_code)) {
+    if (
+      (nchar(ellipsis_args$MA_code) != 4 &&
+        nchar(ellipsis_args$MA_code) != 3) ||
+        !is.character(ellipsis_args$MA_code)
+    ) {
       error <- TRUE
       errmessage %<>%
         c(
@@ -155,7 +173,8 @@ checkaqsparams <- function(...) {
 
   if ("pqao_code" %in% names(ellipsis_args)) {
     if (
-      (nchar(ellipsis_args$pqao_code) != 4 && nchar(ellipsis_args$pqao_code) != 3) ||
+      (nchar(ellipsis_args$pqao_code) != 4 &&
+        nchar(ellipsis_args$pqao_code) != 3) ||
         !is.character(ellipsis_args$pqao_code)
     ) {
       error <- TRUE
@@ -168,7 +187,10 @@ checkaqsparams <- function(...) {
     }
   }
   if ("cbsa_code" %in% names(ellipsis_args)) {
-    if (nchar(ellipsis_args$cbsa_code) != 5 || !is.character(ellipsis_args$cbsa_code)) {
+    if (
+      nchar(ellipsis_args$cbsa_code) != 5 ||
+        !is.character(ellipsis_args$cbsa_code)
+    ) {
       error <- TRUE
       errmessage %<>%
         c(
@@ -181,7 +203,9 @@ checkaqsparams <- function(...) {
     if (nchar(ellipsis_args$POC) != 1 || !is.character(ellipsis_args$POC)) {
       error <- TRUE
       errmessage %<>%
-        c(x = "POC must be a single digit number (represented as a character string)")
+        c(
+          x = "POC must be a single digit number (represented as a character string)"
+        )
     }
   }
   if ("bdate" %in% names(ellipsis_args)) {
@@ -199,7 +223,10 @@ checkaqsparams <- function(...) {
     }
   }
   if ("cbdate" %in% names(ellipsis_args)) {
-    if (!lubridate::is.Date(ellipsis_args$cbdate) && !is.null(ellipsis_args$cbdate)) {
+    if (
+      !lubridate::is.Date(ellipsis_args$cbdate) &&
+        !is.null(ellipsis_args$cbdate)
+    ) {
       error <- TRUE
       errmessage %<>%
         c(x = "cbdate must be an R date object")
@@ -223,31 +250,51 @@ checkaqsparams <- function(...) {
     }
   }
   if ("minlat" %in% names(ellipsis_args)) {
-    if ((!dplyr::between(as.double(ellipsis_args$minlat), -90, 90)) || !is.character(ellipsis_args$minlat)) {
+    if (
+      (!dplyr::between(as.double(ellipsis_args$minlat), -90, 90)) ||
+        !is.character(ellipsis_args$minlat)
+    ) {
       error <- TRUE
       errmessage %<>%
-        c(x = "minlat must be a numeric (expressed as a string) between -90 and 90")
+        c(
+          x = "minlat must be a numeric (expressed as a string) between -90 and 90"
+        )
     }
   }
   if ("maxlat" %in% names(ellipsis_args)) {
-    if ((!dplyr::between(as.double(ellipsis_args$maxlat), -90, 90)) || !is.character(ellipsis_args$minlat)) {
+    if (
+      (!dplyr::between(as.double(ellipsis_args$maxlat), -90, 90)) ||
+        !is.character(ellipsis_args$minlat)
+    ) {
       error <- TRUE
       errmessage %<>%
-        c(x = "maxlat must be a numeric (expressed as a string) between -90 and 90")
+        c(
+          x = "maxlat must be a numeric (expressed as a string) between -90 and 90"
+        )
     }
   }
   if ("minlon" %in% names(ellipsis_args)) {
-    if ((!dplyr::between(as.double(ellipsis_args$minlon), -180, 180)) || !is.character(ellipsis_args$minlon)) {
+    if (
+      (!dplyr::between(as.double(ellipsis_args$minlon), -180, 180)) ||
+        !is.character(ellipsis_args$minlon)
+    ) {
       error <- TRUE
       errmessage %<>%
-        c(x = "minlon must be a numeric (expressed as a string) between -180 and 180")
+        c(
+          x = "minlon must be a numeric (expressed as a string) between -180 and 180"
+        )
     }
   }
   if ("maxlon" %in% names(ellipsis_args)) {
-    if ((!dplyr::between(as.double(ellipsis_args$maxlon), -180, 180)) || !is.character(ellipsis_args$maxlon)) {
+    if (
+      (!dplyr::between(as.double(ellipsis_args$maxlon), -180, 180)) ||
+        !is.character(ellipsis_args$maxlon)
+    ) {
       error <- TRUE
       errmessage %<>%
-        c(x = "maxlon must be a numeric (expressed as a string) between -180 and 180")
+        c(
+          x = "maxlon must be a numeric (expressed as a string) between -180 and 180"
+        )
     }
   }
   if ("duration" %in% names(ellipsis_args)) {
@@ -394,7 +441,14 @@ RAQSAPI_error_msg <- function(AQSresponse) {
 #'            returned.
 #' @keywords internal
 #' @noRd
-aqs <- function(service, filter = NULL, user = NA, user_key = NA, variables = NULL, AQS_domain = "aqs.epa.gov") {
+aqs <- function(
+  service,
+  filter = NULL,
+  user = NA,
+  user_key = NA,
+  variables = NULL,
+  AQS_domain = "aqs.epa.gov"
+) {
   if (invalid(user) || user == "redacted") {
     stop(
       "please enter user credentials before using RAQSAPI functions,\n
@@ -408,11 +462,13 @@ aqs <- function(service, filter = NULL, user = NA, user_key = NA, variables = NU
     )
   }
   #convert NA values in variables list into NULL (mostly for cedate, cbdate and duration parameters)
-  variables[which(is.na(variables))] = NULL
+  variables[which(is.na(variables))] <- NULL
   # AQS DataMart API does not accept headers so user_agent not working
   # user_agent <- glue('User:{user} via
   # RAQSAPI-{packageVersion('RAQSAPI')} library for R')
-  AQSrequest <- glue::glue_safe("https://{AQS_domain}/data/api/{service}/{filter}?") %>%
+  AQSrequest <- glue::glue_safe(
+    "https://{AQS_domain}/data/api/{service}/{filter}?"
+  ) %>%
     request() %>%
     req_url_query(!!!list(email = I(user), key = user_key)) %>%
     req_url_query(!!!variables) %>%
@@ -441,10 +497,16 @@ aqs <- function(service, filter = NULL, user = NA, user_key = NA, variables = NU
   AQSresult <- vector("list", length = 2)
   AQSresult[[1]] <- AQSresponse$Header %>%
     tibble::tibble()
-  class(AQSresult[[1]]) <- append(x = ("AQS_DATAMART_APIv2_Header"), values = class(AQSresult[[1]]))
+  class(AQSresult[[1]]) <- append(
+    x = ("AQS_DATAMART_APIv2_Header"),
+    values = class(AQSresult[[1]])
+  )
   AQSresult[[2]] <- AQSresponse$Data %>%
     tibble::tibble()
-  class(AQSresult[[2]]) <- append(x = ("AQS_DATAMART_APIv2_Data"), values = class(AQSresult[[2]]))
+  class(AQSresult[[2]]) <- append(
+    x = ("AQS_DATAMART_APIv2_Data"),
+    values = class(AQSresult[[2]])
+  )
 
   #names(AQSresult) <- c("Header", "Data")
   AQSresult <- new_AQS_DATAMART_APIv2(AQSresult)
@@ -994,7 +1056,11 @@ aqs_services_by_MA <- function(
 #'                   }
 #' @keywords internal
 #' @rdname aqs_metadata_service
-aqs_metadata_service <- function(filter, service = NA_character_, AQS_domain = "aqs.epa.gov") {
+aqs_metadata_service <- function(
+  filter,
+  service = NA_character_,
+  AQS_domain = "aqs.epa.gov"
+) {
   aqs(
     service = "metaData",
     filter = filter,

@@ -17,7 +17,10 @@
     names = c("env.RAQSAPI", "AQSObject", "datetime", "."),
     package = "RAQSAPI"
   )
-  .RAQSAPI_env$old_R_CHECK_LENGTH_1_CONDITION_ <- Sys.getenv("_R_CHECK_LENGTH_1_CONDITION_", unset = NA_character_)
+  .RAQSAPI_env$old_R_CHECK_LENGTH_1_CONDITION_ <- Sys.getenv(
+    "_R_CHECK_LENGTH_1_CONDITION_",
+    unset = NA_character_
+  )
   return(invisible())
 }
 
@@ -35,7 +38,9 @@
   if (is.na(.RAQSAPI_env$old_R_CHECK_LENGTH_1_CONDITION_)) {
     Sys.unsetenv("_R_CHECK_LENGTH_1_CONDITION_")
   } else {
-    Sys.setenv(`_R_CHECK_LENGTH_1_CONDITION_` = .RAQSAPI_env$old_R_CHECK_LENGTH_1_CONDITION_)
+    Sys.setenv(
+      `_R_CHECK_LENGTH_1_CONDITION_` = .RAQSAPI_env$old_R_CHECK_LENGTH_1_CONDITION_
+    )
   }
   return(invisible())
 }

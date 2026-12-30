@@ -22,7 +22,9 @@ test_that("bycounty functions", {
     stop("credentials not loaded in unit tests")
   }
   if (!exists(x = "RAQSAPItestsetup_helper", mode = "function")) {
-    rlang::abort(message = "RAQSAPItestsetup_helper function not loaded during unit test")
+    rlang::abort(
+      message = "RAQSAPItestsetup_helper function not loaded during unit test"
+    )
   }
 
   aqs_annualsummary_by_county(

@@ -842,8 +842,20 @@ aqs_transactionsample_by_state <- function(
 #'           information from the AQS API and the second item ($Data) is a
 #'           tibble of the data returned.
 #' @export
-aqs_qa_annualperformanceeval_by_state <- function(parameter, bdate, edate, stateFIPS, return_header = FALSE) {
-  checkaqsparams(parameter = parameter, bdate = bdate, edate = edate, stateFIPS = stateFIPS, return_header = return_header)
+aqs_qa_annualperformanceeval_by_state <- function(
+  parameter,
+  bdate,
+  edate,
+  stateFIPS,
+  return_header = FALSE
+) {
+  checkaqsparams(
+    parameter = parameter,
+    bdate = bdate,
+    edate = edate,
+    stateFIPS = stateFIPS,
+    return_header = return_header
+  )
 
   params <- aqsmultiyearparams(
     parameter = parameter,
@@ -904,8 +916,20 @@ aqs_qa_annualperformanceeval_by_state <- function(parameter, bdate, edate, state
 #'           information from the AQS API and the second item ($Data) is a
 #'           tibble of the data returned.
 #' @export
-aqs_qa_annualperformanceevaltransaction_by_state <- function(parameter, bdate, edate, stateFIPS, return_header = FALSE) {
-  checkaqsparams(parameter = parameter, bdate = bdate, edate = edate, stateFIPS = stateFIPS, return_header = return_header)
+aqs_qa_annualperformanceevaltransaction_by_state <- function(
+  parameter,
+  bdate,
+  edate,
+  stateFIPS,
+  return_header = FALSE
+) {
+  checkaqsparams(
+    parameter = parameter,
+    bdate = bdate,
+    edate = edate,
+    stateFIPS = stateFIPS,
+    return_header = return_header
+  )
 
   params <- aqsmultiyearparams(
     parameter = parameter,

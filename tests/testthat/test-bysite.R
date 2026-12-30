@@ -20,7 +20,9 @@ test_that("bysite functions", {
     stop("credentials not loaded in unit tests")
   }
   if (!exists(x = "RAQSAPItestsetup_helper", mode = "function")) {
-    rlang::abort(message = "RAQSAPItestsetup_helper function not loaded during unit test")
+    rlang::abort(
+      message = "RAQSAPItestsetup_helper function not loaded during unit test"
+    )
   }
 
   RAQSAPI::aqs_sampledata_by_site(

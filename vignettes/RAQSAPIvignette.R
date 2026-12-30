@@ -23,7 +23,9 @@ if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
   cat(
     '<div role="note" style="border: 1px solid #c8d7e6; border-left: 4px solid #0d6efd; ',
     'background-color: #f8f9fa; padding: 0.75em 1em; margin: 1em 0;">\n',
-    "<strong>Note.</strong>\n<p>", disclaimer, "</p>\n",
+    "<strong>Note.</strong>\n<p>",
+    disclaimer,
+    "</p>\n",
     "</div>\n",
     sep = ""
   )
@@ -31,7 +33,9 @@ if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
   cat(
     "\\begin{center}\n",
     "\\fbox{\\begin{minipage}{0.95\\linewidth}\n",
-    "\\textbf{Note.} ", disclaimer, "\n",
+    "\\textbf{Note.} ",
+    disclaimer,
+    "\n",
     "\\end{minipage}}\n",
     "\\end{center}\n",
     sep = ""
@@ -39,7 +43,9 @@ if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
 } else if (knitr::pandoc_to() == "gfm") {
   cat(
     "```{=gfm}\n",
-    "> [!NOTE]\n>\n> ", disclaimer, "\n",
+    "> [!NOTE]\n>\n> ",
+    disclaimer,
+    "\n",
     "```\n",
     sep = ""
   )
@@ -62,10 +68,18 @@ alert_background <- "#fff7ed"
 
 if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
   cat(
-    '<div role="alert" style="border: 1px solid ', alert_color,
-    '; border-left: 4px solid ', alert_color, '; background-color: ',
-    alert_background, '; padding: 0.75em 1em; margin: 1em 0;">\n',
-    "<strong>", alert_type, ".</strong>\n<p>", alert_text, "</p>\n",
+    '<div role="alert" style="border: 1px solid ',
+    alert_color,
+    '; border-left: 4px solid ',
+    alert_color,
+    '; background-color: ',
+    alert_background,
+    '; padding: 0.75em 1em; margin: 1em 0;">\n',
+    "<strong>",
+    alert_type,
+    ".</strong>\n<p>",
+    alert_text,
+    "</p>\n",
     "</div>\n",
     sep = ""
   )
@@ -73,14 +87,20 @@ if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
   cat(
     "\\begin{center}\n",
     "\\fbox{\\begin{minipage}{0.95\\linewidth}\n",
-    "\\textbf{", alert_type, ".} ", alert_text, "\n",
+    "\\textbf{",
+    alert_type,
+    ".} ",
+    alert_text,
+    "\n",
     "\\end{minipage}}\n",
     "\\end{center}\n",
     sep = ""
   )
 } else if (knitr::pandoc_to() == "gfm") {
   cat(
-    "```{=gfm}\n> [!WARNING]\n>\n> ", alert_text, "\n```\n",
+    "```{=gfm}\n> [!WARNING]\n>\n> ",
+    alert_text,
+    "\n```\n",
     sep = ""
   )
 } else {
@@ -98,10 +118,18 @@ alert_background <- "#fff7ed"
 
 if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
   cat(
-    '<div role="alert" style="border: 1px solid ', alert_color,
-    '; border-left: 4px solid ', alert_color, '; background-color: ',
-    alert_background, '; padding: 0.75em 1em; margin: 1em 0;">\n',
-    "<strong>", alert_type, ".</strong>\n<p>", alert_text, "</p>\n",
+    '<div role="alert" style="border: 1px solid ',
+    alert_color,
+    '; border-left: 4px solid ',
+    alert_color,
+    '; background-color: ',
+    alert_background,
+    '; padding: 0.75em 1em; margin: 1em 0;">\n',
+    "<strong>",
+    alert_type,
+    ".</strong>\n<p>",
+    alert_text,
+    "</p>\n",
     "</div>\n",
     sep = ""
   )
@@ -109,14 +137,20 @@ if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
   cat(
     "\\begin{center}\n",
     "\\fbox{\\begin{minipage}{0.95\\linewidth}\n",
-    "\\textbf{", alert_type, ".} ", alert_text, "\n",
+    "\\textbf{",
+    alert_type,
+    ".} ",
+    alert_text,
+    "\n",
     "\\end{minipage}}\n",
     "\\end{center}\n",
     sep = ""
   )
 } else if (knitr::pandoc_to() == "gfm") {
   cat(
-    "```{=gfm}\n> [!CAUTION]\n>\n> ", alert_text, "\n```\n",
+    "```{=gfm}\n> [!CAUTION]\n>\n> ",
+    alert_text,
+    "\n```\n",
     sep = ""
   )
 } else {
@@ -134,10 +168,18 @@ alert_background <- "#f8f9fa"
 
 if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
   cat(
-    '<div role="note" style="border: 1px solid ', alert_color,
-    '; border-left: 4px solid ', alert_color, '; background-color: ',
-    alert_background, '; padding: 0.75em 1em; margin: 1em 0;">\n',
-    "<strong>", alert_type, ".</strong>\n<p>", alert_text, "</p>\n",
+    '<div role="note" style="border: 1px solid ',
+    alert_color,
+    '; border-left: 4px solid ',
+    alert_color,
+    '; background-color: ',
+    alert_background,
+    '; padding: 0.75em 1em; margin: 1em 0;">\n',
+    "<strong>",
+    alert_type,
+    ".</strong>\n<p>",
+    alert_text,
+    "</p>\n",
     "</div>\n",
     sep = ""
   )
@@ -145,14 +187,20 @@ if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
   cat(
     "\\begin{center}\n",
     "\\fbox{\\begin{minipage}{0.95\\linewidth}\n",
-    "\\textbf{", alert_type, ".} ", alert_text, "\n",
+    "\\textbf{",
+    alert_type,
+    ".} ",
+    alert_text,
+    "\n",
     "\\end{minipage}}\n",
     "\\end{center}\n",
     sep = ""
   )
 } else if (knitr::pandoc_to() == "gfm") {
   cat(
-    "```{=gfm}\n> [!NOTE]\n>\n> ", alert_text, "\n```\n",
+    "```{=gfm}\n> [!NOTE]\n>\n> ",
+    alert_text,
+    "\n```\n",
     sep = ""
   )
 } else {
@@ -185,16 +233,16 @@ if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
 
 ## ----results='asis', echo=FALSE, fig.alt="A short animated gif that demonstrates how to use RAQSAPI"----
 if (!knitr::is_latex_output()) {
-  cat("## RAQSAPI usage demonstration",
-      "Here is a short usage demonstration of RAQSAPI:",
-      sep = "\n"
+  cat(
+    "## RAQSAPI usage demonstration",
+    "Here is a short usage demonstration of RAQSAPI:",
+    sep = "\n"
   )
 
   gif <- "../../man/figures/RAQSAPI-demo.gif"
   print(file.exists(gif))
   print(getwd())
- 
-  
+
   knitr::include_graphics(gif)
 }
 
@@ -303,17 +351,21 @@ str_subset(string = RAQSAPI_functions, pattern = signupandcredentials) %>%
   cat(sep = "  \n")
 
 ## ----METADATAFUNCTIONS, echo = FALSE, comment = NA----------------------------
-metadatafunctions <- paste(".available",
-                           ".fields_by_service",
-                           ".aqs_revisionhistory",
-                           ".aqs_parameters_by_class",
-                           ".knownissues", sep = "|")
+metadatafunctions <- paste(
+  ".available",
+  ".fields_by_service",
+  ".aqs_revisionhistory",
+  ".aqs_parameters_by_class",
+  ".knownissues",
+  sep = "|"
+)
 
 str_subset(string = RAQSAPI_functions, pattern = metadatafunctions) %>%
   cat(sep = "  \n")
 
 ## ----LISTFUNCTIONS, echo = FALSE, comment = NA--------------------------------
-listfunctions <- paste(".states",
+listfunctions <- paste(
+  ".states",
   ".counties_by_state",
   ".sites_by_county",
   ".aqs_sampledurations",
@@ -340,10 +392,18 @@ alert_background <- "#eff6ff"
 
 if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
   cat(
-    '<div role="note" style="border: 1px solid ', alert_color,
-    '; border-left: 4px solid ', alert_color, '; background-color: ',
-    alert_background, '; padding: 0.75em 1em; margin: 1em 0;">\n',
-    "<strong>", alert_type, ".</strong>\n<p>", alert_text, "</p>\n",
+    '<div role="note" style="border: 1px solid ',
+    alert_color,
+    '; border-left: 4px solid ',
+    alert_color,
+    '; background-color: ',
+    alert_background,
+    '; padding: 0.75em 1em; margin: 1em 0;">\n',
+    "<strong>",
+    alert_type,
+    ".</strong>\n<p>",
+    alert_text,
+    "</p>\n",
     "</div>\n",
     sep = ""
   )
@@ -351,14 +411,20 @@ if (knitr::is_html_output(excludes = c("markdown", "gfm"))) {
   cat(
     "\\begin{center}\n",
     "\\fbox{\\begin{minipage}{0.95\\linewidth}\n",
-    "\\textbf{", alert_type, ".} ", alert_text, "\n",
+    "\\textbf{",
+    alert_type,
+    ".} ",
+    alert_text,
+    "\n",
     "\\end{minipage}}\n",
     "\\end{center}\n",
     sep = ""
   )
 } else if (knitr::pandoc_to() == "gfm") {
   cat(
-    "```{=gfm}\n> [!IMPORTANT]\n>\n> ", alert_text, "\n```\n",
+    "```{=gfm}\n> [!IMPORTANT]\n>\n> ",
+    alert_text,
+    "\n```\n",
     sep = ""
   )
 } else {
@@ -415,4 +481,3 @@ str_subset(string = RAQSAPI_functions, pattern = misc_functions) %>%
 
 ## ----setup, include=FALSE-----------------------------------------------------
 knitr::opts_chunk$set(echo = TRUE)
-

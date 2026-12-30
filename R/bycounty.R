@@ -883,7 +883,14 @@ aqs_transactionsample_by_county <- function(
 #'           information from the AQS API and the second item ($Data) is a
 #'           tibble of the data returned.
 #' @export
-aqs_qa_annualperformanceeval_by_county <- function(parameter, bdate, edate, stateFIPS, countycode, return_header = FALSE) {
+aqs_qa_annualperformanceeval_by_county <- function(
+  parameter,
+  bdate,
+  edate,
+  stateFIPS,
+  countycode,
+  return_header = FALSE
+) {
   checkaqsparams(
     parameter = parameter,
     bdate = bdate,

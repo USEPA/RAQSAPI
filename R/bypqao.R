@@ -464,7 +464,13 @@ aqs_qa_pep_audit_by_pqao <- function(
 #'           information from the AQS API and the second item ($Data) is a
 #'           tibble of the data returned.
 #' @export
-aqs_qa_annualperformanceeval_by_pqao <- function(parameter, bdate, edate, pqao_code, return_header = FALSE) {
+aqs_qa_annualperformanceeval_by_pqao <- function(
+  parameter,
+  bdate,
+  edate,
+  pqao_code,
+  return_header = FALSE
+) {
   checkaqsparams(
     parameter = parameter,
     bdate = bdate,
@@ -533,7 +539,13 @@ aqs_qa_annualperformanceeval_by_pqao <- function(parameter, bdate, edate, pqao_c
 #'           information from the AQS API and the second item ($Data) is a
 #'           tibble of the data returned.
 #' @export
-aqs_qa_annualperformanceevaltransaction_by_pqao <- function(parameter, bdate, edate, pqao_code, return_header = FALSE) {
+aqs_qa_annualperformanceevaltransaction_by_pqao <- function(
+  parameter,
+  bdate,
+  edate,
+  pqao_code,
+  return_header = FALSE
+) {
   checkaqsparams(
     parameter = parameter,
     bdate = bdate,

@@ -8,7 +8,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Tue, 29 Dec 2026 19:05:50 GMT
+      Date: Wed, 30 Dec 2026 20:15:19 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -21,7 +21,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 66ba21a5-ee87-41e0-9501-5c71ed8b9299
+      X-Request-Id: a57fe614-2d11-4e54-a91e-832ebb1b5b34
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -29,141 +29,12 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-29T14:05:50-05:00",
+              "request_time": "2026-12-30T15:15:18-05:00",
               "url": "https://aqs.epa.gov/data/api/qaBlanks/byPQAO?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20180101&edate=20180131&pqao=0013",
               "rows": 19
             }
           ],
           "Data": [
-            {
-              "state_code": "01",
-              "county_code": "027",
-              "site_number": "0001",
-              "parameter_code": "88101",
-              "poc": 1,
-              "parameter_name": "PM2.5 - Local Conditions",
-              "blank_type": "TRIP",
-              "date_local": "2018-01-03",
-              "time_local": "00:00",
-              "sample_measurement": -4.0,
-              "units_of_measure": "Micrograms",
-              "sample_duration": "24 HOUR",
-              "detection_limit": null,
-              "uncertainty": null,
-              "method_type": "FRM",
-              "method_code": "145",
-              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
-              "date_of_last_change": "2019-02-13",
-              "qualifiers": null,
-              "latitude": 33.284928,
-              "longitude": -85.803608,
-              "datum": "NAD83",
-              "local_site_name": "ASHLAND",
-              "address": "ASHLAND AIRPORT",
-              "state_name": "Alabama",
-              "county_name": "Clay",
-              "city_name": "Ashland",
-              "cbsa_code": null,
-              "cbsa_name": null,
-              "csa_code": null,
-              "csa_name": null,
-              "tribal_code": null,
-              "tribe_name": null,
-              "monitor_type": null,
-              "pqao_code": "0013",
-              "pqao": "Al Dept Of Env Mgt",
-              "monitoring_agency_code": "0013",
-              "monitoring_agency": "Al Dept Of Env Mgt",
-              "analyzing_agency_code": "0013",
-              "analyzing_agency": "Al Dept Of Env Mgt",
-              "networks": null
-            },
-            {
-              "state_code": "01",
-              "county_code": "027",
-              "site_number": "0001",
-              "parameter_code": "88101",
-              "poc": 1,
-              "parameter_name": "PM2.5 - Local Conditions",
-              "blank_type": "FIELD",
-              "date_local": "2018-01-06",
-              "time_local": "00:01",
-              "sample_measurement": 1.0,
-              "units_of_measure": "Micrograms",
-              "sample_duration": "24 HOUR",
-              "detection_limit": null,
-              "uncertainty": null,
-              "method_type": "FRM",
-              "method_code": "145",
-              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
-              "date_of_last_change": "2019-02-13",
-              "qualifiers": null,
-              "latitude": 33.284928,
-              "longitude": -85.803608,
-              "datum": "NAD83",
-              "local_site_name": "ASHLAND",
-              "address": "ASHLAND AIRPORT",
-              "state_name": "Alabama",
-              "county_name": "Clay",
-              "city_name": "Ashland",
-              "cbsa_code": null,
-              "cbsa_name": null,
-              "csa_code": null,
-              "csa_name": null,
-              "tribal_code": null,
-              "tribe_name": null,
-              "monitor_type": null,
-              "pqao_code": "0013",
-              "pqao": "Al Dept Of Env Mgt",
-              "monitoring_agency_code": "0013",
-              "monitoring_agency": "Al Dept Of Env Mgt",
-              "analyzing_agency_code": "0013",
-              "analyzing_agency": "Al Dept Of Env Mgt",
-              "networks": null
-            },
-            {
-              "state_code": "01",
-              "county_code": "033",
-              "site_number": "1002",
-              "parameter_code": "88101",
-              "poc": 1,
-              "parameter_name": "PM2.5 - Local Conditions",
-              "blank_type": "FIELD",
-              "date_local": "2018-01-06",
-              "time_local": "00:01",
-              "sample_measurement": 1.0,
-              "units_of_measure": "Micrograms",
-              "sample_duration": "24 HOUR",
-              "detection_limit": null,
-              "uncertainty": null,
-              "method_type": "FRM",
-              "method_code": "145",
-              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
-              "date_of_last_change": "2019-02-13",
-              "qualifiers": null,
-              "latitude": 34.762619,
-              "longitude": -87.638097,
-              "datum": "NAD83",
-              "local_site_name": "MUSCLE SHOALS",
-              "address": "WILSON DAM RD AND 2ND ST.",
-              "state_name": "Alabama",
-              "county_name": "Colbert",
-              "city_name": "Muscle Shoals",
-              "cbsa_code": "22520",
-              "cbsa_name": "Florence-Muscle Shoals, AL",
-              "csa_code": null,
-              "csa_name": null,
-              "tribal_code": null,
-              "tribe_name": null,
-              "monitor_type": null,
-              "pqao_code": "0013",
-              "pqao": "Al Dept Of Env Mgt",
-              "monitoring_agency_code": "0013",
-              "monitoring_agency": "Al Dept Of Env Mgt",
-              "analyzing_agency_code": "0013",
-              "analyzing_agency": "Al Dept Of Env Mgt",
-              "networks": null
-            },
             {
               "state_code": "01",
               "county_code": "101",
@@ -328,6 +199,135 @@ http_interactions:
               "tribal_code": null,
               "tribe_name": null,
               "monitor_type": "SLAMS",
+              "pqao_code": "0013",
+              "pqao": "Al Dept Of Env Mgt",
+              "monitoring_agency_code": "0013",
+              "monitoring_agency": "Al Dept Of Env Mgt",
+              "analyzing_agency_code": "0013",
+              "analyzing_agency": "Al Dept Of Env Mgt",
+              "networks": null
+            },
+            {
+              "state_code": "01",
+              "county_code": "027",
+              "site_number": "0001",
+              "parameter_code": "88101",
+              "poc": 1,
+              "parameter_name": "PM2.5 - Local Conditions",
+              "blank_type": "TRIP",
+              "date_local": "2018-01-03",
+              "time_local": "00:00",
+              "sample_measurement": -4.0,
+              "units_of_measure": "Micrograms",
+              "sample_duration": "24 HOUR",
+              "detection_limit": null,
+              "uncertainty": null,
+              "method_type": "FRM",
+              "method_code": "145",
+              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
+              "date_of_last_change": "2019-02-13",
+              "qualifiers": null,
+              "latitude": 33.284928,
+              "longitude": -85.803608,
+              "datum": "NAD83",
+              "local_site_name": "ASHLAND",
+              "address": "ASHLAND AIRPORT",
+              "state_name": "Alabama",
+              "county_name": "Clay",
+              "city_name": "Ashland",
+              "cbsa_code": null,
+              "cbsa_name": null,
+              "csa_code": null,
+              "csa_name": null,
+              "tribal_code": null,
+              "tribe_name": null,
+              "monitor_type": null,
+              "pqao_code": "0013",
+              "pqao": "Al Dept Of Env Mgt",
+              "monitoring_agency_code": "0013",
+              "monitoring_agency": "Al Dept Of Env Mgt",
+              "analyzing_agency_code": "0013",
+              "analyzing_agency": "Al Dept Of Env Mgt",
+              "networks": null
+            },
+            {
+              "state_code": "01",
+              "county_code": "027",
+              "site_number": "0001",
+              "parameter_code": "88101",
+              "poc": 1,
+              "parameter_name": "PM2.5 - Local Conditions",
+              "blank_type": "FIELD",
+              "date_local": "2018-01-06",
+              "time_local": "00:01",
+              "sample_measurement": 1.0,
+              "units_of_measure": "Micrograms",
+              "sample_duration": "24 HOUR",
+              "detection_limit": null,
+              "uncertainty": null,
+              "method_type": "FRM",
+              "method_code": "145",
+              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
+              "date_of_last_change": "2019-02-13",
+              "qualifiers": null,
+              "latitude": 33.284928,
+              "longitude": -85.803608,
+              "datum": "NAD83",
+              "local_site_name": "ASHLAND",
+              "address": "ASHLAND AIRPORT",
+              "state_name": "Alabama",
+              "county_name": "Clay",
+              "city_name": "Ashland",
+              "cbsa_code": null,
+              "cbsa_name": null,
+              "csa_code": null,
+              "csa_name": null,
+              "tribal_code": null,
+              "tribe_name": null,
+              "monitor_type": null,
+              "pqao_code": "0013",
+              "pqao": "Al Dept Of Env Mgt",
+              "monitoring_agency_code": "0013",
+              "monitoring_agency": "Al Dept Of Env Mgt",
+              "analyzing_agency_code": "0013",
+              "analyzing_agency": "Al Dept Of Env Mgt",
+              "networks": null
+            },
+            {
+              "state_code": "01",
+              "county_code": "033",
+              "site_number": "1002",
+              "parameter_code": "88101",
+              "poc": 1,
+              "parameter_name": "PM2.5 - Local Conditions",
+              "blank_type": "FIELD",
+              "date_local": "2018-01-06",
+              "time_local": "00:01",
+              "sample_measurement": 1.0,
+              "units_of_measure": "Micrograms",
+              "sample_duration": "24 HOUR",
+              "detection_limit": null,
+              "uncertainty": null,
+              "method_type": "FRM",
+              "method_code": "145",
+              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
+              "date_of_last_change": "2019-02-13",
+              "qualifiers": null,
+              "latitude": 34.762619,
+              "longitude": -87.638097,
+              "datum": "NAD83",
+              "local_site_name": "MUSCLE SHOALS",
+              "address": "WILSON DAM RD AND 2ND ST.",
+              "state_name": "Alabama",
+              "county_name": "Colbert",
+              "city_name": "Muscle Shoals",
+              "cbsa_code": "22520",
+              "cbsa_name": "Florence-Muscle Shoals, AL",
+              "csa_code": null,
+              "csa_name": null,
+              "tribal_code": null,
+              "tribe_name": null,
+              "monitor_type": null,
               "pqao_code": "0013",
               "pqao": "Al Dept Of Env Mgt",
               "monitoring_agency_code": "0013",
@@ -644,10 +644,10 @@ http_interactions:
               "parameter_code": "88101",
               "poc": 1,
               "parameter_name": "PM2.5 - Local Conditions",
-              "blank_type": "FIELD",
+              "blank_type": "TRIP",
               "date_local": "2018-01-04",
-              "time_local": "00:01",
-              "sample_measurement": 3.0,
+              "time_local": "00:00",
+              "sample_measurement": 2.0,
               "units_of_measure": "Micrograms",
               "sample_duration": "24 HOUR",
               "detection_limit": null,
@@ -687,10 +687,10 @@ http_interactions:
               "parameter_code": "88101",
               "poc": 1,
               "parameter_name": "PM2.5 - Local Conditions",
-              "blank_type": "TRIP",
+              "blank_type": "FIELD",
               "date_local": "2018-01-04",
-              "time_local": "00:00",
-              "sample_measurement": 2.0,
+              "time_local": "00:01",
+              "sample_measurement": 3.0,
               "units_of_measure": "Micrograms",
               "sample_duration": "24 HOUR",
               "detection_limit": null,
@@ -854,7 +854,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-29 19:05:50
+  recorded_at: 2026-12-30 20:15:19
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaCollocatedAssessments/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20130101&edate=20130131&pqao=0013
@@ -864,7 +864,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Tue, 29 Dec 2026 19:05:55 GMT
+      Date: Wed, 30 Dec 2026 20:15:24 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -877,7 +877,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 83f3c537-75cf-45df-ba27-4b10ac385619
+      X-Request-Id: 3c933431-396f-41a6-9185-4132e5cdac42
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -885,7 +885,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-29T14:05:55-05:00",
+              "request_time": "2026-12-30T15:15:24-05:00",
               "url": "https://aqs.epa.gov/data/api/qaCollocatedAssessments/byPQAO?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20130101&edate=20130131&pqao=0013",
               "rows": 30
             }
@@ -2153,7 +2153,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-29 19:05:55
+  recorded_at: 2026-12-30 20:15:24
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaFlowRateAudits/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&pqao=0550
@@ -2163,7 +2163,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Tue, 29 Dec 2026 19:06:02 GMT
+      Date: Wed, 30 Dec 2026 20:15:31 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -2176,7 +2176,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 90d001f9-1254-47f4-b8dd-ebd69df026e4
+      X-Request-Id: 984c9703-13f7-4baf-aebc-3c114507b43e
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -2184,7 +2184,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-29T14:06:02-05:00",
+              "request_time": "2026-12-30T15:15:31-05:00",
               "url": "https://aqs.epa.gov/data/api/qaFlowRateAudits/byPQAO?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20180101&edate=20180131&pqao=0550",
               "rows": 3
             }
@@ -2318,7 +2318,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-29 19:06:01
+  recorded_at: 2026-12-30 20:15:31
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaFlowRateVerifications/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&pqao=0013
@@ -2328,7 +2328,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Tue, 29 Dec 2026 19:06:07 GMT
+      Date: Wed, 30 Dec 2026 20:15:36 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -2341,7 +2341,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 95989a4f-786c-4121-b8f9-eda33fdfaf9b
+      X-Request-Id: 6775f16b-da80-4742-9cb8-c07c7c1900f3
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -2349,7 +2349,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-29T14:06:07-05:00",
+              "request_time": "2026-12-30T15:15:36-05:00",
               "url": "https://aqs.epa.gov/data/api/qaFlowRateVerifications/byPQAO?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20180101&edate=20180131&pqao=0013",
               "rows": 21
             }
@@ -3281,7 +3281,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-29 19:06:07
+  recorded_at: 2026-12-30 20:15:36
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaOnePointQcRawData/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20180101&edate=20180131&pqao=0660
@@ -3291,7 +3291,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Tue, 29 Dec 2026 19:06:13 GMT
+      Date: Wed, 30 Dec 2026 20:15:43 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -3304,7 +3304,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: f85207cd-ac86-4459-ba2b-a4d0d218c67a
+      X-Request-Id: 61e09312-1ba8-4b9b-abbf-f884e53e7434
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -3312,7 +3312,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-29T14:06:13-05:00",
+              "request_time": "2026-12-30T15:15:42-05:00",
               "url": "https://aqs.epa.gov/data/api/qaOnePointQcRawData/byPQAO?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=44201&bdate=20180101&edate=20180131&pqao=0660",
               "rows": 60
             }
@@ -3624,6 +3624,158 @@ http_interactions:
             },
             {
               "state_code": "25",
+              "county_code": "009",
+              "site_number": "2006",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-02",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 30.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": 0.0,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 42.474642,
+              "longitude": -70.970816,
+              "datum": "WGS84",
+              "local_site_name": "LYNN WATER TREATMENT PLANT",
+              "site_address": "390 PARKLAND",
+              "state": "Massachusetts",
+              "county": "Essex",
+              "city": "Lynn",
+              "cbsa_code": "14460",
+              "cbsa": "Boston-Cambridge-Newton, MA-NH",
+              "csa_code": "148",
+              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
+              "county_code": "009",
+              "site_number": "2006",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-11",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 30.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": 0.0,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 42.474642,
+              "longitude": -70.970816,
+              "datum": "WGS84",
+              "local_site_name": "LYNN WATER TREATMENT PLANT",
+              "site_address": "390 PARKLAND",
+              "state": "Massachusetts",
+              "county": "Essex",
+              "city": "Lynn",
+              "cbsa_code": "14460",
+              "cbsa": "Boston-Cambridge-Newton, MA-NH",
+              "csa_code": "148",
+              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
+              "county_code": "009",
+              "site_number": "2006",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-20",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 31.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": 3.33,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 42.474642,
+              "longitude": -70.970816,
+              "datum": "WGS84",
+              "local_site_name": "LYNN WATER TREATMENT PLANT",
+              "site_address": "390 PARKLAND",
+              "state": "Massachusetts",
+              "county": "Essex",
+              "city": "Lynn",
+              "cbsa_code": "14460",
+              "cbsa": "Boston-Cambridge-Newton, MA-NH",
+              "csa_code": "148",
+              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
+              "county_code": "009",
+              "site_number": "2006",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-26",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 31.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": 3.33,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 42.474642,
+              "longitude": -70.970816,
+              "datum": "WGS84",
+              "local_site_name": "LYNN WATER TREATMENT PLANT",
+              "site_address": "390 PARKLAND",
+              "state": "Massachusetts",
+              "county": "Essex",
+              "city": "Lynn",
+              "cbsa_code": "14460",
+              "cbsa": "Boston-Cambridge-Newton, MA-NH",
+              "csa_code": "148",
+              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
               "county_code": "017",
               "site_number": "0009",
               "parameter_code": "44201",
@@ -3776,8 +3928,8 @@ http_interactions:
             },
             {
               "state_code": "25",
-              "county_code": "023",
-              "site_number": "0005",
+              "county_code": "021",
+              "site_number": "3003",
               "parameter_code": "44201",
               "poc": 1,
               "parameter": "Ozone",
@@ -3797,14 +3949,14 @@ http_interactions:
               "assessment_concentration": 30.0,
               "percent_difference": 0.0,
               "date_of_last_change": "2018-03-23",
-              "latitude": 42.065106,
-              "longitude": -71.012129,
+              "latitude": 42.211774,
+              "longitude": -71.11397,
               "datum": "WGS84",
-              "local_site_name": "Brockton Buckley",
-              "site_address": "170 Clinton Street(Buckley)",
+              "local_site_name": "BLUE HILL OBSERVATORY",
+              "site_address": "695 HILLSIDE ST Blue Hill Observatory",
               "state": "Massachusetts",
-              "county": "Plymouth",
-              "city": "Brockton",
+              "county": "Norfolk",
+              "city": "Milton",
               "cbsa_code": "14460",
               "cbsa": "Boston-Cambridge-Newton, MA-NH",
               "csa_code": "148",
@@ -3814,8 +3966,8 @@ http_interactions:
             },
             {
               "state_code": "25",
-              "county_code": "023",
-              "site_number": "0005",
+              "county_code": "021",
+              "site_number": "3003",
               "parameter_code": "44201",
               "poc": 1,
               "parameter": "Ozone",
@@ -3835,14 +3987,14 @@ http_interactions:
               "assessment_concentration": 30.0,
               "percent_difference": 0.0,
               "date_of_last_change": "2018-03-23",
-              "latitude": 42.065106,
-              "longitude": -71.012129,
+              "latitude": 42.211774,
+              "longitude": -71.11397,
               "datum": "WGS84",
-              "local_site_name": "Brockton Buckley",
-              "site_address": "170 Clinton Street(Buckley)",
+              "local_site_name": "BLUE HILL OBSERVATORY",
+              "site_address": "695 HILLSIDE ST Blue Hill Observatory",
               "state": "Massachusetts",
-              "county": "Plymouth",
-              "city": "Brockton",
+              "county": "Norfolk",
+              "city": "Milton",
               "cbsa_code": "14460",
               "cbsa": "Boston-Cambridge-Newton, MA-NH",
               "csa_code": "148",
@@ -3852,160 +4004,8 @@ http_interactions:
             },
             {
               "state_code": "25",
-              "county_code": "023",
-              "site_number": "0005",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-20",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 30.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": 0.0,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 42.065106,
-              "longitude": -71.012129,
-              "datum": "WGS84",
-              "local_site_name": "Brockton Buckley",
-              "site_address": "170 Clinton Street(Buckley)",
-              "state": "Massachusetts",
-              "county": "Plymouth",
-              "city": "Brockton",
-              "cbsa_code": "14460",
-              "cbsa": "Boston-Cambridge-Newton, MA-NH",
-              "csa_code": "148",
-              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "023",
-              "site_number": "0005",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-26",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 31.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": 3.33,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 42.065106,
-              "longitude": -71.012129,
-              "datum": "WGS84",
-              "local_site_name": "Brockton Buckley",
-              "site_address": "170 Clinton Street(Buckley)",
-              "state": "Massachusetts",
-              "county": "Plymouth",
-              "city": "Brockton",
-              "cbsa_code": "14460",
-              "cbsa": "Boston-Cambridge-Newton, MA-NH",
-              "csa_code": "148",
-              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "009",
-              "site_number": "2006",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-02",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 30.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": 0.0,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 42.474642,
-              "longitude": -70.970816,
-              "datum": "WGS84",
-              "local_site_name": "LYNN WATER TREATMENT PLANT",
-              "site_address": "390 PARKLAND",
-              "state": "Massachusetts",
-              "county": "Essex",
-              "city": "Lynn",
-              "cbsa_code": "14460",
-              "cbsa": "Boston-Cambridge-Newton, MA-NH",
-              "csa_code": "148",
-              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "009",
-              "site_number": "2006",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-11",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 30.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": 0.0,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 42.474642,
-              "longitude": -70.970816,
-              "datum": "WGS84",
-              "local_site_name": "LYNN WATER TREATMENT PLANT",
-              "site_address": "390 PARKLAND",
-              "state": "Massachusetts",
-              "county": "Essex",
-              "city": "Lynn",
-              "cbsa_code": "14460",
-              "cbsa": "Boston-Cambridge-Newton, MA-NH",
-              "csa_code": "148",
-              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "009",
-              "site_number": "2006",
+              "county_code": "021",
+              "site_number": "3003",
               "parameter_code": "44201",
               "poc": 1,
               "parameter": "Ozone",
@@ -4025,14 +4025,14 @@ http_interactions:
               "assessment_concentration": 30.0,
               "percent_difference": 3.33,
               "date_of_last_change": "2018-03-23",
-              "latitude": 42.474642,
-              "longitude": -70.970816,
+              "latitude": 42.211774,
+              "longitude": -71.11397,
               "datum": "WGS84",
-              "local_site_name": "LYNN WATER TREATMENT PLANT",
-              "site_address": "390 PARKLAND",
+              "local_site_name": "BLUE HILL OBSERVATORY",
+              "site_address": "695 HILLSIDE ST Blue Hill Observatory",
               "state": "Massachusetts",
-              "county": "Essex",
-              "city": "Lynn",
+              "county": "Norfolk",
+              "city": "Milton",
               "cbsa_code": "14460",
               "cbsa": "Boston-Cambridge-Newton, MA-NH",
               "csa_code": "148",
@@ -4042,8 +4042,8 @@ http_interactions:
             },
             {
               "state_code": "25",
-              "county_code": "009",
-              "site_number": "2006",
+              "county_code": "021",
+              "site_number": "3003",
               "parameter_code": "44201",
               "poc": 1,
               "parameter": "Ozone",
@@ -4059,18 +4059,18 @@ http_interactions:
               "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
               "unit_code": "008",
               "units_of_measure": "Parts per billion",
-              "monitor_concentration": 31.0,
+              "monitor_concentration": 30.0,
               "assessment_concentration": 30.0,
-              "percent_difference": 3.33,
+              "percent_difference": 0.0,
               "date_of_last_change": "2018-03-23",
-              "latitude": 42.474642,
-              "longitude": -70.970816,
+              "latitude": 42.211774,
+              "longitude": -71.11397,
               "datum": "WGS84",
-              "local_site_name": "LYNN WATER TREATMENT PLANT",
-              "site_address": "390 PARKLAND",
+              "local_site_name": "BLUE HILL OBSERVATORY",
+              "site_address": "695 HILLSIDE ST Blue Hill Observatory",
               "state": "Massachusetts",
-              "county": "Essex",
-              "city": "Lynn",
+              "county": "Norfolk",
+              "city": "Milton",
               "cbsa_code": "14460",
               "cbsa": "Boston-Cambridge-Newton, MA-NH",
               "csa_code": "148",
@@ -4232,8 +4232,8 @@ http_interactions:
             },
             {
               "state_code": "25",
-              "county_code": "021",
-              "site_number": "3003",
+              "county_code": "023",
+              "site_number": "0005",
               "parameter_code": "44201",
               "poc": 1,
               "parameter": "Ozone",
@@ -4253,14 +4253,14 @@ http_interactions:
               "assessment_concentration": 30.0,
               "percent_difference": 0.0,
               "date_of_last_change": "2018-03-23",
-              "latitude": 42.211774,
-              "longitude": -71.11397,
+              "latitude": 42.065106,
+              "longitude": -71.012129,
               "datum": "WGS84",
-              "local_site_name": "BLUE HILL OBSERVATORY",
-              "site_address": "695 HILLSIDE ST Blue Hill Observatory",
+              "local_site_name": "Brockton Buckley",
+              "site_address": "170 Clinton Street(Buckley)",
               "state": "Massachusetts",
-              "county": "Norfolk",
-              "city": "Milton",
+              "county": "Plymouth",
+              "city": "Brockton",
               "cbsa_code": "14460",
               "cbsa": "Boston-Cambridge-Newton, MA-NH",
               "csa_code": "148",
@@ -4270,8 +4270,8 @@ http_interactions:
             },
             {
               "state_code": "25",
-              "county_code": "021",
-              "site_number": "3003",
+              "county_code": "023",
+              "site_number": "0005",
               "parameter_code": "44201",
               "poc": 1,
               "parameter": "Ozone",
@@ -4291,14 +4291,14 @@ http_interactions:
               "assessment_concentration": 30.0,
               "percent_difference": 0.0,
               "date_of_last_change": "2018-03-23",
-              "latitude": 42.211774,
-              "longitude": -71.11397,
+              "latitude": 42.065106,
+              "longitude": -71.012129,
               "datum": "WGS84",
-              "local_site_name": "BLUE HILL OBSERVATORY",
-              "site_address": "695 HILLSIDE ST Blue Hill Observatory",
+              "local_site_name": "Brockton Buckley",
+              "site_address": "170 Clinton Street(Buckley)",
               "state": "Massachusetts",
-              "county": "Norfolk",
-              "city": "Milton",
+              "county": "Plymouth",
+              "city": "Brockton",
               "cbsa_code": "14460",
               "cbsa": "Boston-Cambridge-Newton, MA-NH",
               "csa_code": "148",
@@ -4308,8 +4308,8 @@ http_interactions:
             },
             {
               "state_code": "25",
-              "county_code": "021",
-              "site_number": "3003",
+              "county_code": "023",
+              "site_number": "0005",
               "parameter_code": "44201",
               "poc": 1,
               "parameter": "Ozone",
@@ -4325,18 +4325,18 @@ http_interactions:
               "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
               "unit_code": "008",
               "units_of_measure": "Parts per billion",
-              "monitor_concentration": 31.0,
+              "monitor_concentration": 30.0,
               "assessment_concentration": 30.0,
-              "percent_difference": 3.33,
+              "percent_difference": 0.0,
               "date_of_last_change": "2018-03-23",
-              "latitude": 42.211774,
-              "longitude": -71.11397,
+              "latitude": 42.065106,
+              "longitude": -71.012129,
               "datum": "WGS84",
-              "local_site_name": "BLUE HILL OBSERVATORY",
-              "site_address": "695 HILLSIDE ST Blue Hill Observatory",
+              "local_site_name": "Brockton Buckley",
+              "site_address": "170 Clinton Street(Buckley)",
               "state": "Massachusetts",
-              "county": "Norfolk",
-              "city": "Milton",
+              "county": "Plymouth",
+              "city": "Brockton",
               "cbsa_code": "14460",
               "cbsa": "Boston-Cambridge-Newton, MA-NH",
               "csa_code": "148",
@@ -4346,8 +4346,8 @@ http_interactions:
             },
             {
               "state_code": "25",
-              "county_code": "021",
-              "site_number": "3003",
+              "county_code": "023",
+              "site_number": "0005",
               "parameter_code": "44201",
               "poc": 1,
               "parameter": "Ozone",
@@ -4363,18 +4363,18 @@ http_interactions:
               "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
               "unit_code": "008",
               "units_of_measure": "Parts per billion",
-              "monitor_concentration": 30.0,
+              "monitor_concentration": 31.0,
               "assessment_concentration": 30.0,
-              "percent_difference": 0.0,
+              "percent_difference": 3.33,
               "date_of_last_change": "2018-03-23",
-              "latitude": 42.211774,
-              "longitude": -71.11397,
+              "latitude": 42.065106,
+              "longitude": -71.012129,
               "datum": "WGS84",
-              "local_site_name": "BLUE HILL OBSERVATORY",
-              "site_address": "695 HILLSIDE ST Blue Hill Observatory",
+              "local_site_name": "Brockton Buckley",
+              "site_address": "170 Clinton Street(Buckley)",
               "state": "Massachusetts",
-              "county": "Norfolk",
-              "city": "Milton",
+              "county": "Plymouth",
+              "city": "Brockton",
               "cbsa_code": "14460",
               "cbsa": "Boston-Cambridge-Newton, MA-NH",
               "csa_code": "148",
@@ -4531,6 +4531,158 @@ http_interactions:
               "cbsa": "Greenfield Town, MA",
               "csa_code": "521",
               "csa": "Springfield-Greenfield Town, MA",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
+              "county_code": "005",
+              "site_number": "1004",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-02",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 30.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": 0.0,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 41.685707,
+              "longitude": -71.169235,
+              "datum": "WGS84",
+              "local_site_name": "FALL RIVER",
+              "site_address": "659 GLOBE ST",
+              "state": "Massachusetts",
+              "county": "Bristol",
+              "city": "Fall River",
+              "cbsa_code": "39300",
+              "cbsa": "Providence-Warwick, RI-MA",
+              "csa_code": "148",
+              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
+              "county_code": "005",
+              "site_number": "1004",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-11",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 29.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": -3.33,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 41.685707,
+              "longitude": -71.169235,
+              "datum": "WGS84",
+              "local_site_name": "FALL RIVER",
+              "site_address": "659 GLOBE ST",
+              "state": "Massachusetts",
+              "county": "Bristol",
+              "city": "Fall River",
+              "cbsa_code": "39300",
+              "cbsa": "Providence-Warwick, RI-MA",
+              "csa_code": "148",
+              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
+              "county_code": "005",
+              "site_number": "1004",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-20",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 29.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": -3.33,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 41.685707,
+              "longitude": -71.169235,
+              "datum": "WGS84",
+              "local_site_name": "FALL RIVER",
+              "site_address": "659 GLOBE ST",
+              "state": "Massachusetts",
+              "county": "Bristol",
+              "city": "Fall River",
+              "cbsa_code": "39300",
+              "cbsa": "Providence-Warwick, RI-MA",
+              "csa_code": "148",
+              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
+              "county_code": "005",
+              "site_number": "1004",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-26",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 29.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": -3.33,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 41.685707,
+              "longitude": -71.169235,
+              "datum": "WGS84",
+              "local_site_name": "FALL RIVER",
+              "site_address": "659 GLOBE ST",
+              "state": "Massachusetts",
+              "county": "Bristol",
+              "city": "Fall River",
+              "cbsa_code": "39300",
+              "cbsa": "Providence-Warwick, RI-MA",
+              "csa_code": "148",
+              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
               "tribal_code": null,
               "tribe": null
             },
@@ -4683,310 +4835,6 @@ http_interactions:
               "cbsa": "Providence-Warwick, RI-MA",
               "csa_code": "148",
               "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "005",
-              "site_number": "1004",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-02",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 30.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": 0.0,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 41.685707,
-              "longitude": -71.169235,
-              "datum": "WGS84",
-              "local_site_name": "FALL RIVER",
-              "site_address": "659 GLOBE ST",
-              "state": "Massachusetts",
-              "county": "Bristol",
-              "city": "Fall River",
-              "cbsa_code": "39300",
-              "cbsa": "Providence-Warwick, RI-MA",
-              "csa_code": "148",
-              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "005",
-              "site_number": "1004",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-11",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 29.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": -3.33,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 41.685707,
-              "longitude": -71.169235,
-              "datum": "WGS84",
-              "local_site_name": "FALL RIVER",
-              "site_address": "659 GLOBE ST",
-              "state": "Massachusetts",
-              "county": "Bristol",
-              "city": "Fall River",
-              "cbsa_code": "39300",
-              "cbsa": "Providence-Warwick, RI-MA",
-              "csa_code": "148",
-              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "005",
-              "site_number": "1004",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-20",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 29.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": -3.33,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 41.685707,
-              "longitude": -71.169235,
-              "datum": "WGS84",
-              "local_site_name": "FALL RIVER",
-              "site_address": "659 GLOBE ST",
-              "state": "Massachusetts",
-              "county": "Bristol",
-              "city": "Fall River",
-              "cbsa_code": "39300",
-              "cbsa": "Providence-Warwick, RI-MA",
-              "csa_code": "148",
-              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "005",
-              "site_number": "1004",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-26",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 29.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": -3.33,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 41.685707,
-              "longitude": -71.169235,
-              "datum": "WGS84",
-              "local_site_name": "FALL RIVER",
-              "site_address": "659 GLOBE ST",
-              "state": "Massachusetts",
-              "county": "Bristol",
-              "city": "Fall River",
-              "cbsa_code": "39300",
-              "cbsa": "Providence-Warwick, RI-MA",
-              "csa_code": "148",
-              "csa": "Boston-Worcester-Providence, MA-RI-NH-CT",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "015",
-              "site_number": "4002",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-02",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 31.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": 3.33,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 42.298493,
-              "longitude": -72.334079,
-              "datum": "WGS84",
-              "local_site_name": "QUABBIN RES",
-              "site_address": "QUABBIN SUMMIT",
-              "state": "Massachusetts",
-              "county": "Hampshire",
-              "city": "Ware (census name for Ware Center)",
-              "cbsa_code": "44140",
-              "cbsa": "Springfield, MA",
-              "csa_code": "521",
-              "csa": "Springfield-Greenfield Town, MA",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "015",
-              "site_number": "4002",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-11",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 31.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": 3.33,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 42.298493,
-              "longitude": -72.334079,
-              "datum": "WGS84",
-              "local_site_name": "QUABBIN RES",
-              "site_address": "QUABBIN SUMMIT",
-              "state": "Massachusetts",
-              "county": "Hampshire",
-              "city": "Ware (census name for Ware Center)",
-              "cbsa_code": "44140",
-              "cbsa": "Springfield, MA",
-              "csa_code": "521",
-              "csa": "Springfield-Greenfield Town, MA",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "015",
-              "site_number": "4002",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-20",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 31.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": 3.33,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 42.298493,
-              "longitude": -72.334079,
-              "datum": "WGS84",
-              "local_site_name": "QUABBIN RES",
-              "site_address": "QUABBIN SUMMIT",
-              "state": "Massachusetts",
-              "county": "Hampshire",
-              "city": "Ware (census name for Ware Center)",
-              "cbsa_code": "44140",
-              "cbsa": "Springfield, MA",
-              "csa_code": "521",
-              "csa": "Springfield-Greenfield Town, MA",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "25",
-              "county_code": "015",
-              "site_number": "4002",
-              "parameter_code": "44201",
-              "poc": 1,
-              "parameter": "Ozone",
-              "assessment_date": "2018-01-26",
-              "assessment_number": 1,
-              "method_code": "087",
-              "method": "ULTRA VIOLET ABSORPTION",
-              "performing_agency_code": "660",
-              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
-              "pqao_code": "0660",
-              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "monitoring_agency_code": "0660",
-              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
-              "unit_code": "008",
-              "units_of_measure": "Parts per billion",
-              "monitor_concentration": 31.0,
-              "assessment_concentration": 30.0,
-              "percent_difference": 3.33,
-              "date_of_last_change": "2018-03-23",
-              "latitude": 42.298493,
-              "longitude": -72.334079,
-              "datum": "WGS84",
-              "local_site_name": "QUABBIN RES",
-              "site_address": "QUABBIN SUMMIT",
-              "state": "Massachusetts",
-              "county": "Hampshire",
-              "city": "Ware (census name for Ware Center)",
-              "cbsa_code": "44140",
-              "cbsa": "Springfield, MA",
-              "csa_code": "521",
-              "csa": "Springfield-Greenfield Town, MA",
               "tribal_code": null,
               "tribe": null
             },
@@ -5135,6 +4983,158 @@ http_interactions:
               "state": "Massachusetts",
               "county": "Hampden",
               "city": "Chicopee",
+              "cbsa_code": "44140",
+              "cbsa": "Springfield, MA",
+              "csa_code": "521",
+              "csa": "Springfield-Greenfield Town, MA",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
+              "county_code": "015",
+              "site_number": "4002",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-02",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 31.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": 3.33,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 42.298493,
+              "longitude": -72.334079,
+              "datum": "WGS84",
+              "local_site_name": "QUABBIN RES",
+              "site_address": "QUABBIN SUMMIT",
+              "state": "Massachusetts",
+              "county": "Hampshire",
+              "city": "Ware (census name for Ware Center)",
+              "cbsa_code": "44140",
+              "cbsa": "Springfield, MA",
+              "csa_code": "521",
+              "csa": "Springfield-Greenfield Town, MA",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
+              "county_code": "015",
+              "site_number": "4002",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-11",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 31.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": 3.33,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 42.298493,
+              "longitude": -72.334079,
+              "datum": "WGS84",
+              "local_site_name": "QUABBIN RES",
+              "site_address": "QUABBIN SUMMIT",
+              "state": "Massachusetts",
+              "county": "Hampshire",
+              "city": "Ware (census name for Ware Center)",
+              "cbsa_code": "44140",
+              "cbsa": "Springfield, MA",
+              "csa_code": "521",
+              "csa": "Springfield-Greenfield Town, MA",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
+              "county_code": "015",
+              "site_number": "4002",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-20",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 31.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": 3.33,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 42.298493,
+              "longitude": -72.334079,
+              "datum": "WGS84",
+              "local_site_name": "QUABBIN RES",
+              "site_address": "QUABBIN SUMMIT",
+              "state": "Massachusetts",
+              "county": "Hampshire",
+              "city": "Ware (census name for Ware Center)",
+              "cbsa_code": "44140",
+              "cbsa": "Springfield, MA",
+              "csa_code": "521",
+              "csa": "Springfield-Greenfield Town, MA",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "25",
+              "county_code": "015",
+              "site_number": "4002",
+              "parameter_code": "44201",
+              "poc": 1,
+              "parameter": "Ozone",
+              "assessment_date": "2018-01-26",
+              "assessment_number": 1,
+              "method_code": "087",
+              "method": "ULTRA VIOLET ABSORPTION",
+              "performing_agency_code": "660",
+              "performing_agency": "Yerington Paiute Tribe of Yerington Colony & Campbell Ranch, NV",
+              "pqao_code": "0660",
+              "pqao": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "monitoring_agency_code": "0660",
+              "monitoring_agency": "Mass Dept Environmental Protection-Div Air Quality Control",
+              "unit_code": "008",
+              "units_of_measure": "Parts per billion",
+              "monitor_concentration": 31.0,
+              "assessment_concentration": 30.0,
+              "percent_difference": 3.33,
+              "date_of_last_change": "2018-03-23",
+              "latitude": 42.298493,
+              "longitude": -72.334079,
+              "datum": "WGS84",
+              "local_site_name": "QUABBIN RES",
+              "site_address": "QUABBIN SUMMIT",
+              "state": "Massachusetts",
+              "county": "Hampshire",
+              "city": "Ware (census name for Ware Center)",
               "cbsa_code": "44140",
               "cbsa": "Springfield, MA",
               "csa_code": "521",
@@ -5600,7 +5600,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-29 19:06:13
+  recorded_at: 2026-12-30 20:15:43
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaPepAudits/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20170601&edate=20170630&pqao=0013
@@ -5610,7 +5610,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Tue, 29 Dec 2026 19:06:20 GMT
+      Date: Wed, 30 Dec 2026 20:15:49 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -5623,7 +5623,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: d83c558c-4484-4348-9c67-3503db5ab1a0
+      X-Request-Id: 482ea35a-14e7-4ef9-80d0-862d4c5be81d
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -5631,7 +5631,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-29T14:06:20-05:00",
+              "request_time": "2026-12-30T15:15:48-05:00",
               "url": "https://aqs.epa.gov/data/api/qaPepAudits/byPQAO?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20170601&edate=20170630&pqao=0013",
               "rows": 2
             }
@@ -5727,7 +5727,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-29 19:06:20
+  recorded_at: 2026-12-30 20:15:49
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaCollocatedAssessments/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20130101&edate=20130131&pqao=0013
@@ -5737,7 +5737,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Tue, 29 Dec 2026 19:06:26 GMT
+      Date: Wed, 30 Dec 2026 20:15:54 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -5750,7 +5750,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 95ef9851-083e-4dc1-b011-2c7d1dec997b
+      X-Request-Id: 8d7239c1-72b2-4e24-8eb6-a9a18cf76948
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -5758,7 +5758,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-29T14:06:25-05:00",
+              "request_time": "2026-12-30T15:15:54-05:00",
               "url": "https://aqs.epa.gov/data/api/qaCollocatedAssessments/byPQAO?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20130101&edate=20130131&pqao=0013",
               "rows": 30
             }
@@ -7026,7 +7026,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-29 19:06:25
+  recorded_at: 2026-12-30 20:15:54
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaAnnualPerformanceEvaluations/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170101&edate=20171231&pqao=0013
@@ -7036,7 +7036,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Tue, 29 Dec 2026 19:06:32 GMT
+      Date: Wed, 30 Dec 2026 20:16:01 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -7049,7 +7049,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: f44e5a07-50b8-41a7-bbb7-7622470e5fc2
+      X-Request-Id: 63e7a27e-8ec3-4574-b009-6af584ce13ec
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -7057,7 +7057,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-29T14:06:32-05:00",
+              "request_time": "2026-12-30T15:16:00-05:00",
               "url": "https://aqs.epa.gov/data/api/qaAnnualPerformanceEvaluations/byPQAO?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=44201&bdate=20170101&edate=20171231&pqao=0013",
               "rows": 52
             }
@@ -10185,7 +10185,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-29 19:06:32
+  recorded_at: 2026-12-30 20:16:01
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/transactionsQaAnnualPerformanceEvaluations/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170101&edate=20171231&pqao=0013
@@ -10195,7 +10195,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Tue, 29 Dec 2026 19:06:37 GMT
+      Date: Wed, 30 Dec 2026 20:16:06 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -10208,7 +10208,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: bcadae03-b85b-40b6-a563-71ebaca85031
+      X-Request-Id: 4ecb8ca1-cb3d-4e42-a6b0-d43a4a96e308
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -10216,7 +10216,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-29T14:06:37-05:00",
+              "request_time": "2026-12-30T15:16:06-05:00",
               "url": "https://aqs.epa.gov/data/api/transactionsQaAnnualPerformanceEvaluations/byPQAO?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=44201&bdate=20170101&edate=20171231&pqao=0013",
               "rows": 52
             }
@@ -12512,5 +12512,5 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-29 19:06:37
+  recorded_at: 2026-12-30 20:16:06
 recorded_with: VCR-vcr/2.1.0
