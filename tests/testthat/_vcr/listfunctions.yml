@@ -8,7 +8,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:20:00 GMT
+      Date: Wed, 30 Dec 2026 21:39:53 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -21,7 +21,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 52cf06f1-e8c1-43a9-8af5-55ab12975227
+      X-Request-Id: 0037859a-f458-4688-8f7e-dcde327aaec7
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -29,15 +29,15 @@ http_interactions:
           "Header": [
             {
               "status": "API service is up and running healthy. Status: connection_pool: size: 5, connections: 1, in use: 1, waiting_in_queue: 0",
-              "request_time": "2026-12-30T15:20:00-05:00",
-              "url": "http://aqs.epa.gov/api/metaData/isAvailable?email=aqsdatamart_packages%40epa.gov&key=<redacted>"
+              "request_time": "2026-12-30T16:39:53-05:00",
+              "url": "http://aqs.epa.gov/api/metaData/isAvailable?email=<redacted>&key=<redacted>"
             }
           ],
           "Data": [
 
           ]
         }
-  recorded_at: 2026-12-30 20:20:00
+  recorded_at: 2026-12-30 21:39:53
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/metaData/fieldsByService?email=%3Credacted%3E&key=%3Credacted%3E&service=list
@@ -47,7 +47,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:20:06 GMT
+      Date: Wed, 30 Dec 2026 21:39:59 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -60,7 +60,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 22598069-5754-49cf-baf1-88c4088b5979
+      X-Request-Id: 89d96d06-57f7-4015-8550-c3db7320c355
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -68,8 +68,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:20:06-05:00",
-              "url": "https://aqs.epa.gov/data/api/metaData/fieldsByService?email=aqsdatamart_packages%40epa.gov&key=<redacted>&service=list",
+              "request_time": "2026-12-30T16:39:59-05:00",
+              "url": "https://aqs.epa.gov/data/api/metaData/fieldsByService?email=<redacted>&key=<redacted>&service=list",
               "rows": 2
             }
           ],
@@ -84,7 +84,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:20:06
+  recorded_at: 2026-12-30 21:39:59
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/metaData/issues?email=%3Credacted%3E&key=%3Credacted%3E
@@ -94,7 +94,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:20:12 GMT
+      Date: Wed, 30 Dec 2026 21:40:05 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -107,7 +107,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 970cfa3e-2611-46d1-83fd-dc37798739ec
+      X-Request-Id: b240f346-0cbf-47b4-8f41-c0d2e4238b2b
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -115,8 +115,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:20:12-05:00",
-              "url": "https://aqs.epa.gov/data/api/metaData/issues?email=aqsdatamart_packages%40epa.gov&key=<redacted>",
+              "request_time": "2026-12-30T16:40:05-05:00",
+              "url": "https://aqs.epa.gov/data/api/metaData/issues?email=<redacted>&key=<redacted>",
               "rows": 1
             }
           ],
@@ -128,7 +128,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:20:12
+  recorded_at: 2026-12-30 21:40:05
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/metaData/revisionHistory?email=%3Credacted%3E&key=%3Credacted%3E
@@ -138,7 +138,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:20:19 GMT
+      Date: Wed, 30 Dec 2026 21:40:12 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -151,7 +151,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: d6bc8765-ad4a-4089-9472-9fae2251068b
+      X-Request-Id: e6355a94-78ed-4319-920d-7cb4418a96da
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -159,8 +159,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:20:18-05:00",
-              "url": "https://aqs.epa.gov/data/api/metaData/revisionHistory?email=aqsdatamart_packages%40epa.gov&key=<redacted>",
+              "request_time": "2026-12-30T16:40:12-05:00",
+              "url": "https://aqs.epa.gov/data/api/metaData/revisionHistory?email=<redacted>&key=<redacted>",
               "rows": 22
             }
           ],
@@ -299,7 +299,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:20:19
+  recorded_at: 2026-12-30 21:40:12
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/list/states?email=%3Credacted%3E&key=%3Credacted%3E
@@ -309,7 +309,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:20:24 GMT
+      Date: Wed, 30 Dec 2026 21:40:17 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -322,7 +322,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 57d14b25-6219-4b54-9d7d-ce10e5a30537
+      X-Request-Id: e9f5afc8-2ccd-4ee6-abb4-ed6a9e0f5977
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -330,8 +330,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:20:24-05:00",
-              "url": "https://aqs.epa.gov/data/api/list/states?email=aqsdatamart_packages%40epa.gov&key=<redacted>",
+              "request_time": "2026-12-30T16:40:17-05:00",
+              "url": "https://aqs.epa.gov/data/api/list/states?email=<redacted>&key=<redacted>",
               "rows": 56
             }
           ],
@@ -562,7 +562,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:20:24
+  recorded_at: 2026-12-30 21:40:17
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/list/countiesByState?email=%3Credacted%3E&key=%3Credacted%3E&state=40
@@ -572,7 +572,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:20:30 GMT
+      Date: Wed, 30 Dec 2026 21:40:23 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -585,7 +585,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 87c73495-ad4c-4f91-8990-bf87e0eb6848
+      X-Request-Id: 436bd0bd-b13f-49fb-825a-3378f42d6298
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -593,8 +593,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:20:30-05:00",
-              "url": "https://aqs.epa.gov/data/api/list/countiesByState?email=aqsdatamart_packages%40epa.gov&key=<redacted>&state=40",
+              "request_time": "2026-12-30T16:40:23-05:00",
+              "url": "https://aqs.epa.gov/data/api/list/countiesByState?email=<redacted>&key=<redacted>&state=40",
               "rows": 77
             }
           ],
@@ -909,7 +909,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:20:30
+  recorded_at: 2026-12-30 21:40:23
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/list/mas?email=%3Credacted%3E&key=%3Credacted%3E
@@ -919,7 +919,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:20:36 GMT
+      Date: Wed, 30 Dec 2026 21:40:29 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -932,7 +932,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: bea5bc34-451c-4328-84b2-ad742f4b9193
+      X-Request-Id: 3d27c7a1-3c60-4d69-94c5-be8cc5fb5a74
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -940,8 +940,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:20:36-05:00",
-              "url": "https://aqs.epa.gov/data/api/list/mas?email=aqsdatamart_packages%40epa.gov&key=<redacted>",
+              "request_time": "2026-12-30T16:40:29-05:00",
+              "url": "https://aqs.epa.gov/data/api/list/mas?email=<redacted>&key=<redacted>",
               "rows": 383
             }
           ],
@@ -2480,7 +2480,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:20:36
+  recorded_at: 2026-12-30 21:40:29
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/list/pqaos?email=%3Credacted%3E&key=%3Credacted%3E
@@ -2490,7 +2490,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:20:42 GMT
+      Date: Wed, 30 Dec 2026 21:40:36 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -2503,7 +2503,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: ad6bc5ed-1bb4-4a22-a0e4-59b4badb8ff1
+      X-Request-Id: 6187e9e4-e425-4e86-84f5-62f91dd8e3fc
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -2511,8 +2511,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:20:42-05:00",
-              "url": "https://aqs.epa.gov/data/api/list/pqaos?email=aqsdatamart_packages%40epa.gov&key=<redacted>",
+              "request_time": "2026-12-30T16:40:36-05:00",
+              "url": "https://aqs.epa.gov/data/api/list/pqaos?email=<redacted>&key=<redacted>",
               "rows": 774
             }
           ],
@@ -5615,7 +5615,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:20:42
+  recorded_at: 2026-12-30 21:40:36
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/list/cbsas?email=%3Credacted%3E&key=%3Credacted%3E
@@ -5625,7 +5625,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:20:49 GMT
+      Date: Wed, 30 Dec 2026 21:40:41 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -5638,7 +5638,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 1c12d3af-35cf-4e13-8bb3-e9aa1f650e74
+      X-Request-Id: 4924b222-e0f7-4843-9aad-c52076ee8e01
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -5646,8 +5646,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:20:49-05:00",
-              "url": "https://aqs.epa.gov/data/api/list/cbsas?email=aqsdatamart_packages%40epa.gov&key=<redacted>",
+              "request_time": "2026-12-30T16:40:41-05:00",
+              "url": "https://aqs.epa.gov/data/api/list/cbsas?email=<redacted>&key=<redacted>",
               "rows": 1006
             }
           ],
@@ -9678,7 +9678,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:20:49
+  recorded_at: 2026-12-30 21:40:41
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/list/classes?email=%3Credacted%3E&key=%3Credacted%3E
@@ -9688,7 +9688,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:20:54 GMT
+      Date: Wed, 30 Dec 2026 21:40:47 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -9701,7 +9701,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: bf1e3799-36c7-4a61-96e1-7ac2bb94724f
+      X-Request-Id: 858a7656-85d0-4af2-b413-5ca4776d0e05
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -9709,8 +9709,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:20:54-05:00",
-              "url": "https://aqs.epa.gov/data/api/list/classes?email=aqsdatamart_packages%40epa.gov&key=<redacted>",
+              "request_time": "2026-12-30T16:40:47-05:00",
+              "url": "https://aqs.epa.gov/data/api/list/classes?email=<redacted>&key=<redacted>",
               "rows": 27
             }
           ],
@@ -9825,7 +9825,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:20:54
+  recorded_at: 2026-12-30 21:40:47
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/list/sitesByCounty?email=%3Credacted%3E&key=%3Credacted%3E&state=15&county=001
@@ -9835,7 +9835,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:21:00 GMT
+      Date: Wed, 30 Dec 2026 21:40:53 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -9848,7 +9848,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 02f7b077-e5eb-402d-a4a7-3f10d0fa927b
+      X-Request-Id: 9d4ba962-d453-40e2-abd1-a1b2145c9828
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -9856,8 +9856,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:21:00-05:00",
-              "url": "https://aqs.epa.gov/data/api/list/sitesByCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&state=15&county=001",
+              "request_time": "2026-12-30T16:40:53-05:00",
+              "url": "https://aqs.epa.gov/data/api/list/sitesByCounty?email=<redacted>&key=<redacted>&state=15&county=001",
               "rows": 31
             }
           ],
@@ -9988,7 +9988,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:21:00
+  recorded_at: 2026-12-30 21:40:53
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/list/parametersByClass?email=%3Credacted%3E&key=%3Credacted%3E&pc=CRITERIA
@@ -9998,7 +9998,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:21:06 GMT
+      Date: Wed, 30 Dec 2026 21:40:59 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -10011,7 +10011,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: e93e7d0c-9ff3-4af5-a9d7-ddcd5e0dae88
+      X-Request-Id: 158cce32-231a-4ba2-9fd7-eeadbd9261b0
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -10019,8 +10019,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:21:06-05:00",
-              "url": "https://aqs.epa.gov/data/api/list/parametersByClass?email=aqsdatamart_packages%40epa.gov&key=<redacted>&pc=CRITERIA",
+              "request_time": "2026-12-30T16:40:59-05:00",
+              "url": "https://aqs.epa.gov/data/api/list/parametersByClass?email=<redacted>&key=<redacted>&pc=CRITERIA",
               "rows": 8
             }
           ],
@@ -10059,5 +10059,5 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:21:06
+  recorded_at: 2026-12-30 21:40:59
 recorded_with: VCR-vcr/2.1.0

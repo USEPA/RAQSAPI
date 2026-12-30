@@ -33,6 +33,15 @@ if (nzchar(test_credentials$datamartAPI_user)) {
     filter_sensitive_data,
     list("<redacted>" = test_credentials$datamartAPI_user)
   )
+  filter_sensitive_data <- append(
+    filter_sensitive_data,
+    list(
+      "<redacted>" = utils::URLencode(
+        test_credentials$datamartAPI_user,
+        reserved = TRUE
+      )
+    )
+  )
 }
 
 if (nzchar(test_credentials$datamartAPI_key)) {

@@ -8,7 +8,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:12:54 GMT
+      Date: Wed, 30 Dec 2026 21:32:47 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -21,7 +21,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 027ffe72-ad49-49c9-bb21-f697b832eef4
+      X-Request-Id: 1a55d50b-3220-4673-92b4-98a3b8ffe8d7
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -29,8 +29,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:12:54-05:00",
-              "url": "https://aqs.epa.gov/data/api/annualData/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20160101&edate=20160228&state=37&county=183",
+              "request_time": "2026-12-30T16:32:47-05:00",
+              "url": "https://aqs.epa.gov/data/api/annualData/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20160101&edate=20160228&state=37&county=183",
               "rows": 18
             }
           ],
@@ -1081,7 +1081,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:12:54
+  recorded_at: 2026-12-30 21:32:47
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/dailyData/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20160101&edate=20160228&state=37&county=183
@@ -1091,7 +1091,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:13:01 GMT
+      Date: Wed, 30 Dec 2026 21:32:53 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -1104,7 +1104,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 111892ea-709d-4c77-866d-b54fd413fb19
+      X-Request-Id: 72daa074-3859-4e87-8daf-448a7bcfc6c7
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -1112,8 +1112,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:13:01-05:00",
-              "url": "https://aqs.epa.gov/data/api/dailyData/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20160101&edate=20160228&state=37&county=183",
+              "request_time": "2026-12-30T16:32:53-05:00",
+              "url": "https://aqs.epa.gov/data/api/dailyData/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20160101&edate=20160228&state=37&county=183",
               "rows": 750
             }
           ],
@@ -26620,7 +26620,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:13:01
+  recorded_at: 2026-12-30 21:32:53
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/sampleData/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20160101&edate=20160101&state=37&county=183
@@ -26630,7 +26630,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:13:06 GMT
+      Date: Wed, 30 Dec 2026 21:32:59 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -26643,7 +26643,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 14c45b24-de7b-43ed-af01-fc51a7363bcc
+      X-Request-Id: e58753fc-adc8-48eb-bda7-db44cec50bf2
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -26651,8 +26651,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:13:06-05:00",
-              "url": "https://aqs.epa.gov/data/api/sampleData/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20160101&edate=20160101&state=37&county=183",
+              "request_time": "2026-12-30T16:32:59-05:00",
+              "url": "https://aqs.epa.gov/data/api/sampleData/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20160101&edate=20160101&state=37&county=183",
               "rows": 25
             }
           ],
@@ -26796,6 +26796,68 @@ http_interactions:
               "date_gmt": "2016-01-01",
               "time_gmt": "18:00",
               "sample_measurement": 9.9,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "02:00",
+              "date_gmt": "2016-01-01",
+              "time_gmt": "07:00",
+              "sample_measurement": 5.8,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "14:00",
+              "date_gmt": "2016-01-01",
+              "time_gmt": "19:00",
+              "sample_measurement": 8.7,
               "units_of_measure": "Micrograms/cubic meter (LC)",
               "units_of_measure_code": "105",
               "sample_duration": "1 HOUR",
@@ -27369,72 +27431,10 @@ http_interactions:
               "county": "Wake",
               "date_of_last_change": "2016-06-10",
               "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
-              "time_local": "02:00",
-              "date_gmt": "2016-01-01",
-              "time_gmt": "07:00",
-              "sample_measurement": 5.8,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
-              "time_local": "14:00",
-              "date_gmt": "2016-01-01",
-              "time_gmt": "19:00",
-              "sample_measurement": 8.7,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
             }
           ]
         }
-  recorded_at: 2026-12-30 20:13:06
+  recorded_at: 2026-12-30 21:32:59
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/monitors/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=42401&bdate=20150501&edate=20150502&state=15&county=001
@@ -27444,7 +27444,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:13:13 GMT
+      Date: Wed, 30 Dec 2026 21:33:06 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -27457,7 +27457,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: f8930c68-5222-42df-a3cb-41e7c8ca5024
+      X-Request-Id: 3ecd317e-1964-47c3-b5ee-ca279f47a809
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -27465,8 +27465,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:13:12-05:00",
-              "url": "https://aqs.epa.gov/data/api/monitors/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=42401&bdate=20150501&edate=20150502&state=15&county=001",
+              "request_time": "2026-12-30T16:33:05-05:00",
+              "url": "https://aqs.epa.gov/data/api/monitors/byCounty?email=<redacted>&key=<redacted>&param=42401&bdate=20150501&edate=20150502&state=15&county=001",
               "rows": 16
             }
           ],
@@ -28161,7 +28161,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:13:13
+  recorded_at: 2026-12-30 21:33:06
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaCollocatedAssessments/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20150101&edate=20150131&state=01&county=089
@@ -28171,7 +28171,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:13:19 GMT
+      Date: Wed, 30 Dec 2026 21:33:11 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28184,7 +28184,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 48ff82d3-7da7-4d16-9a26-b5b15938c51d
+      X-Request-Id: 6e043a4a-c6fb-4dfc-a16b-6484623920c6
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -28192,8 +28192,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:13:18-05:00",
-              "url": "https://aqs.epa.gov/data/api/qaCollocatedAssessments/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20150101&edate=20150131&state=01&county=089",
+              "request_time": "2026-12-30T16:33:11-05:00",
+              "url": "https://aqs.epa.gov/data/api/qaCollocatedAssessments/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20150101&edate=20150131&state=01&county=089",
               "rows": 5
             }
           ],
@@ -28410,7 +28410,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:13:19
+  recorded_at: 2026-12-30 21:33:11
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaBlanks/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&state=01&county=033
@@ -28420,7 +28420,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:13:25 GMT
+      Date: Wed, 30 Dec 2026 21:33:17 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28433,7 +28433,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: f7fb0c84-bfcb-4608-a345-9f7405ae3e19
+      X-Request-Id: 8fcda58f-db18-4e1e-b3ad-893edbb13137
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -28441,8 +28441,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:13:24-05:00",
-              "url": "https://aqs.epa.gov/data/api/qaBlanks/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=033",
+              "request_time": "2026-12-30T16:33:17-05:00",
+              "url": "https://aqs.epa.gov/data/api/qaBlanks/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=033",
               "rows": 1
             }
           ],
@@ -28492,7 +28492,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:13:25
+  recorded_at: 2026-12-30 21:33:17
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaFlowRateAudits/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&state=01&county=073
@@ -28502,7 +28502,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:13:30 GMT
+      Date: Wed, 30 Dec 2026 21:33:23 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28515,7 +28515,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 0234c6cd-8c7b-4c1e-8be1-5125f3df5578
+      X-Request-Id: 4860a20c-2bd7-41da-b4cb-7f2102977d7c
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -28523,8 +28523,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:13:30-05:00",
-              "url": "https://aqs.epa.gov/data/api/qaFlowRateAudits/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=073",
+              "request_time": "2026-12-30T16:33:23-05:00",
+              "url": "https://aqs.epa.gov/data/api/qaFlowRateAudits/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=073",
               "rows": 3
             }
           ],
@@ -28657,7 +28657,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:13:30
+  recorded_at: 2026-12-30 21:33:23
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaFlowRateVerifications/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&state=01&county=033
@@ -28667,7 +28667,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:13:36 GMT
+      Date: Wed, 30 Dec 2026 21:33:29 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28680,7 +28680,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 232d4510-2995-41a1-bf0d-550209687eef
+      X-Request-Id: a312d5e5-788a-4bc0-9793-bc5cdfdf6c6f
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -28688,8 +28688,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:13:36-05:00",
-              "url": "https://aqs.epa.gov/data/api/qaFlowRateVerifications/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=033",
+              "request_time": "2026-12-30T16:33:29-05:00",
+              "url": "https://aqs.epa.gov/data/api/qaFlowRateVerifications/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=033",
               "rows": 2
             }
           ],
@@ -28784,7 +28784,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:13:36
+  recorded_at: 2026-12-30 21:33:29
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaOnePointQcRawData/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20180101&edate=20180131&state=25&county=001
@@ -28794,7 +28794,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:13:42 GMT
+      Date: Wed, 30 Dec 2026 21:33:35 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28807,7 +28807,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: e4e11280-4a66-4c45-8676-32e13ce76efa
+      X-Request-Id: f5abc235-7861-4cf9-922b-0108d57f836c
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -28815,8 +28815,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:13:42-05:00",
-              "url": "https://aqs.epa.gov/data/api/qaOnePointQcRawData/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=44201&bdate=20180101&edate=20180131&state=25&county=001",
+              "request_time": "2026-12-30T16:33:35-05:00",
+              "url": "https://aqs.epa.gov/data/api/qaOnePointQcRawData/byCounty?email=<redacted>&key=<redacted>&param=44201&bdate=20180101&edate=20180131&state=25&county=001",
               "rows": 4
             }
           ],
@@ -28975,7 +28975,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:13:42
+  recorded_at: 2026-12-30 21:33:35
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaPepAudits/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20170101&edate=20171231&state=01&county=089
@@ -28985,7 +28985,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:13:51 GMT
+      Date: Wed, 30 Dec 2026 21:33:45 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28998,7 +28998,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: b50f5b09-1d23-4504-95f5-04d72082347b
+      X-Request-Id: 0e566c39-be69-4b93-beaa-01fcb0a0a5d3
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -29006,8 +29006,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:13:48-05:00",
-              "url": "https://aqs.epa.gov/data/api/qaPepAudits/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20170101&edate=20171231&state=01&county=089",
+              "request_time": "2026-12-30T16:33:42-05:00",
+              "url": "https://aqs.epa.gov/data/api/qaPepAudits/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20170101&edate=20171231&state=01&county=089",
               "rows": 5
             }
           ],
@@ -29234,7 +29234,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:13:51
+  recorded_at: 2026-12-30 21:33:45
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/transactionsSample/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20160228&edate=20160228&state=37&county=183
@@ -29244,7 +29244,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:13:54 GMT
+      Date: Wed, 30 Dec 2026 21:33:47 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -29257,7 +29257,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 52c8a22d-1f15-496a-9869-e96c70a04064
+      X-Request-Id: 134b7352-5c84-471c-8ca9-7ab7388590ce
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -29265,8 +29265,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:13:54-05:00",
-              "url": "https://aqs.epa.gov/data/api/transactionsSample/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20160228&edate=20160228&state=37&county=183",
+              "request_time": "2026-12-30T16:33:47-05:00",
+              "url": "https://aqs.epa.gov/data/api/transactionsSample/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20160228&edate=20160228&state=37&county=183",
               "rows": 24
             }
           ],
@@ -30161,7 +30161,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:13:54
+  recorded_at: 2026-12-30 21:33:47
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaAnnualPerformanceEvaluations/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170101&edate=20171231&state=01&county=003
@@ -30171,7 +30171,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:14:00 GMT
+      Date: Wed, 30 Dec 2026 21:33:54 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -30184,7 +30184,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: f4a57c30-bd8f-44cc-99e9-8f3dd45d962c
+      X-Request-Id: 673cf003-bfe7-4147-a8f7-1be7d4cf12ee
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -30192,8 +30192,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:14:00-05:00",
-              "url": "https://aqs.epa.gov/data/api/qaAnnualPerformanceEvaluations/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=44201&bdate=20170101&edate=20171231&state=01&county=003",
+              "request_time": "2026-12-30T16:33:53-05:00",
+              "url": "https://aqs.epa.gov/data/api/qaAnnualPerformanceEvaluations/byCounty?email=<redacted>&key=<redacted>&param=44201&bdate=20170101&edate=20171231&state=01&county=003",
               "rows": 4
             }
           ],
@@ -30440,7 +30440,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:14:00
+  recorded_at: 2026-12-30 21:33:54
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/transactionsQaAnnualPerformanceEvaluations/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170101&edate=20171231&state=01&county=003
@@ -30450,7 +30450,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:14:06 GMT
+      Date: Wed, 30 Dec 2026 21:33:59 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -30463,7 +30463,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 9c54406e-1e5b-4ab0-b399-fc7b6f0c5150
+      X-Request-Id: fbbb5474-4448-437b-bd69-b9573344619f
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -30471,8 +30471,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:14:06-05:00",
-              "url": "https://aqs.epa.gov/data/api/transactionsQaAnnualPerformanceEvaluations/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=44201&bdate=20170101&edate=20171231&state=01&county=003",
+              "request_time": "2026-12-30T16:33:59-05:00",
+              "url": "https://aqs.epa.gov/data/api/transactionsQaAnnualPerformanceEvaluations/byCounty?email=<redacted>&key=<redacted>&param=44201&bdate=20170101&edate=20171231&state=01&county=003",
               "rows": 4
             }
           ],
@@ -30655,7 +30655,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:14:06
+  recorded_at: 2026-12-30 21:33:59
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/quarterlyData/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20160101&edate=20161231&state=37&county=183
@@ -30665,7 +30665,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:14:12 GMT
+      Date: Wed, 30 Dec 2026 21:34:05 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -30678,7 +30678,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 0a73dfe8-85b9-4ad1-a7ed-ec190297d45f
+      X-Request-Id: 7e9256ee-d2ed-4886-80c2-0bdea068418b
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -30686,8 +30686,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:14:12-05:00",
-              "url": "https://aqs.epa.gov/data/api/quarterlyData/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20160101&edate=20161231&state=37&county=183",
+              "request_time": "2026-12-30T16:34:05-05:00",
+              "url": "https://aqs.epa.gov/data/api/quarterlyData/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20160101&edate=20161231&state=37&county=183",
               "rows": 74
             }
           ],
@@ -33950,7 +33950,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:14:13
+  recorded_at: 2026-12-30 21:34:05
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/quarterlyData/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20170101&edate=20170228&state=37&county=183
@@ -33960,7 +33960,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 20:14:18 GMT
+      Date: Wed, 30 Dec 2026 21:34:11 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -33973,7 +33973,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 9534b0ee-1543-4551-ad85-2105b4c65a54
+      X-Request-Id: 5194999e-2204-44ea-8eea-9ef5f7099f04
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -33981,8 +33981,8 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T15:14:18-05:00",
-              "url": "https://aqs.epa.gov/data/api/quarterlyData/byCounty?email=aqsdatamart_packages%40epa.gov&key=<redacted>&param=88101&bdate=20170101&edate=20170228&state=37&county=183",
+              "request_time": "2026-12-30T16:34:11-05:00",
+              "url": "https://aqs.epa.gov/data/api/quarterlyData/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20170101&edate=20170228&state=37&county=183",
               "rows": 110
             }
           ],
@@ -38829,5 +38829,5 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 20:14:18
+  recorded_at: 2026-12-30 21:34:11
 recorded_with: VCR-vcr/2.1.0
