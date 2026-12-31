@@ -1001,13 +1001,12 @@ those sources without them RAQSAPI would not be possible.
 - R package `urlchecker`¹⁰ was used to check urls in RAQSAPI
   documentation
 - R package `goodpractice`¹¹ was used for static code checking
-- R package `formatR`¹² was used to form code in this repository
-- R package `testthat`¹³ is used for unit testing
-- unit tests are mocked using R package `vcr`¹⁴
-- Additional code formatting was accomplished using Air formatter¹⁵
-- codemeta.json file was generated using R package `codemetar`¹⁶
-- animated GIF of demo was created using `Asciinema`¹⁷
-- the github pages site is built using `pkgdown`¹⁸
+- R package `testthat`¹² is used for unit testing
+- unit tests are mocked using R package `vcr`¹³
+- Additional code formatting was accomplished using Air formatter¹⁴
+- codemeta.json file was generated using R package `codemetar`¹⁵
+- animated GIF of demo was created using `Asciinema`¹⁶
+- the github pages site is built using `pkgdown`¹⁷
 
 The RAQSAPI project developers would like to thank the awesome work of
 the rOpenSci non-profit community of practice for reviewing this
@@ -1093,37 +1092,32 @@ O.; Alexander, H. *Goodpractice: Advice on R Package Building*; 2024.
 
 \(12\)
 
-Xie, Y. *formatR: Format r Code Automatically*; 2023.
-<https://doi.org/10.32614/CRAN.package.formatR>
-
-\(13\)
-
 Wickham, H. [Testthat: Get Started with
 Testing](https://journal.r-project.org/articles/RJ-2011-002/). *The R
 Journal* **2011**, *3*, 5–10.
 
-\(14\)
+\(13\)
 
 Chamberlain, S.; Wolen, A.; Salmon, M.; Possenriede, D.; Wickham, H.
 *Vcr: Record ’HTTP’ Calls to Disk*; 2025.
 <https://doi.org/10.32614/CRAN.package.vcr>
 
-\(15\)
+\(14\)
 
 Posit development team. Air - and r Formatter and Language Server,
 Written in Rust, 2026. <https://github.com/posit-dev/air>
 
-\(16\)
+\(15\)
 
 Boettiger, C.; Salmon, M. *Codemetar: Generate ’CodeMeta’ Metadata for r
 Packages*; 2026. <https://doi.org/10.32614/CRAN.package.codemetar>
 
-\(17\)
+\(16\)
 
 Kulik, M. Asciinema: Terminal Session Recorder, Streamer and Player,
 2026. <https://github.com/asciinema/asciinema>
 
-\(18\)
+\(17\)
 
 Wickham, H.; Hesselberth, J.; Salmon, M.; Roy, O.; Brüggemann, S.
 *Pkgdown: Make Static HTML Documentation for a Package*; 2026.
