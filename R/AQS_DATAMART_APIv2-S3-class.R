@@ -87,8 +87,8 @@ new_AQS_DATAMART_APIv2 <- function(x) {
     rlang::abort(message = "x should be a two item list")
   }
   names(x) <- c("Header", "Data")
-  x[[1]] %<>% tibble::new_tibble(class = c("AQS_DATAMART_APIv2_Header"))
-  x[[2]] %<>% tibble::new_tibble(class = c("AQS_DATAMART_APIv2_Data"))
+  x[[1]] %<>% tibble::new_tibble(class = "AQS_DATAMART_APIv2_Header")
+  x[[2]] %<>% tibble::new_tibble(class = "AQS_DATAMART_APIv2_Data")
   class(x) <- c("AQS_DATAMART_APIv2")
   AQS_DATAMART_APIv2_validator(x)
   return(x)

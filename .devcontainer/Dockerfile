@@ -30,7 +30,6 @@ RUN apt-get update \
 #    -r https://cloud.r-project.org \
 #    --ncpus -1 \
 #    languageserver \
-#    formatR \
 #    rio \
 #    waldo \
 #    nanonext \

@@ -2,18 +2,22 @@ user_agent <- "RAQSAPI library for R"
 server <- "AQSDatamartAPI"
 
 
-#' @title check it an object is empty, missing or invalid
+#' @title check if an object is empty, missing or invalid
 #' @description A helper function that checks if the input variable is either
 #'                empty (NULL), missing (NA) or otherwise invalid. Returns true
 #'                if any of the criteria are true
 #' @param x The variable to check
 #' @importFrom rlang is_empty
+#' @importFrom magrittr %>%
 #' @returns A boolean expression if the input value is empty (NULL),
 #'          missing (NA) or otherwise invalid.
 #' @keywords internal
 #' @noRd
 invalid <- function(x) {
-  rlang::is_empty(x) || all(is.na(x)) || is.null(x)
+  rlang::is_empty(x) ||
+    all(is.na(x)) ||
+    is.null(x) %>%
+      return()
 }
 
 
@@ -508,7 +512,6 @@ aqs <- function(
     values = class(AQSresult[[2]])
   )
 
-  #names(AQSresult) <- c("Header", "Data")
   AQSresult <- new_AQS_DATAMART_APIv2(AQSresult)
   return(AQSresult)
 }

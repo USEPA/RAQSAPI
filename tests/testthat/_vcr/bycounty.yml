@@ -8,7 +8,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:32:47 GMT
+      Date: Thu, 31 Dec 2026 20:35:14 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -21,7 +21,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 1a55d50b-3220-4673-92b4-98a3b8ffe8d7
+      X-Request-Id: 163026be-b7ed-4e18-b3dc-f60f5a9bc42a
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -29,7 +29,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:32:47-05:00",
+              "request_time": "2026-12-31T15:35:14-05:00",
               "url": "https://aqs.epa.gov/data/api/annualData/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20160101&edate=20160228&state=37&county=183",
               "rows": 18
             }
@@ -1081,7 +1081,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:32:47
+  recorded_at: 2026-12-31 20:35:14
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/dailyData/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20160101&edate=20160228&state=37&county=183
@@ -1091,7 +1091,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:32:53 GMT
+      Date: Thu, 31 Dec 2026 20:35:21 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -1104,7 +1104,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 72daa074-3859-4e87-8daf-448a7bcfc6c7
+      X-Request-Id: 9e840363-5ed9-441a-ace4-7a5e5e698d19
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -1112,7 +1112,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:32:53-05:00",
+              "request_time": "2026-12-31T15:35:20-05:00",
               "url": "https://aqs.epa.gov/data/api/dailyData/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20160101&edate=20160228&state=37&county=183",
               "rows": 750
             }
@@ -26620,7 +26620,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:32:53
+  recorded_at: 2026-12-31 20:35:21
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/sampleData/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20160101&edate=20160101&state=37&county=183
@@ -26630,7 +26630,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:32:59 GMT
+      Date: Thu, 31 Dec 2026 20:35:26 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -26643,7 +26643,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: e58753fc-adc8-48eb-bda7-db44cec50bf2
+      X-Request-Id: 6b25e5dd-5d16-40f9-afbf-b30481fc6259
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -26651,7 +26651,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:32:59-05:00",
+              "request_time": "2026-12-31T15:35:26-05:00",
               "url": "https://aqs.epa.gov/data/api/sampleData/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20160101&edate=20160101&state=37&county=183",
               "rows": 25
             }
@@ -26699,103 +26699,10 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "PM2.5 - Local Conditions",
               "date_local": "2016-01-01",
-              "time_local": "12:00",
-              "date_gmt": "2016-01-01",
-              "time_gmt": "17:00",
-              "sample_measurement": 13.0,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 1,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
-              "time_local": "00:00",
-              "date_gmt": "2016-01-01",
-              "time_gmt": "05:00",
-              "sample_measurement": 4.3,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "24 HOUR",
-              "sample_duration_code": "7",
-              "sample_frequency": "EVERY 3RD DAY",
-              "detection_limit": 2.0,
-              "uncertainty": null,
-              "qualifier": "2 - Operational Deviation.",
-              "method_type": "FRM",
-              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
-              "method_code": "145",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2019-06-25",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
               "time_local": "01:00",
               "date_gmt": "2016-01-01",
               "time_gmt": "06:00",
               "sample_measurement": 8.7,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
-              "time_local": "13:00",
-              "date_gmt": "2016-01-01",
-              "time_gmt": "18:00",
-              "sample_measurement": 9.9,
               "units_of_measure": "Micrograms/cubic meter (LC)",
               "units_of_measure_code": "105",
               "sample_duration": "1 HOUR",
@@ -26854,72 +26761,10 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "PM2.5 - Local Conditions",
               "date_local": "2016-01-01",
-              "time_local": "14:00",
-              "date_gmt": "2016-01-01",
-              "time_gmt": "19:00",
-              "sample_measurement": 8.7,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
               "time_local": "03:00",
               "date_gmt": "2016-01-01",
               "time_gmt": "08:00",
               "sample_measurement": 5.5,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
-              "time_local": "15:00",
-              "date_gmt": "2016-01-01",
-              "time_gmt": "20:00",
-              "sample_measurement": 7.7,
               "units_of_measure": "Micrograms/cubic meter (LC)",
               "units_of_measure_code": "105",
               "sample_duration": "1 HOUR",
@@ -26978,37 +26823,6 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "PM2.5 - Local Conditions",
               "date_local": "2016-01-01",
-              "time_local": "16:00",
-              "date_gmt": "2016-01-01",
-              "time_gmt": "21:00",
-              "sample_measurement": 8.4,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
               "time_local": "05:00",
               "date_gmt": "2016-01-01",
               "time_gmt": "10:00",
@@ -27040,71 +26854,9 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "PM2.5 - Local Conditions",
               "date_local": "2016-01-01",
-              "time_local": "17:00",
-              "date_gmt": "2016-01-01",
-              "time_gmt": "22:00",
-              "sample_measurement": 7.7,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
               "time_local": "06:00",
               "date_gmt": "2016-01-01",
               "time_gmt": "11:00",
-              "sample_measurement": 10.3,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
-              "time_local": "18:00",
-              "date_gmt": "2016-01-01",
-              "time_gmt": "23:00",
               "sample_measurement": 10.3,
               "units_of_measure": "Micrograms/cubic meter (LC)",
               "units_of_measure_code": "105",
@@ -27164,72 +26916,10 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "PM2.5 - Local Conditions",
               "date_local": "2016-01-01",
-              "time_local": "19:00",
-              "date_gmt": "2016-01-02",
-              "time_gmt": "00:00",
-              "sample_measurement": 10.5,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
               "time_local": "08:00",
               "date_gmt": "2016-01-01",
               "time_gmt": "13:00",
               "sample_measurement": 5.7,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
-              "time_local": "20:00",
-              "date_gmt": "2016-01-02",
-              "time_gmt": "01:00",
-              "sample_measurement": 10.8,
               "units_of_measure": "Micrograms/cubic meter (LC)",
               "units_of_measure_code": "105",
               "sample_duration": "1 HOUR",
@@ -27288,72 +26978,10 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "PM2.5 - Local Conditions",
               "date_local": "2016-01-01",
-              "time_local": "21:00",
-              "date_gmt": "2016-01-02",
-              "time_gmt": "02:00",
-              "sample_measurement": 15.4,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
               "time_local": "10:00",
               "date_gmt": "2016-01-01",
               "time_gmt": "15:00",
               "sample_measurement": 6.0,
-              "units_of_measure": "Micrograms/cubic meter (LC)",
-              "units_of_measure_code": "105",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 5.0,
-              "uncertainty": null,
-              "qualifier": null,
-              "method_type": "FEM",
-              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
-              "method_code": "170",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2016-06-10",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "88101",
-              "poc": 3,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "PM2.5 - Local Conditions",
-              "date_local": "2016-01-01",
-              "time_local": "22:00",
-              "date_gmt": "2016-01-02",
-              "time_gmt": "03:00",
-              "sample_measurement": 14.7,
               "units_of_measure": "Micrograms/cubic meter (LC)",
               "units_of_measure_code": "105",
               "sample_duration": "1 HOUR",
@@ -27412,6 +27040,347 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "PM2.5 - Local Conditions",
               "date_local": "2016-01-01",
+              "time_local": "12:00",
+              "date_gmt": "2016-01-01",
+              "time_gmt": "17:00",
+              "sample_measurement": 13.0,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "13:00",
+              "date_gmt": "2016-01-01",
+              "time_gmt": "18:00",
+              "sample_measurement": 9.9,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "14:00",
+              "date_gmt": "2016-01-01",
+              "time_gmt": "19:00",
+              "sample_measurement": 8.7,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "15:00",
+              "date_gmt": "2016-01-01",
+              "time_gmt": "20:00",
+              "sample_measurement": 7.7,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "16:00",
+              "date_gmt": "2016-01-01",
+              "time_gmt": "21:00",
+              "sample_measurement": 8.4,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "17:00",
+              "date_gmt": "2016-01-01",
+              "time_gmt": "22:00",
+              "sample_measurement": 7.7,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "18:00",
+              "date_gmt": "2016-01-01",
+              "time_gmt": "23:00",
+              "sample_measurement": 10.3,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "19:00",
+              "date_gmt": "2016-01-02",
+              "time_gmt": "00:00",
+              "sample_measurement": 10.5,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "20:00",
+              "date_gmt": "2016-01-02",
+              "time_gmt": "01:00",
+              "sample_measurement": 10.8,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "21:00",
+              "date_gmt": "2016-01-02",
+              "time_gmt": "02:00",
+              "sample_measurement": 15.4,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "22:00",
+              "date_gmt": "2016-01-02",
+              "time_gmt": "03:00",
+              "sample_measurement": 14.7,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 5.0,
+              "uncertainty": null,
+              "qualifier": null,
+              "method_type": "FEM",
+              "method": "Met One BAM-1020 Mass Monitor w/VSCC - Beta Attenuation",
+              "method_code": "170",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2016-06-10",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 3,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
               "time_local": "23:00",
               "date_gmt": "2016-01-02",
               "time_gmt": "04:00",
@@ -27431,10 +27400,41 @@ http_interactions:
               "county": "Wake",
               "date_of_last_change": "2016-06-10",
               "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "88101",
+              "poc": 1,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "PM2.5 - Local Conditions",
+              "date_local": "2016-01-01",
+              "time_local": "00:00",
+              "date_gmt": "2016-01-01",
+              "time_gmt": "05:00",
+              "sample_measurement": 4.3,
+              "units_of_measure": "Micrograms/cubic meter (LC)",
+              "units_of_measure_code": "105",
+              "sample_duration": "24 HOUR",
+              "sample_duration_code": "7",
+              "sample_frequency": "EVERY 3RD DAY",
+              "detection_limit": 2.0,
+              "uncertainty": null,
+              "qualifier": "2 - Operational Deviation.",
+              "method_type": "FRM",
+              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
+              "method_code": "145",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2019-06-25",
+              "cbsa_code": "39580"
             }
           ]
         }
-  recorded_at: 2026-12-30 21:32:59
+  recorded_at: 2026-12-31 20:35:26
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/monitors/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=42401&bdate=20150501&edate=20150502&state=15&county=001
@@ -27444,7 +27444,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:33:06 GMT
+      Date: Thu, 31 Dec 2026 20:35:32 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -27457,7 +27457,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 3ecd317e-1964-47c3-b5ee-ca279f47a809
+      X-Request-Id: 667f2275-12fd-44aa-aed9-fb4b8c792d0b
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -27465,7 +27465,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:33:05-05:00",
+              "request_time": "2026-12-31T15:35:32-05:00",
               "url": "https://aqs.epa.gov/data/api/monitors/byCounty?email=<redacted>&key=<redacted>&param=42401&bdate=20150501&edate=20150502&state=15&county=001",
               "rows": 16
             }
@@ -28161,7 +28161,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:33:06
+  recorded_at: 2026-12-31 20:35:32
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaCollocatedAssessments/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20150101&edate=20150131&state=01&county=089
@@ -28171,7 +28171,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:33:11 GMT
+      Date: Thu, 31 Dec 2026 20:35:38 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28184,7 +28184,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 6e043a4a-c6fb-4dfc-a16b-6484623920c6
+      X-Request-Id: 89cb638c-0c9b-494e-9ab2-c4330b630ec6
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -28192,7 +28192,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:33:11-05:00",
+              "request_time": "2026-12-31T15:35:38-05:00",
               "url": "https://aqs.epa.gov/data/api/qaCollocatedAssessments/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20150101&edate=20150131&state=01&county=089",
               "rows": 5
             }
@@ -28410,7 +28410,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:33:11
+  recorded_at: 2026-12-31 20:35:38
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaBlanks/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&state=01&county=033
@@ -28420,7 +28420,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:33:17 GMT
+      Date: Thu, 31 Dec 2026 20:35:44 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28433,7 +28433,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 8fcda58f-db18-4e1e-b3ad-893edbb13137
+      X-Request-Id: aae1ce0d-22e6-4b35-918a-d296b9f5b7e5
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -28441,7 +28441,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:33:17-05:00",
+              "request_time": "2026-12-31T15:35:44-05:00",
               "url": "https://aqs.epa.gov/data/api/qaBlanks/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=033",
               "rows": 1
             }
@@ -28492,7 +28492,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:33:17
+  recorded_at: 2026-12-31 20:35:44
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaFlowRateAudits/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&state=01&county=073
@@ -28502,7 +28502,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:33:23 GMT
+      Date: Thu, 31 Dec 2026 20:35:50 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28515,7 +28515,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 4860a20c-2bd7-41da-b4cb-7f2102977d7c
+      X-Request-Id: 0e28d2e6-cbf2-4b98-a601-9aed0f97d83d
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -28523,7 +28523,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:33:23-05:00",
+              "request_time": "2026-12-31T15:35:50-05:00",
               "url": "https://aqs.epa.gov/data/api/qaFlowRateAudits/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=073",
               "rows": 3
             }
@@ -28657,7 +28657,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:33:23
+  recorded_at: 2026-12-31 20:35:50
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaFlowRateVerifications/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&state=01&county=033
@@ -28667,7 +28667,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:33:29 GMT
+      Date: Thu, 31 Dec 2026 20:35:56 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28680,7 +28680,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: a312d5e5-788a-4bc0-9793-bc5cdfdf6c6f
+      X-Request-Id: dd355933-2a4b-4435-9120-ac5105a1c475
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -28688,7 +28688,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:33:29-05:00",
+              "request_time": "2026-12-31T15:35:56-05:00",
               "url": "https://aqs.epa.gov/data/api/qaFlowRateVerifications/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=033",
               "rows": 2
             }
@@ -28784,7 +28784,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:33:29
+  recorded_at: 2026-12-31 20:35:56
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaOnePointQcRawData/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20180101&edate=20180131&state=25&county=001
@@ -28794,7 +28794,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:33:35 GMT
+      Date: Thu, 31 Dec 2026 20:36:02 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28807,7 +28807,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: f5abc235-7861-4cf9-922b-0108d57f836c
+      X-Request-Id: 32a25a7e-cffb-4e9a-abe6-e8fef6f8189a
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -28815,7 +28815,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:33:35-05:00",
+              "request_time": "2026-12-31T15:36:02-05:00",
               "url": "https://aqs.epa.gov/data/api/qaOnePointQcRawData/byCounty?email=<redacted>&key=<redacted>&param=44201&bdate=20180101&edate=20180131&state=25&county=001",
               "rows": 4
             }
@@ -28975,7 +28975,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:33:35
+  recorded_at: 2026-12-31 20:36:02
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaPepAudits/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20170101&edate=20171231&state=01&county=089
@@ -28985,7 +28985,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:33:45 GMT
+      Date: Thu, 31 Dec 2026 20:36:12 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -28998,7 +28998,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 0e566c39-be69-4b93-beaa-01fcb0a0a5d3
+      X-Request-Id: 8ce08d6c-e12c-4a5c-9dd4-744ec0285562
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -29006,7 +29006,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:33:42-05:00",
+              "request_time": "2026-12-31T15:36:08-05:00",
               "url": "https://aqs.epa.gov/data/api/qaPepAudits/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20170101&edate=20171231&state=01&county=089",
               "rows": 5
             }
@@ -29234,7 +29234,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:33:45
+  recorded_at: 2026-12-31 20:36:12
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/transactionsSample/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20160228&edate=20160228&state=37&county=183
@@ -29244,7 +29244,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:33:47 GMT
+      Date: Thu, 31 Dec 2026 20:36:14 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -29257,7 +29257,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 134b7352-5c84-471c-8ca9-7ab7388590ce
+      X-Request-Id: aa47b960-e769-4b6c-b35a-2613cd10b65b
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -29265,7 +29265,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:33:47-05:00",
+              "request_time": "2026-12-31T15:36:14-05:00",
               "url": "https://aqs.epa.gov/data/api/transactionsSample/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20160228&edate=20160228&state=37&county=183",
               "rows": 24
             }
@@ -30161,7 +30161,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:33:47
+  recorded_at: 2026-12-31 20:36:14
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaAnnualPerformanceEvaluations/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170101&edate=20171231&state=01&county=003
@@ -30171,7 +30171,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:33:54 GMT
+      Date: Thu, 31 Dec 2026 20:36:21 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -30184,7 +30184,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 673cf003-bfe7-4147-a8f7-1be7d4cf12ee
+      X-Request-Id: 7e90da88-0155-46a7-b3b1-ad3534414071
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -30192,7 +30192,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:33:53-05:00",
+              "request_time": "2026-12-31T15:36:21-05:00",
               "url": "https://aqs.epa.gov/data/api/qaAnnualPerformanceEvaluations/byCounty?email=<redacted>&key=<redacted>&param=44201&bdate=20170101&edate=20171231&state=01&county=003",
               "rows": 4
             }
@@ -30440,7 +30440,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:33:54
+  recorded_at: 2026-12-31 20:36:21
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/transactionsQaAnnualPerformanceEvaluations/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170101&edate=20171231&state=01&county=003
@@ -30450,7 +30450,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:33:59 GMT
+      Date: Thu, 31 Dec 2026 20:36:26 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -30463,7 +30463,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: fbbb5474-4448-437b-bd69-b9573344619f
+      X-Request-Id: eb3ad625-cdb1-4b79-9d5e-827efa5a997a
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -30471,7 +30471,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:33:59-05:00",
+              "request_time": "2026-12-31T15:36:26-05:00",
               "url": "https://aqs.epa.gov/data/api/transactionsQaAnnualPerformanceEvaluations/byCounty?email=<redacted>&key=<redacted>&param=44201&bdate=20170101&edate=20171231&state=01&county=003",
               "rows": 4
             }
@@ -30655,7 +30655,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:33:59
+  recorded_at: 2026-12-31 20:36:26
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/quarterlyData/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20160101&edate=20161231&state=37&county=183
@@ -30665,7 +30665,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:34:05 GMT
+      Date: Thu, 31 Dec 2026 20:36:32 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -30678,7 +30678,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 7e9256ee-d2ed-4886-80c2-0bdea068418b
+      X-Request-Id: 527af607-e52e-4520-9b4f-5808b902db5a
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -30686,7 +30686,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:34:05-05:00",
+              "request_time": "2026-12-31T15:36:32-05:00",
               "url": "https://aqs.epa.gov/data/api/quarterlyData/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20160101&edate=20161231&state=37&county=183",
               "rows": 74
             }
@@ -33950,7 +33950,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:34:05
+  recorded_at: 2026-12-31 20:36:33
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/quarterlyData/byCounty?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20170101&edate=20170228&state=37&county=183
@@ -33960,7 +33960,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:34:11 GMT
+      Date: Thu, 31 Dec 2026 20:36:38 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -33973,7 +33973,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 5194999e-2204-44ea-8eea-9ef5f7099f04
+      X-Request-Id: 3490b185-c470-422d-9008-9d3c2b2a105a
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -33981,7 +33981,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:34:11-05:00",
+              "request_time": "2026-12-31T15:36:38-05:00",
               "url": "https://aqs.epa.gov/data/api/quarterlyData/byCounty?email=<redacted>&key=<redacted>&param=88101&bdate=20170101&edate=20170228&state=37&county=183",
               "rows": 110
             }
@@ -35148,12 +35148,12 @@ http_interactions:
               "year": 2017,
               "quarter": "2",
               "units_of_measure": "Micrograms/cubic meter (LC)",
-              "event_type": "Events Excluded",
-              "observation_count": 0,
+              "event_type": "Events Inclucded",
+              "observation_count": 1970,
               "observation_percent": "90.0",
-              "arithmetic_mean": null,
-              "minimum_value": null,
-              "maximum_value": null,
+              "arithmetic_mean": 8.2071,
+              "minimum_value": "5.0",
+              "maximum_value": "58.0",
               "quarterly_criteria_met": "Y",
               "actual_days_gt_std": null,
               "estimated_days_gt_std": null,
@@ -35192,12 +35192,12 @@ http_interactions:
               "year": 2017,
               "quarter": "2",
               "units_of_measure": "Micrograms/cubic meter (LC)",
-              "event_type": "Events Inclucded",
-              "observation_count": 1970,
+              "event_type": "Events Excluded",
+              "observation_count": 0,
               "observation_percent": "90.0",
-              "arithmetic_mean": 8.2071,
-              "minimum_value": "5.0",
-              "maximum_value": "58.0",
+              "arithmetic_mean": null,
+              "minimum_value": null,
+              "maximum_value": null,
               "quarterly_criteria_met": "Y",
               "actual_days_gt_std": null,
               "estimated_days_gt_std": null,
@@ -38829,5 +38829,5 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:34:11
+  recorded_at: 2026-12-31 20:36:38
 recorded_with: VCR-vcr/2.1.0

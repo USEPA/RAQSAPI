@@ -109,7 +109,7 @@ either "\_by\_site", "\_by\_county", "\_by\_state", "\_by\_box", "\_by\_cbsa",
 "\_by\_ma", or "\_by\_pqao".
 
 ### See the RAQSAPI vignette for more details
-```{R read_the_vignettes, results='asis', echo=FALSE}
+```{r read_the_vignettes, results='asis', echo=FALSE}
 if(!knitr::is_latex_output())
   {
     cat(paste0("Use the [RAQSAPI pkgdown](https://usepa.github.io/RAQSAPI/) site hosted by github pages to view a",

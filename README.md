@@ -41,7 +41,7 @@ status](https://www.r-pkg.org/badges/version/RAQSAPI)](https://CRAN.R-project.or
 downloads](https://cranlogs.r-pkg.org/badges/RAQSAPI)](https://cran.r-project.org/package=RAQSAPI)
 [![lifecycle](https://img.shields.io/badge/lifecycle-maturing-blue.svg)](https://lifecycle.r-lib.org/articles/stages.html)
 [![license](https://img.shields.io/badge/license-MIT-green)](https://choosealicense.com/licenses/mit/)
-[![Last-changedate](https://img.shields.io/badge/last%20change-%202026--12--30-yellowgreen.svg)](/commits/master)
+[![Last-changedate](https://img.shields.io/badge/last%20change-%202026--12--31-yellowgreen.svg)](/commits/master)
 [![pkgcheck](https://github.com/USEpa/RAQSAPI/workflows/pkgcheck/badge.svg)](https://github.com/USEpa/\%20/RAQSAPI/.github/workflows/pkgcheck.yaml)
 [![Status at rOpenSci Software Peer
 Review](https://badges.ropensci.org/744_status.svg)](https://github.com/ropensci/software-review/issues/744)
@@ -97,7 +97,7 @@ Initially, the name `RAQSAPI` started as an acronym. So Technically
 RAQSAPI should be pronounced by spelling out the name of the project,
 R-A-Q-S-A-P-I. As time went on I noticed that a lot of people not
 familiar with AQS, R or air monitoring had trouble remembering the
-entire acronym. Often times people not familar with the project would
+entire acronym. Often times people not familiar with the project would
 pronounce it as “rækˈsæpi” ([IPA phonetic
 pronunciation](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet)
 pronounced as “rack” + “sappy”). Instead of correcting people on how the
@@ -359,16 +359,14 @@ those sources without them RAQSAPI would not be possible.
   documentation
 - R package `goodpractice`<sup>11</sup> was used for static code
   checking
-- R package `formatR`<sup>12</sup> was used to form code in this
-  repository
-- R package `testthat`<sup>13</sup> is used for unit testing
-- unit tests are mocked using R package `vcr`<sup>14</sup>
+- R package `testthat`<sup>12</sup> is used for unit testing
+- unit tests are mocked using R package `vcr`<sup>13</sup>
 - Additional code formatting was accomplished using Air
-  formatter<sup>15</sup>
+  formatter<sup>14</sup>
 - codemeta.json file was generated using R package
-  `codemetar`<sup>16</sup>
-- animated GIF of demo was created using `Asciinema`<sup>17</sup>
-- the github pages site is built using `pkgdown`<sup>18</sup>
+  `codemetar`<sup>15</sup>
+- animated GIF of demo was created using `Asciinema`<sup>16</sup>
+- the github pages site is built using `pkgdown`<sup>17</sup>
 
 The RAQSAPI project developers would like to thank the awesome work of
 the rOpenSci non-profit community of practice for reviewing this
@@ -491,18 +489,9 @@ H.</span> *Goodpractice: Advice on R Package Building*; 2024.
 
 </div>
 
-<div id="ref-package:formatR" class="csl-entry">
-
-<span class="csl-left-margin">(12)
-</span><span class="csl-right-inline">Xie, Y. *formatR: Format r Code
-Automatically*; 2023.
-<https://doi.org/10.32614/CRAN.package.formatR></span>
-
-</div>
-
 <div id="ref-package:testthat" class="csl-entry">
 
-<span class="csl-left-margin">(13)
+<span class="csl-left-margin">(12)
 </span><span class="csl-right-inline">Wickham, H. [Testthat: Get Started
 with Testing](https://journal.r-project.org/articles/RJ-2011-002/). *The
 R Journal* **2011**, *3*, 5–10.</span>
@@ -511,7 +500,7 @@ R Journal* **2011**, *3*, 5–10.</span>
 
 <div id="ref-package:vcr" class="csl-entry">
 
-<span class="csl-left-margin">(14)
+<span class="csl-left-margin">(13)
 </span><span class="csl-right-inline">Chamberlain, S.; Wolen, A.;
 Salmon, M.; Possenriede, D.; Wickham, H. *Vcr: Record ’HTTP’ Calls to
 Disk*; 2025. <https://doi.org/10.32614/CRAN.package.vcr></span>
@@ -520,7 +509,7 @@ Disk*; 2025. <https://doi.org/10.32614/CRAN.package.vcr></span>
 
 <div id="ref-airformatter" class="csl-entry">
 
-<span class="csl-left-margin">(15)
+<span class="csl-left-margin">(14)
 </span><span class="csl-right-inline">Posit development team. Air - and
 r Formatter and Language Server, Written in Rust, 2026.
 <https://github.com/posit-dev/air></span>
@@ -529,7 +518,7 @@ r Formatter and Language Server, Written in Rust, 2026.
 
 <div id="ref-package:codemetar" class="csl-entry">
 
-<span class="csl-left-margin">(16)
+<span class="csl-left-margin">(15)
 </span><span class="csl-right-inline">Boettiger, C.; Salmon, M.
 *Codemetar: Generate ’CodeMeta’ Metadata for r Packages*; 2026.
 <https://doi.org/10.32614/CRAN.package.codemetar></span>
@@ -538,7 +527,7 @@ r Formatter and Language Server, Written in Rust, 2026.
 
 <div id="ref-asciinema" class="csl-entry">
 
-<span class="csl-left-margin">(17)
+<span class="csl-left-margin">(16)
 </span><span class="csl-right-inline">Kulik, M. Asciinema: Terminal
 Session Recorder, Streamer and Player, 2026.
 <https://github.com/asciinema/asciinema></span>
@@ -547,7 +536,7 @@ Session Recorder, Streamer and Player, 2026.
 
 <div id="ref-package:pkgdown" class="csl-entry">
 
-<span class="csl-left-margin">(18)
+<span class="csl-left-margin">(17)
 </span><span class="csl-right-inline">Wickham, H.; Hesselberth, J.;
 Salmon, M.; Roy, O.; Brüggemann, S. *Pkgdown: Make Static HTML
 Documentation for a Package*; 2026.

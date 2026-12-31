@@ -8,7 +8,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:36:05 GMT
+      Date: Thu, 31 Dec 2026 20:38:32 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -21,7 +21,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 02b2f06c-bb59-41e7-a300-1c9e0e7f378a
+      X-Request-Id: f3cc124b-aa2f-4d52-ba2a-1f27d5a7e97d
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -29,7 +29,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:36:05-05:00",
+              "request_time": "2026-12-31T15:38:32-05:00",
               "url": "https://aqs.epa.gov/data/api/sampleData/bySite?email=<redacted>&key=<redacted>&param=44201&bdate=20170618&edate=20170618&state=37&county=183&site=0014",
               "rows": 24
             }
@@ -50,37 +50,6 @@ http_interactions:
               "date_gmt": "2017-06-18",
               "time_gmt": "05:00",
               "sample_measurement": 0.013,
-              "units_of_measure": "Parts per million",
-              "units_of_measure_code": "007",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 0.005,
-              "uncertainty": null,
-              "qualifier": "V - Validated Value.",
-              "method_type": "FEM",
-              "method": "INSTRUMENTAL - ULTRA VIOLET",
-              "method_code": "047",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2019-06-11",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "44201",
-              "poc": 1,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "Ozone",
-              "date_local": "2017-06-18",
-              "time_local": "12:00",
-              "date_gmt": "2017-06-18",
-              "time_gmt": "17:00",
-              "sample_measurement": 0.034,
               "units_of_measure": "Parts per million",
               "units_of_measure_code": "007",
               "sample_duration": "1 HOUR",
@@ -139,72 +108,10 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "Ozone",
               "date_local": "2017-06-18",
-              "time_local": "13:00",
-              "date_gmt": "2017-06-18",
-              "time_gmt": "18:00",
-              "sample_measurement": 0.036,
-              "units_of_measure": "Parts per million",
-              "units_of_measure_code": "007",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 0.005,
-              "uncertainty": null,
-              "qualifier": "V - Validated Value.",
-              "method_type": "FEM",
-              "method": "INSTRUMENTAL - ULTRA VIOLET",
-              "method_code": "047",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2019-06-11",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "44201",
-              "poc": 1,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "Ozone",
-              "date_local": "2017-06-18",
               "time_local": "02:00",
               "date_gmt": "2017-06-18",
               "time_gmt": "07:00",
               "sample_measurement": 0.019,
-              "units_of_measure": "Parts per million",
-              "units_of_measure_code": "007",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 0.005,
-              "uncertainty": null,
-              "qualifier": "V - Validated Value.",
-              "method_type": "FEM",
-              "method": "INSTRUMENTAL - ULTRA VIOLET",
-              "method_code": "047",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2019-06-11",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "44201",
-              "poc": 1,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "Ozone",
-              "date_local": "2017-06-18",
-              "time_local": "14:00",
-              "date_gmt": "2017-06-18",
-              "time_gmt": "19:00",
-              "sample_measurement": 0.037,
               "units_of_measure": "Parts per million",
               "units_of_measure_code": "007",
               "sample_duration": "1 HOUR",
@@ -263,72 +170,10 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "Ozone",
               "date_local": "2017-06-18",
-              "time_local": "15:00",
-              "date_gmt": "2017-06-18",
-              "time_gmt": "20:00",
-              "sample_measurement": null,
-              "units_of_measure": "Parts per million",
-              "units_of_measure_code": "007",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 0.005,
-              "uncertainty": null,
-              "qualifier": "AE - Shelter Temperature Outside Limits.",
-              "method_type": "FEM",
-              "method": "INSTRUMENTAL - ULTRA VIOLET",
-              "method_code": "047",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2018-05-07",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "44201",
-              "poc": 1,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "Ozone",
-              "date_local": "2017-06-18",
               "time_local": "04:00",
               "date_gmt": "2017-06-18",
               "time_gmt": "09:00",
               "sample_measurement": 0.021,
-              "units_of_measure": "Parts per million",
-              "units_of_measure_code": "007",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 0.005,
-              "uncertainty": null,
-              "qualifier": "V - Validated Value.",
-              "method_type": "FEM",
-              "method": "INSTRUMENTAL - ULTRA VIOLET",
-              "method_code": "047",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2019-06-11",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "44201",
-              "poc": 1,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "Ozone",
-              "date_local": "2017-06-18",
-              "time_local": "16:00",
-              "date_gmt": "2017-06-18",
-              "time_gmt": "21:00",
-              "sample_measurement": 0.037,
               "units_of_measure": "Parts per million",
               "units_of_measure_code": "007",
               "sample_duration": "1 HOUR",
@@ -387,72 +232,10 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "Ozone",
               "date_local": "2017-06-18",
-              "time_local": "17:00",
-              "date_gmt": "2017-06-18",
-              "time_gmt": "22:00",
-              "sample_measurement": 0.036,
-              "units_of_measure": "Parts per million",
-              "units_of_measure_code": "007",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 0.005,
-              "uncertainty": null,
-              "qualifier": "V - Validated Value.",
-              "method_type": "FEM",
-              "method": "INSTRUMENTAL - ULTRA VIOLET",
-              "method_code": "047",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2019-06-11",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "44201",
-              "poc": 1,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "Ozone",
-              "date_local": "2017-06-18",
               "time_local": "06:00",
               "date_gmt": "2017-06-18",
               "time_gmt": "11:00",
               "sample_measurement": 0.02,
-              "units_of_measure": "Parts per million",
-              "units_of_measure_code": "007",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 0.005,
-              "uncertainty": null,
-              "qualifier": "V - Validated Value.",
-              "method_type": "FEM",
-              "method": "INSTRUMENTAL - ULTRA VIOLET",
-              "method_code": "047",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2019-06-11",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "44201",
-              "poc": 1,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "Ozone",
-              "date_local": "2017-06-18",
-              "time_local": "18:00",
-              "date_gmt": "2017-06-18",
-              "time_gmt": "23:00",
-              "sample_measurement": 0.031,
               "units_of_measure": "Parts per million",
               "units_of_measure_code": "007",
               "sample_duration": "1 HOUR",
@@ -511,9 +294,9 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "Ozone",
               "date_local": "2017-06-18",
-              "time_local": "19:00",
-              "date_gmt": "2017-06-19",
-              "time_gmt": "00:00",
+              "time_local": "08:00",
+              "date_gmt": "2017-06-18",
+              "time_gmt": "13:00",
               "sample_measurement": 0.024,
               "units_of_measure": "Parts per million",
               "units_of_measure_code": "007",
@@ -542,9 +325,319 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "Ozone",
               "date_local": "2017-06-18",
-              "time_local": "08:00",
+              "time_local": "09:00",
               "date_gmt": "2017-06-18",
-              "time_gmt": "13:00",
+              "time_gmt": "14:00",
+              "sample_measurement": 0.027,
+              "units_of_measure": "Parts per million",
+              "units_of_measure_code": "007",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 0.005,
+              "uncertainty": null,
+              "qualifier": "V - Validated Value.",
+              "method_type": "FEM",
+              "method": "INSTRUMENTAL - ULTRA VIOLET",
+              "method_code": "047",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2019-06-11",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "44201",
+              "poc": 1,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "Ozone",
+              "date_local": "2017-06-18",
+              "time_local": "10:00",
+              "date_gmt": "2017-06-18",
+              "time_gmt": "15:00",
+              "sample_measurement": 0.03,
+              "units_of_measure": "Parts per million",
+              "units_of_measure_code": "007",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 0.005,
+              "uncertainty": null,
+              "qualifier": "V - Validated Value.",
+              "method_type": "FEM",
+              "method": "INSTRUMENTAL - ULTRA VIOLET",
+              "method_code": "047",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2019-06-11",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "44201",
+              "poc": 1,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "Ozone",
+              "date_local": "2017-06-18",
+              "time_local": "11:00",
+              "date_gmt": "2017-06-18",
+              "time_gmt": "16:00",
+              "sample_measurement": 0.032,
+              "units_of_measure": "Parts per million",
+              "units_of_measure_code": "007",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 0.005,
+              "uncertainty": null,
+              "qualifier": "V - Validated Value.",
+              "method_type": "FEM",
+              "method": "INSTRUMENTAL - ULTRA VIOLET",
+              "method_code": "047",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2019-06-11",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "44201",
+              "poc": 1,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "Ozone",
+              "date_local": "2017-06-18",
+              "time_local": "12:00",
+              "date_gmt": "2017-06-18",
+              "time_gmt": "17:00",
+              "sample_measurement": 0.034,
+              "units_of_measure": "Parts per million",
+              "units_of_measure_code": "007",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 0.005,
+              "uncertainty": null,
+              "qualifier": "V - Validated Value.",
+              "method_type": "FEM",
+              "method": "INSTRUMENTAL - ULTRA VIOLET",
+              "method_code": "047",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2019-06-11",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "44201",
+              "poc": 1,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "Ozone",
+              "date_local": "2017-06-18",
+              "time_local": "13:00",
+              "date_gmt": "2017-06-18",
+              "time_gmt": "18:00",
+              "sample_measurement": 0.036,
+              "units_of_measure": "Parts per million",
+              "units_of_measure_code": "007",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 0.005,
+              "uncertainty": null,
+              "qualifier": "V - Validated Value.",
+              "method_type": "FEM",
+              "method": "INSTRUMENTAL - ULTRA VIOLET",
+              "method_code": "047",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2019-06-11",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "44201",
+              "poc": 1,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "Ozone",
+              "date_local": "2017-06-18",
+              "time_local": "14:00",
+              "date_gmt": "2017-06-18",
+              "time_gmt": "19:00",
+              "sample_measurement": 0.037,
+              "units_of_measure": "Parts per million",
+              "units_of_measure_code": "007",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 0.005,
+              "uncertainty": null,
+              "qualifier": "V - Validated Value.",
+              "method_type": "FEM",
+              "method": "INSTRUMENTAL - ULTRA VIOLET",
+              "method_code": "047",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2019-06-11",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "44201",
+              "poc": 1,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "Ozone",
+              "date_local": "2017-06-18",
+              "time_local": "15:00",
+              "date_gmt": "2017-06-18",
+              "time_gmt": "20:00",
+              "sample_measurement": null,
+              "units_of_measure": "Parts per million",
+              "units_of_measure_code": "007",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 0.005,
+              "uncertainty": null,
+              "qualifier": "AE - Shelter Temperature Outside Limits.",
+              "method_type": "FEM",
+              "method": "INSTRUMENTAL - ULTRA VIOLET",
+              "method_code": "047",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2018-05-07",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "44201",
+              "poc": 1,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "Ozone",
+              "date_local": "2017-06-18",
+              "time_local": "16:00",
+              "date_gmt": "2017-06-18",
+              "time_gmt": "21:00",
+              "sample_measurement": 0.037,
+              "units_of_measure": "Parts per million",
+              "units_of_measure_code": "007",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 0.005,
+              "uncertainty": null,
+              "qualifier": "V - Validated Value.",
+              "method_type": "FEM",
+              "method": "INSTRUMENTAL - ULTRA VIOLET",
+              "method_code": "047",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2019-06-11",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "44201",
+              "poc": 1,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "Ozone",
+              "date_local": "2017-06-18",
+              "time_local": "17:00",
+              "date_gmt": "2017-06-18",
+              "time_gmt": "22:00",
+              "sample_measurement": 0.036,
+              "units_of_measure": "Parts per million",
+              "units_of_measure_code": "007",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 0.005,
+              "uncertainty": null,
+              "qualifier": "V - Validated Value.",
+              "method_type": "FEM",
+              "method": "INSTRUMENTAL - ULTRA VIOLET",
+              "method_code": "047",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2019-06-11",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "44201",
+              "poc": 1,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "Ozone",
+              "date_local": "2017-06-18",
+              "time_local": "18:00",
+              "date_gmt": "2017-06-18",
+              "time_gmt": "23:00",
+              "sample_measurement": 0.031,
+              "units_of_measure": "Parts per million",
+              "units_of_measure_code": "007",
+              "sample_duration": "1 HOUR",
+              "sample_duration_code": "1",
+              "sample_frequency": "HOURLY",
+              "detection_limit": 0.005,
+              "uncertainty": null,
+              "qualifier": "V - Validated Value.",
+              "method_type": "FEM",
+              "method": "INSTRUMENTAL - ULTRA VIOLET",
+              "method_code": "047",
+              "state": "North Carolina",
+              "county": "Wake",
+              "date_of_last_change": "2019-06-11",
+              "cbsa_code": "39580"
+            },
+            {
+              "state_code": "37",
+              "county_code": "183",
+              "site_number": "0014",
+              "parameter_code": "44201",
+              "poc": 1,
+              "latitude": 35.856111,
+              "longitude": -78.574167,
+              "datum": "WGS84",
+              "parameter": "Ozone",
+              "date_local": "2017-06-18",
+              "time_local": "19:00",
+              "date_gmt": "2017-06-19",
+              "time_gmt": "00:00",
               "sample_measurement": 0.024,
               "units_of_measure": "Parts per million",
               "units_of_measure_code": "007",
@@ -604,72 +697,10 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "Ozone",
               "date_local": "2017-06-18",
-              "time_local": "09:00",
-              "date_gmt": "2017-06-18",
-              "time_gmt": "14:00",
-              "sample_measurement": 0.027,
-              "units_of_measure": "Parts per million",
-              "units_of_measure_code": "007",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 0.005,
-              "uncertainty": null,
-              "qualifier": "V - Validated Value.",
-              "method_type": "FEM",
-              "method": "INSTRUMENTAL - ULTRA VIOLET",
-              "method_code": "047",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2019-06-11",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "44201",
-              "poc": 1,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "Ozone",
-              "date_local": "2017-06-18",
               "time_local": "21:00",
               "date_gmt": "2017-06-19",
               "time_gmt": "02:00",
               "sample_measurement": 0.021,
-              "units_of_measure": "Parts per million",
-              "units_of_measure_code": "007",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 0.005,
-              "uncertainty": null,
-              "qualifier": "V - Validated Value.",
-              "method_type": "FEM",
-              "method": "INSTRUMENTAL - ULTRA VIOLET",
-              "method_code": "047",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2019-06-11",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "44201",
-              "poc": 1,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "Ozone",
-              "date_local": "2017-06-18",
-              "time_local": "10:00",
-              "date_gmt": "2017-06-18",
-              "time_gmt": "15:00",
-              "sample_measurement": 0.03,
               "units_of_measure": "Parts per million",
               "units_of_measure_code": "007",
               "sample_duration": "1 HOUR",
@@ -728,37 +759,6 @@ http_interactions:
               "datum": "WGS84",
               "parameter": "Ozone",
               "date_local": "2017-06-18",
-              "time_local": "11:00",
-              "date_gmt": "2017-06-18",
-              "time_gmt": "16:00",
-              "sample_measurement": 0.032,
-              "units_of_measure": "Parts per million",
-              "units_of_measure_code": "007",
-              "sample_duration": "1 HOUR",
-              "sample_duration_code": "1",
-              "sample_frequency": "HOURLY",
-              "detection_limit": 0.005,
-              "uncertainty": null,
-              "qualifier": "V - Validated Value.",
-              "method_type": "FEM",
-              "method": "INSTRUMENTAL - ULTRA VIOLET",
-              "method_code": "047",
-              "state": "North Carolina",
-              "county": "Wake",
-              "date_of_last_change": "2019-06-11",
-              "cbsa_code": "39580"
-            },
-            {
-              "state_code": "37",
-              "county_code": "183",
-              "site_number": "0014",
-              "parameter_code": "44201",
-              "poc": 1,
-              "latitude": 35.856111,
-              "longitude": -78.574167,
-              "datum": "WGS84",
-              "parameter": "Ozone",
-              "date_local": "2017-06-18",
               "time_local": "23:00",
               "date_gmt": "2017-06-19",
               "time_gmt": "04:00",
@@ -781,7 +781,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:36:05
+  recorded_at: 2026-12-31 20:38:32
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/annualData/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170618&edate=20170618&state=37&county=183&site=0014
@@ -791,7 +791,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:36:11 GMT
+      Date: Thu, 31 Dec 2026 20:38:38 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -804,7 +804,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 188bc393-ca96-4631-b7ae-1c685a425602
+      X-Request-Id: aaa8a7e6-400d-4d77-a33b-ed3c4080fc48
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -812,7 +812,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:36:11-05:00",
+              "request_time": "2026-12-31T15:38:38-05:00",
               "url": "https://aqs.epa.gov/data/api/annualData/bySite?email=<redacted>&key=<redacted>&param=44201&bdate=20170618&edate=20170618&state=37&county=183&site=0014",
               "rows": 4
             }
@@ -1052,7 +1052,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:36:11
+  recorded_at: 2026-12-31 20:38:38
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/dailyData/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170618&edate=20170618&state=37&county=183&site=0014
@@ -1062,7 +1062,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:36:17 GMT
+      Date: Thu, 31 Dec 2026 20:38:44 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -1075,7 +1075,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 705eb3ab-8d25-4252-a8d7-236cf807a1e1
+      X-Request-Id: 427945f2-87bc-4c00-bc7c-9e903a7d1d80
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -1083,7 +1083,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:36:17-05:00",
+              "request_time": "2026-12-31T15:38:44-05:00",
               "url": "https://aqs.epa.gov/data/api/dailyData/bySite?email=<redacted>&key=<redacted>&param=44201&bdate=20170618&edate=20170618&state=37&county=183&site=0014",
               "rows": 4
             }
@@ -1227,7 +1227,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:36:17
+  recorded_at: 2026-12-31 20:38:44
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaBlanks/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&state=01&county=033&site=1002
@@ -1237,7 +1237,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:36:24 GMT
+      Date: Thu, 31 Dec 2026 20:38:51 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -1250,7 +1250,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: ec3a1a73-3627-4a0b-aa90-cd1fbbb0f3fa
+      X-Request-Id: 564f52b0-09da-4b46-9e0e-5c260a45d45f
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -1258,7 +1258,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:36:24-05:00",
+              "request_time": "2026-12-31T15:38:51-05:00",
               "url": "https://aqs.epa.gov/data/api/qaBlanks/bySite?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=033&site=1002",
               "rows": 1
             }
@@ -1309,7 +1309,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:36:24
+  recorded_at: 2026-12-31 20:38:51
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/monitors/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=42401&bdate=20150501&edate=20190501&state=15&county=001&site=0007
@@ -1319,7 +1319,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:36:30 GMT
+      Date: Thu, 31 Dec 2026 20:38:57 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -1332,7 +1332,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: c35a22d7-bfb3-4f0e-8942-982e51996c83
+      X-Request-Id: 77faa618-fa57-47f8-a9a1-4fdec3f0f06e
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -1340,7 +1340,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:36:29-05:00",
+              "request_time": "2026-12-31T15:38:56-05:00",
               "url": "https://aqs.epa.gov/data/api/monitors/bySite?email=<redacted>&key=<redacted>&param=42401&bdate=20150501&edate=20190501&state=15&county=001&site=0007",
               "rows": 2
             }
@@ -1434,7 +1434,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:36:30
+  recorded_at: 2026-12-31 20:38:57
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaCollocatedAssessments/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20150101&edate=20150131&state=01&county=089&site=0014
@@ -1444,7 +1444,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:36:35 GMT
+      Date: Thu, 31 Dec 2026 20:39:03 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -1457,7 +1457,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: e60ba5db-c9df-4602-836f-075898db2224
+      X-Request-Id: e104268f-7562-4dd6-b948-c25e27b8626c
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -1465,7 +1465,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:36:35-05:00",
+              "request_time": "2026-12-31T15:39:02-05:00",
               "url": "https://aqs.epa.gov/data/api/qaCollocatedAssessments/bySite?email=<redacted>&key=<redacted>&param=88101&bdate=20150101&edate=20150131&state=01&county=089&site=0014",
               "rows": 5
             }
@@ -1683,7 +1683,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:36:35
+  recorded_at: 2026-12-31 20:39:03
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaFlowRateAudits/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&state=01&county=073&site=2003
@@ -1693,7 +1693,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:36:41 GMT
+      Date: Thu, 31 Dec 2026 20:39:08 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -1706,7 +1706,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 0025d865-83cc-4331-9fec-eb285b25885f
+      X-Request-Id: c58b8c23-161a-420f-9e32-3b53e23501da
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -1714,7 +1714,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:36:41-05:00",
+              "request_time": "2026-12-31T15:39:08-05:00",
               "url": "https://aqs.epa.gov/data/api/qaFlowRateAudits/bySite?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=073&site=2003",
               "rows": 3
             }
@@ -1848,7 +1848,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:36:41
+  recorded_at: 2026-12-31 20:39:08
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaOnePointQcRawData/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20180101&edate=20180131&state=25&county=001&site=0002
@@ -1858,7 +1858,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:36:47 GMT
+      Date: Thu, 31 Dec 2026 20:39:15 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -1871,7 +1871,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 4d47dd43-183d-4420-838c-358fb208f8fa
+      X-Request-Id: 9a9fd42d-d476-4e57-bc89-3446fac4c7aa
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -1879,7 +1879,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:36:47-05:00",
+              "request_time": "2026-12-31T15:39:14-05:00",
               "url": "https://aqs.epa.gov/data/api/qaOnePointQcRawData/bySite?email=<redacted>&key=<redacted>&param=44201&bdate=20180101&edate=20180131&state=25&county=001&site=0002",
               "rows": 4
             }
@@ -2039,7 +2039,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:36:47
+  recorded_at: 2026-12-31 20:39:15
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaFlowRateVerifications/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&state=01&county=033&site=1002
@@ -2049,7 +2049,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:36:54 GMT
+      Date: Thu, 31 Dec 2026 20:39:20 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -2062,7 +2062,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: dfdd0e5d-4f05-400e-8d1b-919965a04cad
+      X-Request-Id: 451aacdd-5a34-4995-867c-c73a5162775d
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -2070,7 +2070,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:36:54-05:00",
+              "request_time": "2026-12-31T15:39:20-05:00",
               "url": "https://aqs.epa.gov/data/api/qaFlowRateVerifications/bySite?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&state=01&county=033&site=1002",
               "rows": 2
             }
@@ -2166,7 +2166,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:36:54
+  recorded_at: 2026-12-31 20:39:20
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/transactionsSample/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170618&edate=20170618&state=37&county=183&site=0014
@@ -2176,7 +2176,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:36:59 GMT
+      Date: Thu, 31 Dec 2026 20:39:26 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -2189,7 +2189,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 3f4abd25-21f1-4a49-b4a1-f553374dc228
+      X-Request-Id: 63f142ec-881c-4b76-9e90-4deb8d09f182
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -2197,7 +2197,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:36:59-05:00",
+              "request_time": "2026-12-31T15:39:26-05:00",
               "url": "https://aqs.epa.gov/data/api/transactionsSample/bySite?email=<redacted>&key=<redacted>&param=44201&bdate=20170618&edate=20170618&state=37&county=183&site=0014",
               "rows": 24
             }
@@ -3093,7 +3093,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:36:59
+  recorded_at: 2026-12-31 20:39:26
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaAnnualPerformanceEvaluations/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170101&edate=20171231&state=01&county=003&site=0010
@@ -3103,7 +3103,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:37:05 GMT
+      Date: Thu, 31 Dec 2026 20:39:33 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -3116,7 +3116,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 83bfa651-763e-4a6a-8158-bd68e521289e
+      X-Request-Id: ffcff0aa-e1d6-4cdd-b504-c19e072e8559
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -3124,7 +3124,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:37:05-05:00",
+              "request_time": "2026-12-31T15:39:32-05:00",
               "url": "https://aqs.epa.gov/data/api/qaAnnualPerformanceEvaluations/bySite?email=<redacted>&key=<redacted>&param=44201&bdate=20170101&edate=20171231&state=01&county=003&site=0010",
               "rows": 4
             }
@@ -3372,7 +3372,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:37:05
+  recorded_at: 2026-12-31 20:39:33
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/transactionsQaAnnualPerformanceEvaluations/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170101&edate=20171231&state=01&county=003&site=0010
@@ -3382,7 +3382,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:37:12 GMT
+      Date: Thu, 31 Dec 2026 20:39:38 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -3395,7 +3395,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 269a51e9-bf87-4ded-8c43-6a39249bf39e
+      X-Request-Id: 9c089d1e-25ea-460f-92bd-b36a5efd1186
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -3403,7 +3403,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:37:12-05:00",
+              "request_time": "2026-12-31T15:39:38-05:00",
               "url": "https://aqs.epa.gov/data/api/transactionsQaAnnualPerformanceEvaluations/bySite?email=<redacted>&key=<redacted>&param=44201&bdate=20170101&edate=20171231&state=01&county=003&site=0010",
               "rows": 4
             }
@@ -3587,7 +3587,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:37:12
+  recorded_at: 2026-12-31 20:39:38
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/quarterlyData/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20160101&edate=20160331&state=37&county=183&site=0014
@@ -3597,7 +3597,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:37:17 GMT
+      Date: Thu, 31 Dec 2026 20:39:44 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -3610,7 +3610,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: c3e0d53f-d210-4c19-a990-73804e376abf
+      X-Request-Id: 14a7c946-1a18-48ad-b5b3-827df07228d5
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -3618,7 +3618,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:37:17-05:00",
+              "request_time": "2026-12-31T15:39:44-05:00",
               "url": "https://aqs.epa.gov/data/api/quarterlyData/bySite?email=<redacted>&key=<redacted>&param=88101&bdate=20160101&edate=20160331&state=37&county=183&site=0014",
               "rows": 74
             }
@@ -6882,7 +6882,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:37:17
+  recorded_at: 2026-12-31 20:39:44
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaPepAudits/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20170101&edate=20171231&state=01&county=089&site=0014
@@ -6892,7 +6892,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:37:26 GMT
+      Date: Thu, 31 Dec 2026 20:39:53 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -6905,7 +6905,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: e5913146-5997-4203-807b-5d579a28f210
+      X-Request-Id: 7534c5d0-4d1b-48bd-b590-485630324fb3
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -6913,7 +6913,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:37:23-05:00",
+              "request_time": "2026-12-31T15:39:50-05:00",
               "url": "https://aqs.epa.gov/data/api/qaPepAudits/bySite?email=<redacted>&key=<redacted>&param=88101&bdate=20170101&edate=20171231&state=01&county=089&site=0014",
               "rows": 5
             }
@@ -7141,7 +7141,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:37:26
+  recorded_at: 2026-12-31 20:39:53
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaPepAudits/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20181231&state=01&county=089&site=0014
@@ -7151,7 +7151,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:37:31 GMT
+      Date: Thu, 31 Dec 2026 20:39:59 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -7164,7 +7164,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 0baa75ed-9c9f-43cc-95f6-ebd97a2bd842
+      X-Request-Id: aa28bfc5-c0a1-4cf0-8ccb-f6d562ae6118
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -7172,7 +7172,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:37:29-05:00",
+              "request_time": "2026-12-31T15:39:56-05:00",
               "url": "https://aqs.epa.gov/data/api/qaPepAudits/bySite?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20181231&state=01&county=089&site=0014",
               "rows": 5
             }
@@ -7400,7 +7400,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:37:31
+  recorded_at: 2026-12-31 20:39:59
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaPepAudits/bySite?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20190101&edate=20191231&state=01&county=089&site=0014
@@ -7410,7 +7410,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:37:38 GMT
+      Date: Thu, 31 Dec 2026 20:40:05 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -7423,7 +7423,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 45510d00-ea41-45d9-b6cb-e8a48a391daf
+      X-Request-Id: 0e765af3-0ed8-45ce-b660-1bb68f5aa39a
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -7431,7 +7431,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:37:35-05:00",
+              "request_time": "2026-12-31T15:40:02-05:00",
               "url": "https://aqs.epa.gov/data/api/qaPepAudits/bySite?email=<redacted>&key=<redacted>&param=88101&bdate=20190101&edate=20191231&state=01&county=089&site=0014",
               "rows": 5
             }
@@ -7659,5 +7659,5 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:37:38
+  recorded_at: 2026-12-31 20:40:05
 recorded_with: VCR-vcr/2.1.0

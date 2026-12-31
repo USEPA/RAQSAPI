@@ -69,8 +69,6 @@ fieldsbyservice
 flowrate
 flowrateaudit
 flowrateverification
-formatR
-FormatR
 formatter
 Frick
 funder
@@ -85,6 +83,7 @@ Hernangómez
 Hesselberth
 hexsticker
 Hogervorst
+HTTP
 https
 HTTPS
 httr
@@ -118,6 +117,7 @@ ODBC
 oldrel
 ORCID
 Organisation
+OSS
 Padgham
 Pak
 param
@@ -126,6 +126,7 @@ Patil
 Pérez
 pkgcheck
 pkgdown
+Possenriede
 pqao
 PQAO
 pqaos
@@ -179,10 +180,13 @@ Urlchecker
 USEPA
 usethis
 Usethis
+vcr
+Vcr
 verifications
 Verifications
 Wickham
 Willighagen
+Wolen
 www
 Xie
 yaml

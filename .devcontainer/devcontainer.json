@@ -9,7 +9,7 @@
   ],
   "features": {
     "ghcr.io/rocker-org/devcontainer-features/r-packages:1": {
-      "packages": "cffr,goodpractice,spelling,pkgcheck,languageserver,formatR,rio,waldo,nanonext,codemetar,pkgdown",
+      "packages": "cffr,goodpractice,spelling,pkgcheck,languageserver,rio,waldo,nanonext,codemetar,pkgdown",
       "additionalRepositories": "rOpenScireviewtools = 'https://ropensci-review-tools.r-universe.dev', rOpenSci = 'https://ropensci.r-universe.dev'",
       "installSystemRequirements": true
     },

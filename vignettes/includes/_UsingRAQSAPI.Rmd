@@ -19,7 +19,7 @@ editor_options:
   after successfully installing the `RAQSAPI` package, load the `RAQSAPI`
   library:
 
-```R
+```r
 library(RAQSAPI)
 ```
 
@@ -102,20 +102,20 @@ hard coding credential information into R scripts.
 
 To use the `keyring` package with `RAQSAPI` first install `keyring`:
 
-```{R eval=FALSE}
+```{r eval=FALSE}
 install.packages("keyring")
 ```
 
 Ensure that your system is supported by the `keyring` package before proceeding.
 
-```{R eval=FALSE}
+```{r eval=FALSE}
   keyring::has_keyring_support()
 ```
 
 then set the keyring used to access AQS Data Mart (make sure to replace the text
 in the angled brackets with your specific user information):
 
-```{R eval=FALSE}
+```{r eval=FALSE}
   library("keyring")
   keyring::key_set(service = "AQSDatamart",
                    username = "<user email account>")
@@ -129,7 +129,7 @@ provided, then hit enter. Now the AQS Data Mart user credential is set using
 To retrieve the keyring to use with `RAQSAPI` load the `keyring` package and use
 the function key_get to return the user credential to RAQSAPI:
 
-```{R eval=FALSE, tidy=FALSE}
+```{r eval=FALSE, tidy=FALSE}
   library(RAQSAPI)
   library(keyring)
   datamartAPI_user <- "<user email account>"
@@ -138,7 +138,7 @@ the function key_get to return the user credential to RAQSAPI:
 
 then pass these variables to the aqs_credentials function when using RAQSAPI:
 
-```{R eval=FALSE}
+```{r eval=FALSE}
   aqs_credentials(username = datamartAPI_user,
                   key = key_get(service = server,
                                 username = datamartAPI_user
@@ -159,15 +159,15 @@ for an in depth explanation on using the `keyring` package.
 ```{r, results='asis', echo=FALSE, fig.alt="A short animated gif that demonstrates how to use RAQSAPI"}
 if (!knitr::is_latex_output()) {
   cat("## RAQSAPI usage demonstration",
-      "Here is a short usage demonstration of RAQSAPI:",
-      sep = "\n"
+    "Here is a short usage demonstration of RAQSAPI:",
+    sep = "\n"
   )
 
   gif <- "../../man/figures/RAQSAPI-demo.gif"
   print(file.exists(gif))
   print(getwd())
- 
-  
+
+
   knitr::include_graphics(gif)
 }
 ```

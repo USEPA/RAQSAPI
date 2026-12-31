@@ -8,7 +8,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:35:12 GMT
+      Date: Thu, 31 Dec 2026 20:37:40 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -21,7 +21,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 7cbb6b5d-bcb6-4aa4-a432-4414696bdd33
+      X-Request-Id: d9c3d429-d3c5-41cf-89c8-4c3d90747b76
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -29,12 +29,141 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:35:11-05:00",
+              "request_time": "2026-12-31T15:37:39-05:00",
               "url": "https://aqs.epa.gov/data/api/qaBlanks/byPQAO?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&pqao=0013",
               "rows": 19
             }
           ],
           "Data": [
+            {
+              "state_code": "01",
+              "county_code": "027",
+              "site_number": "0001",
+              "parameter_code": "88101",
+              "poc": 1,
+              "parameter_name": "PM2.5 - Local Conditions",
+              "blank_type": "TRIP",
+              "date_local": "2018-01-03",
+              "time_local": "00:00",
+              "sample_measurement": -4.0,
+              "units_of_measure": "Micrograms",
+              "sample_duration": "24 HOUR",
+              "detection_limit": null,
+              "uncertainty": null,
+              "method_type": "FRM",
+              "method_code": "145",
+              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
+              "date_of_last_change": "2019-02-13",
+              "qualifiers": null,
+              "latitude": 33.284928,
+              "longitude": -85.803608,
+              "datum": "NAD83",
+              "local_site_name": "ASHLAND",
+              "address": "ASHLAND AIRPORT",
+              "state_name": "Alabama",
+              "county_name": "Clay",
+              "city_name": "Ashland",
+              "cbsa_code": null,
+              "cbsa_name": null,
+              "csa_code": null,
+              "csa_name": null,
+              "tribal_code": null,
+              "tribe_name": null,
+              "monitor_type": null,
+              "pqao_code": "0013",
+              "pqao": "Al Dept Of Env Mgt",
+              "monitoring_agency_code": "0013",
+              "monitoring_agency": "Al Dept Of Env Mgt",
+              "analyzing_agency_code": "0013",
+              "analyzing_agency": "Al Dept Of Env Mgt",
+              "networks": null
+            },
+            {
+              "state_code": "01",
+              "county_code": "027",
+              "site_number": "0001",
+              "parameter_code": "88101",
+              "poc": 1,
+              "parameter_name": "PM2.5 - Local Conditions",
+              "blank_type": "FIELD",
+              "date_local": "2018-01-06",
+              "time_local": "00:01",
+              "sample_measurement": 1.0,
+              "units_of_measure": "Micrograms",
+              "sample_duration": "24 HOUR",
+              "detection_limit": null,
+              "uncertainty": null,
+              "method_type": "FRM",
+              "method_code": "145",
+              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
+              "date_of_last_change": "2019-02-13",
+              "qualifiers": null,
+              "latitude": 33.284928,
+              "longitude": -85.803608,
+              "datum": "NAD83",
+              "local_site_name": "ASHLAND",
+              "address": "ASHLAND AIRPORT",
+              "state_name": "Alabama",
+              "county_name": "Clay",
+              "city_name": "Ashland",
+              "cbsa_code": null,
+              "cbsa_name": null,
+              "csa_code": null,
+              "csa_name": null,
+              "tribal_code": null,
+              "tribe_name": null,
+              "monitor_type": null,
+              "pqao_code": "0013",
+              "pqao": "Al Dept Of Env Mgt",
+              "monitoring_agency_code": "0013",
+              "monitoring_agency": "Al Dept Of Env Mgt",
+              "analyzing_agency_code": "0013",
+              "analyzing_agency": "Al Dept Of Env Mgt",
+              "networks": null
+            },
+            {
+              "state_code": "01",
+              "county_code": "033",
+              "site_number": "1002",
+              "parameter_code": "88101",
+              "poc": 1,
+              "parameter_name": "PM2.5 - Local Conditions",
+              "blank_type": "FIELD",
+              "date_local": "2018-01-06",
+              "time_local": "00:01",
+              "sample_measurement": 1.0,
+              "units_of_measure": "Micrograms",
+              "sample_duration": "24 HOUR",
+              "detection_limit": null,
+              "uncertainty": null,
+              "method_type": "FRM",
+              "method_code": "145",
+              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
+              "date_of_last_change": "2019-02-13",
+              "qualifiers": null,
+              "latitude": 34.762619,
+              "longitude": -87.638097,
+              "datum": "NAD83",
+              "local_site_name": "MUSCLE SHOALS",
+              "address": "WILSON DAM RD AND 2ND ST.",
+              "state_name": "Alabama",
+              "county_name": "Colbert",
+              "city_name": "Muscle Shoals",
+              "cbsa_code": "22520",
+              "cbsa_name": "Florence-Muscle Shoals, AL",
+              "csa_code": null,
+              "csa_name": null,
+              "tribal_code": null,
+              "tribe_name": null,
+              "monitor_type": null,
+              "pqao_code": "0013",
+              "pqao": "Al Dept Of Env Mgt",
+              "monitoring_agency_code": "0013",
+              "monitoring_agency": "Al Dept Of Env Mgt",
+              "analyzing_agency_code": "0013",
+              "analyzing_agency": "Al Dept Of Env Mgt",
+              "networks": null
+            },
             {
               "state_code": "01",
               "county_code": "101",
@@ -199,135 +328,6 @@ http_interactions:
               "tribal_code": null,
               "tribe_name": null,
               "monitor_type": "SLAMS",
-              "pqao_code": "0013",
-              "pqao": "Al Dept Of Env Mgt",
-              "monitoring_agency_code": "0013",
-              "monitoring_agency": "Al Dept Of Env Mgt",
-              "analyzing_agency_code": "0013",
-              "analyzing_agency": "Al Dept Of Env Mgt",
-              "networks": null
-            },
-            {
-              "state_code": "01",
-              "county_code": "027",
-              "site_number": "0001",
-              "parameter_code": "88101",
-              "poc": 1,
-              "parameter_name": "PM2.5 - Local Conditions",
-              "blank_type": "TRIP",
-              "date_local": "2018-01-03",
-              "time_local": "00:00",
-              "sample_measurement": -4.0,
-              "units_of_measure": "Micrograms",
-              "sample_duration": "24 HOUR",
-              "detection_limit": null,
-              "uncertainty": null,
-              "method_type": "FRM",
-              "method_code": "145",
-              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
-              "date_of_last_change": "2019-02-13",
-              "qualifiers": null,
-              "latitude": 33.284928,
-              "longitude": -85.803608,
-              "datum": "NAD83",
-              "local_site_name": "ASHLAND",
-              "address": "ASHLAND AIRPORT",
-              "state_name": "Alabama",
-              "county_name": "Clay",
-              "city_name": "Ashland",
-              "cbsa_code": null,
-              "cbsa_name": null,
-              "csa_code": null,
-              "csa_name": null,
-              "tribal_code": null,
-              "tribe_name": null,
-              "monitor_type": null,
-              "pqao_code": "0013",
-              "pqao": "Al Dept Of Env Mgt",
-              "monitoring_agency_code": "0013",
-              "monitoring_agency": "Al Dept Of Env Mgt",
-              "analyzing_agency_code": "0013",
-              "analyzing_agency": "Al Dept Of Env Mgt",
-              "networks": null
-            },
-            {
-              "state_code": "01",
-              "county_code": "027",
-              "site_number": "0001",
-              "parameter_code": "88101",
-              "poc": 1,
-              "parameter_name": "PM2.5 - Local Conditions",
-              "blank_type": "FIELD",
-              "date_local": "2018-01-06",
-              "time_local": "00:01",
-              "sample_measurement": 1.0,
-              "units_of_measure": "Micrograms",
-              "sample_duration": "24 HOUR",
-              "detection_limit": null,
-              "uncertainty": null,
-              "method_type": "FRM",
-              "method_code": "145",
-              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
-              "date_of_last_change": "2019-02-13",
-              "qualifiers": null,
-              "latitude": 33.284928,
-              "longitude": -85.803608,
-              "datum": "NAD83",
-              "local_site_name": "ASHLAND",
-              "address": "ASHLAND AIRPORT",
-              "state_name": "Alabama",
-              "county_name": "Clay",
-              "city_name": "Ashland",
-              "cbsa_code": null,
-              "cbsa_name": null,
-              "csa_code": null,
-              "csa_name": null,
-              "tribal_code": null,
-              "tribe_name": null,
-              "monitor_type": null,
-              "pqao_code": "0013",
-              "pqao": "Al Dept Of Env Mgt",
-              "monitoring_agency_code": "0013",
-              "monitoring_agency": "Al Dept Of Env Mgt",
-              "analyzing_agency_code": "0013",
-              "analyzing_agency": "Al Dept Of Env Mgt",
-              "networks": null
-            },
-            {
-              "state_code": "01",
-              "county_code": "033",
-              "site_number": "1002",
-              "parameter_code": "88101",
-              "poc": 1,
-              "parameter_name": "PM2.5 - Local Conditions",
-              "blank_type": "FIELD",
-              "date_local": "2018-01-06",
-              "time_local": "00:01",
-              "sample_measurement": 1.0,
-              "units_of_measure": "Micrograms",
-              "sample_duration": "24 HOUR",
-              "detection_limit": null,
-              "uncertainty": null,
-              "method_type": "FRM",
-              "method_code": "145",
-              "method": "R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric",
-              "date_of_last_change": "2019-02-13",
-              "qualifiers": null,
-              "latitude": 34.762619,
-              "longitude": -87.638097,
-              "datum": "NAD83",
-              "local_site_name": "MUSCLE SHOALS",
-              "address": "WILSON DAM RD AND 2ND ST.",
-              "state_name": "Alabama",
-              "county_name": "Colbert",
-              "city_name": "Muscle Shoals",
-              "cbsa_code": "22520",
-              "cbsa_name": "Florence-Muscle Shoals, AL",
-              "csa_code": null,
-              "csa_name": null,
-              "tribal_code": null,
-              "tribe_name": null,
-              "monitor_type": null,
               "pqao_code": "0013",
               "pqao": "Al Dept Of Env Mgt",
               "monitoring_agency_code": "0013",
@@ -854,7 +854,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:35:12
+  recorded_at: 2026-12-31 20:37:40
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaCollocatedAssessments/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20130101&edate=20130131&pqao=0013
@@ -864,7 +864,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:35:17 GMT
+      Date: Thu, 31 Dec 2026 20:37:45 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -877,7 +877,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 29d07a6e-c8d0-40df-bbf0-82310e57b041
+      X-Request-Id: a8d41917-6958-4699-a527-6cc01f3d1a16
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -885,7 +885,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:35:17-05:00",
+              "request_time": "2026-12-31T15:37:44-05:00",
               "url": "https://aqs.epa.gov/data/api/qaCollocatedAssessments/byPQAO?email=<redacted>&key=<redacted>&param=88101&bdate=20130101&edate=20130131&pqao=0013",
               "rows": 30
             }
@@ -972,6 +972,48 @@ http_interactions:
               "cbsa": "Columbus, GA-AL",
               "csa_code": "194",
               "csa": "Columbus-Auburn-Opelika, GA-AL",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "01",
+              "county_code": "073",
+              "site_number": "0023",
+              "parameter_code": "88101",
+              "primary_poc": 1,
+              "collocated_poc": 2,
+              "parameter": "PM2.5 - Local Conditions",
+              "primary_method_code": "142",
+              "colloctated_method_code": "142",
+              "primary_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
+              "collocated_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
+              "assessment_date": "2013-01-04",
+              "assessment_number": 1,
+              "primary_value": 11.3,
+              "assessment_value": 11.1,
+              "unit_abbreviation": "ug/m3 LC",
+              "percent_difference": 1.79,
+              "number_valid": 1,
+              "pqao_code": "0013",
+              "pqao": "Al Dept Of Env Mgt",
+              "monitoring_agency_code": "0550",
+              "monitoring_agency": "Jefferson County, AL  Department Of Health",
+              "analyzing_agency_code": "0550",
+              "analyzing_agency": "Jefferson County, AL  Department Of Health",
+              "auditing_agency_code": null,
+              "auditing_agency": null,
+              "latitude": 33.553056,
+              "longitude": -86.815,
+              "datum": "WGS84",
+              "local_site_name": "North Birmingham",
+              "site_address": "NO. B'HAM,SOU R.R., 3009 28TH ST. NO.",
+              "state": "Alabama",
+              "county": "Jefferson",
+              "city": "Birmingham",
+              "cbsa_code": "13820",
+              "cbsa": "Birmingham-Hoover, AL",
+              "csa_code": "142",
+              "csa": "Birmingham-Hoover-Talladega, AL",
               "tribal_code": null,
               "tribe": null
             },
@@ -1145,48 +1187,6 @@ http_interactions:
             },
             {
               "state_code": "01",
-              "county_code": "073",
-              "site_number": "0023",
-              "parameter_code": "88101",
-              "primary_poc": 1,
-              "collocated_poc": 2,
-              "parameter": "PM2.5 - Local Conditions",
-              "primary_method_code": "142",
-              "colloctated_method_code": "142",
-              "primary_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
-              "collocated_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
-              "assessment_date": "2013-01-04",
-              "assessment_number": 1,
-              "primary_value": 11.3,
-              "assessment_value": 11.1,
-              "unit_abbreviation": "ug/m3 LC",
-              "percent_difference": 1.79,
-              "number_valid": 1,
-              "pqao_code": "0013",
-              "pqao": "Al Dept Of Env Mgt",
-              "monitoring_agency_code": "0550",
-              "monitoring_agency": "Jefferson County, AL  Department Of Health",
-              "analyzing_agency_code": "0550",
-              "analyzing_agency": "Jefferson County, AL  Department Of Health",
-              "auditing_agency_code": null,
-              "auditing_agency": null,
-              "latitude": 33.553056,
-              "longitude": -86.815,
-              "datum": "WGS84",
-              "local_site_name": "North Birmingham",
-              "site_address": "NO. B'HAM,SOU R.R., 3009 28TH ST. NO.",
-              "state": "Alabama",
-              "county": "Jefferson",
-              "city": "Birmingham",
-              "cbsa_code": "13820",
-              "cbsa": "Birmingham-Hoover, AL",
-              "csa_code": "142",
-              "csa": "Birmingham-Hoover-Talladega, AL",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "01",
               "county_code": "113",
               "site_number": "0001",
               "parameter_code": "88101",
@@ -1230,21 +1230,21 @@ http_interactions:
             {
               "state_code": "01",
               "county_code": "073",
-              "site_number": "2003",
+              "site_number": "0023",
               "parameter_code": "88101",
               "primary_poc": 1,
               "collocated_poc": 2,
               "parameter": "PM2.5 - Local Conditions",
               "primary_method_code": "142",
-              "colloctated_method_code": "116",
+              "colloctated_method_code": "142",
               "primary_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
-              "collocated_method": "BGI Model PQ200 PM2.5 Sampler w/WINS-GRAVIMETRIC",
+              "collocated_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
               "assessment_date": "2013-01-10",
               "assessment_number": 1,
-              "primary_value": 8.7,
-              "assessment_value": 5.7,
+              "primary_value": 10.9,
+              "assessment_value": 11.0,
               "unit_abbreviation": "ug/m3 LC",
-              "percent_difference": 41.67,
+              "percent_difference": -0.91,
               "number_valid": 1,
               "pqao_code": "0013",
               "pqao": "Al Dept Of Env Mgt",
@@ -1254,11 +1254,11 @@ http_interactions:
               "analyzing_agency": "Jefferson County, AL  Department Of Health",
               "auditing_agency_code": null,
               "auditing_agency": null,
-              "latitude": 33.499722,
-              "longitude": -86.924167,
+              "latitude": 33.553056,
+              "longitude": -86.815,
               "datum": "WGS84",
-              "local_site_name": "Wylam",
-              "site_address": "1242 JERSEY ST WYLAM AL",
+              "local_site_name": "North Birmingham",
+              "site_address": "NO. B'HAM,SOU R.R., 3009 28TH ST. NO.",
               "state": "Alabama",
               "county": "Jefferson",
               "city": "Birmingham",
@@ -1304,6 +1304,48 @@ http_interactions:
               "state": "Alabama",
               "county": "Jefferson",
               "city": "Not in a City",
+              "cbsa_code": "13820",
+              "cbsa": "Birmingham-Hoover, AL",
+              "csa_code": "142",
+              "csa": "Birmingham-Hoover-Talladega, AL",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "01",
+              "county_code": "073",
+              "site_number": "2003",
+              "parameter_code": "88101",
+              "primary_poc": 1,
+              "collocated_poc": 2,
+              "parameter": "PM2.5 - Local Conditions",
+              "primary_method_code": "142",
+              "colloctated_method_code": "116",
+              "primary_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
+              "collocated_method": "BGI Model PQ200 PM2.5 Sampler w/WINS-GRAVIMETRIC",
+              "assessment_date": "2013-01-10",
+              "assessment_number": 1,
+              "primary_value": 8.7,
+              "assessment_value": 5.7,
+              "unit_abbreviation": "ug/m3 LC",
+              "percent_difference": 41.67,
+              "number_valid": 1,
+              "pqao_code": "0013",
+              "pqao": "Al Dept Of Env Mgt",
+              "monitoring_agency_code": "0550",
+              "monitoring_agency": "Jefferson County, AL  Department Of Health",
+              "analyzing_agency_code": "0550",
+              "analyzing_agency": "Jefferson County, AL  Department Of Health",
+              "auditing_agency_code": null,
+              "auditing_agency": null,
+              "latitude": 33.499722,
+              "longitude": -86.924167,
+              "datum": "WGS84",
+              "local_site_name": "Wylam",
+              "site_address": "1242 JERSEY ST WYLAM AL",
+              "state": "Alabama",
+              "county": "Jefferson",
+              "city": "Birmingham",
               "cbsa_code": "13820",
               "cbsa": "Birmingham-Hoover, AL",
               "csa_code": "142",
@@ -1392,48 +1434,6 @@ http_interactions:
               "cbsa": "Montgomery, AL",
               "csa_code": null,
               "csa": null,
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "01",
-              "county_code": "073",
-              "site_number": "0023",
-              "parameter_code": "88101",
-              "primary_poc": 1,
-              "collocated_poc": 2,
-              "parameter": "PM2.5 - Local Conditions",
-              "primary_method_code": "142",
-              "colloctated_method_code": "142",
-              "primary_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
-              "collocated_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
-              "assessment_date": "2013-01-10",
-              "assessment_number": 1,
-              "primary_value": 10.9,
-              "assessment_value": 11.0,
-              "unit_abbreviation": "ug/m3 LC",
-              "percent_difference": -0.91,
-              "number_valid": 1,
-              "pqao_code": "0013",
-              "pqao": "Al Dept Of Env Mgt",
-              "monitoring_agency_code": "0550",
-              "monitoring_agency": "Jefferson County, AL  Department Of Health",
-              "analyzing_agency_code": "0550",
-              "analyzing_agency": "Jefferson County, AL  Department Of Health",
-              "auditing_agency_code": null,
-              "auditing_agency": null,
-              "latitude": 33.553056,
-              "longitude": -86.815,
-              "datum": "WGS84",
-              "local_site_name": "North Birmingham",
-              "site_address": "NO. B'HAM,SOU R.R., 3009 28TH ST. NO.",
-              "state": "Alabama",
-              "county": "Jefferson",
-              "city": "Birmingham",
-              "cbsa_code": "13820",
-              "cbsa": "Birmingham-Hoover, AL",
-              "csa_code": "142",
-              "csa": "Birmingham-Hoover-Talladega, AL",
               "tribal_code": null,
               "tribe": null
             },
@@ -1733,43 +1733,43 @@ http_interactions:
             },
             {
               "state_code": "01",
-              "county_code": "073",
-              "site_number": "0023",
+              "county_code": "101",
+              "site_number": "1002",
               "parameter_code": "88101",
               "primary_poc": 1,
               "collocated_poc": 2,
               "parameter": "PM2.5 - Local Conditions",
-              "primary_method_code": "142",
-              "colloctated_method_code": "142",
-              "primary_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
-              "collocated_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
+              "primary_method_code": "118",
+              "colloctated_method_code": "118",
+              "primary_method": "R & P Model 2025 PM2.5 Sequential w/WINS-GRAVIMETRIC",
+              "collocated_method": "R & P Model 2025 PM2.5 Sequential w/WINS-GRAVIMETRIC",
               "assessment_date": "2013-01-22",
               "assessment_number": 1,
-              "primary_value": 5.2,
-              "assessment_value": 4.7,
+              "primary_value": 6.1,
+              "assessment_value": 6.2,
               "unit_abbreviation": "ug/m3 LC",
-              "percent_difference": 10.1,
+              "percent_difference": -1.63,
               "number_valid": 1,
               "pqao_code": "0013",
               "pqao": "Al Dept Of Env Mgt",
-              "monitoring_agency_code": "0550",
-              "monitoring_agency": "Jefferson County, AL  Department Of Health",
-              "analyzing_agency_code": "0550",
-              "analyzing_agency": "Jefferson County, AL  Department Of Health",
+              "monitoring_agency_code": "0013",
+              "monitoring_agency": "Al Dept Of Env Mgt",
+              "analyzing_agency_code": "0013",
+              "analyzing_agency": "Al Dept Of Env Mgt",
               "auditing_agency_code": null,
               "auditing_agency": null,
-              "latitude": 33.553056,
-              "longitude": -86.815,
-              "datum": "WGS84",
-              "local_site_name": "North Birmingham",
-              "site_address": "NO. B'HAM,SOU R.R., 3009 28TH ST. NO.",
+              "latitude": 32.412811,
+              "longitude": -86.263394,
+              "datum": "NAD83",
+              "local_site_name": "MOMS, ADEM",
+              "site_address": "1350 COLISEUM BLVD, MONTGOMERY, ALABAMA",
               "state": "Alabama",
-              "county": "Jefferson",
-              "city": "Birmingham",
-              "cbsa_code": "13820",
-              "cbsa": "Birmingham-Hoover, AL",
-              "csa_code": "142",
-              "csa": "Birmingham-Hoover-Talladega, AL",
+              "county": "Montgomery",
+              "city": "Montgomery",
+              "cbsa_code": "33860",
+              "cbsa": "Montgomery, AL",
+              "csa_code": null,
+              "csa": null,
               "tribal_code": null,
               "tribe": null
             },
@@ -1859,43 +1859,43 @@ http_interactions:
             },
             {
               "state_code": "01",
-              "county_code": "101",
-              "site_number": "1002",
+              "county_code": "073",
+              "site_number": "0023",
               "parameter_code": "88101",
               "primary_poc": 1,
               "collocated_poc": 2,
               "parameter": "PM2.5 - Local Conditions",
-              "primary_method_code": "118",
-              "colloctated_method_code": "118",
-              "primary_method": "R & P Model 2025 PM2.5 Sequential w/WINS-GRAVIMETRIC",
-              "collocated_method": "R & P Model 2025 PM2.5 Sequential w/WINS-GRAVIMETRIC",
+              "primary_method_code": "142",
+              "colloctated_method_code": "142",
+              "primary_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
+              "collocated_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
               "assessment_date": "2013-01-22",
               "assessment_number": 1,
-              "primary_value": 6.1,
-              "assessment_value": 6.2,
+              "primary_value": 5.2,
+              "assessment_value": 4.7,
               "unit_abbreviation": "ug/m3 LC",
-              "percent_difference": -1.63,
+              "percent_difference": 10.1,
               "number_valid": 1,
               "pqao_code": "0013",
               "pqao": "Al Dept Of Env Mgt",
-              "monitoring_agency_code": "0013",
-              "monitoring_agency": "Al Dept Of Env Mgt",
-              "analyzing_agency_code": "0013",
-              "analyzing_agency": "Al Dept Of Env Mgt",
+              "monitoring_agency_code": "0550",
+              "monitoring_agency": "Jefferson County, AL  Department Of Health",
+              "analyzing_agency_code": "0550",
+              "analyzing_agency": "Jefferson County, AL  Department Of Health",
               "auditing_agency_code": null,
               "auditing_agency": null,
-              "latitude": 32.412811,
-              "longitude": -86.263394,
-              "datum": "NAD83",
-              "local_site_name": "MOMS, ADEM",
-              "site_address": "1350 COLISEUM BLVD, MONTGOMERY, ALABAMA",
+              "latitude": 33.553056,
+              "longitude": -86.815,
+              "datum": "WGS84",
+              "local_site_name": "North Birmingham",
+              "site_address": "NO. B'HAM,SOU R.R., 3009 28TH ST. NO.",
               "state": "Alabama",
-              "county": "Montgomery",
-              "city": "Montgomery",
-              "cbsa_code": "33860",
-              "cbsa": "Montgomery, AL",
-              "csa_code": null,
-              "csa": null,
+              "county": "Jefferson",
+              "city": "Birmingham",
+              "cbsa_code": "13820",
+              "cbsa": "Birmingham-Hoover, AL",
+              "csa_code": "142",
+              "csa": "Birmingham-Hoover-Talladega, AL",
               "tribal_code": null,
               "tribe": null
             },
@@ -1986,48 +1986,6 @@ http_interactions:
             {
               "state_code": "01",
               "county_code": "073",
-              "site_number": "2003",
-              "parameter_code": "88101",
-              "primary_poc": 1,
-              "collocated_poc": 2,
-              "parameter": "PM2.5 - Local Conditions",
-              "primary_method_code": "142",
-              "colloctated_method_code": "116",
-              "primary_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
-              "collocated_method": "BGI Model PQ200 PM2.5 Sampler w/WINS-GRAVIMETRIC",
-              "assessment_date": "2013-01-28",
-              "assessment_number": 1,
-              "primary_value": 15.7,
-              "assessment_value": 16.1,
-              "unit_abbreviation": "ug/m3 LC",
-              "percent_difference": -2.52,
-              "number_valid": 1,
-              "pqao_code": "0013",
-              "pqao": "Al Dept Of Env Mgt",
-              "monitoring_agency_code": "0550",
-              "monitoring_agency": "Jefferson County, AL  Department Of Health",
-              "analyzing_agency_code": "0550",
-              "analyzing_agency": "Jefferson County, AL  Department Of Health",
-              "auditing_agency_code": null,
-              "auditing_agency": null,
-              "latitude": 33.499722,
-              "longitude": -86.924167,
-              "datum": "WGS84",
-              "local_site_name": "Wylam",
-              "site_address": "1242 JERSEY ST WYLAM AL",
-              "state": "Alabama",
-              "county": "Jefferson",
-              "city": "Birmingham",
-              "cbsa_code": "13820",
-              "cbsa": "Birmingham-Hoover, AL",
-              "csa_code": "142",
-              "csa": "Birmingham-Hoover-Talladega, AL",
-              "tribal_code": null,
-              "tribe": null
-            },
-            {
-              "state_code": "01",
-              "county_code": "073",
               "site_number": "0023",
               "parameter_code": "88101",
               "primary_poc": 1,
@@ -2057,6 +2015,48 @@ http_interactions:
               "datum": "WGS84",
               "local_site_name": "North Birmingham",
               "site_address": "NO. B'HAM,SOU R.R., 3009 28TH ST. NO.",
+              "state": "Alabama",
+              "county": "Jefferson",
+              "city": "Birmingham",
+              "cbsa_code": "13820",
+              "cbsa": "Birmingham-Hoover, AL",
+              "csa_code": "142",
+              "csa": "Birmingham-Hoover-Talladega, AL",
+              "tribal_code": null,
+              "tribe": null
+            },
+            {
+              "state_code": "01",
+              "county_code": "073",
+              "site_number": "2003",
+              "parameter_code": "88101",
+              "primary_poc": 1,
+              "collocated_poc": 2,
+              "parameter": "PM2.5 - Local Conditions",
+              "primary_method_code": "142",
+              "colloctated_method_code": "116",
+              "primary_method": "BGI Models PQ200-VSCC or PQ200A-VSCC-Gravimetric",
+              "collocated_method": "BGI Model PQ200 PM2.5 Sampler w/WINS-GRAVIMETRIC",
+              "assessment_date": "2013-01-28",
+              "assessment_number": 1,
+              "primary_value": 15.7,
+              "assessment_value": 16.1,
+              "unit_abbreviation": "ug/m3 LC",
+              "percent_difference": -2.52,
+              "number_valid": 1,
+              "pqao_code": "0013",
+              "pqao": "Al Dept Of Env Mgt",
+              "monitoring_agency_code": "0550",
+              "monitoring_agency": "Jefferson County, AL  Department Of Health",
+              "analyzing_agency_code": "0550",
+              "analyzing_agency": "Jefferson County, AL  Department Of Health",
+              "auditing_agency_code": null,
+              "auditing_agency": null,
+              "latitude": 33.499722,
+              "longitude": -86.924167,
+              "datum": "WGS84",
+              "local_site_name": "Wylam",
+              "site_address": "1242 JERSEY ST WYLAM AL",
               "state": "Alabama",
               "county": "Jefferson",
               "city": "Birmingham",
@@ -2153,7 +2153,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:35:17
+  recorded_at: 2026-12-31 20:37:45
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaFlowRateAudits/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&pqao=0550
@@ -2163,7 +2163,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:35:24 GMT
+      Date: Thu, 31 Dec 2026 20:37:50 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -2176,7 +2176,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: ee69a6ce-b6ec-4f29-8a0b-4ca21e92ac1c
+      X-Request-Id: 800880ff-f4be-4fdc-9e31-b738d7a9802f
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -2184,7 +2184,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:35:23-05:00",
+              "request_time": "2026-12-31T15:37:50-05:00",
               "url": "https://aqs.epa.gov/data/api/qaFlowRateAudits/byPQAO?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&pqao=0550",
               "rows": 3
             }
@@ -2318,7 +2318,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:35:24
+  recorded_at: 2026-12-31 20:37:50
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaFlowRateVerifications/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20180101&edate=20180131&pqao=0013
@@ -2328,7 +2328,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:35:29 GMT
+      Date: Thu, 31 Dec 2026 20:37:57 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -2341,7 +2341,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 8854bd20-7790-4fb3-b9c3-281c938e036f
+      X-Request-Id: d1144685-bc3b-43e0-aeeb-a4f405823180
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -2349,7 +2349,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:35:29-05:00",
+              "request_time": "2026-12-31T15:37:56-05:00",
               "url": "https://aqs.epa.gov/data/api/qaFlowRateVerifications/byPQAO?email=<redacted>&key=<redacted>&param=88101&bdate=20180101&edate=20180131&pqao=0013",
               "rows": 21
             }
@@ -3281,7 +3281,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:35:29
+  recorded_at: 2026-12-31 20:37:57
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaOnePointQcRawData/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20180101&edate=20180131&pqao=0660
@@ -3291,7 +3291,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:35:36 GMT
+      Date: Thu, 31 Dec 2026 20:38:02 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -3304,7 +3304,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: e31dd866-5138-4b19-86d6-e60ccd9108d8
+      X-Request-Id: 73172162-cf48-447a-ba14-db2a121a490b
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -3312,7 +3312,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:35:35-05:00",
+              "request_time": "2026-12-31T15:38:02-05:00",
               "url": "https://aqs.epa.gov/data/api/qaOnePointQcRawData/byPQAO?email=<redacted>&key=<redacted>&param=44201&bdate=20180101&edate=20180131&pqao=0660",
               "rows": 60
             }
@@ -5600,7 +5600,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:35:36
+  recorded_at: 2026-12-31 20:38:02
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaPepAudits/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20170601&edate=20170630&pqao=0013
@@ -5610,7 +5610,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:35:41 GMT
+      Date: Thu, 31 Dec 2026 20:38:09 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -5623,7 +5623,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: af498ca8-064c-43b3-92be-c317cbcac3d7
+      X-Request-Id: 68d33731-acc3-4132-a8a9-5cac19e95db7
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -5631,7 +5631,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:35:41-05:00",
+              "request_time": "2026-12-31T15:38:09-05:00",
               "url": "https://aqs.epa.gov/data/api/qaPepAudits/byPQAO?email=<redacted>&key=<redacted>&param=88101&bdate=20170601&edate=20170630&pqao=0013",
               "rows": 2
             }
@@ -5727,7 +5727,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:35:41
+  recorded_at: 2026-12-31 20:38:09
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaCollocatedAssessments/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=88101&bdate=20130101&edate=20130131&pqao=0013
@@ -5737,7 +5737,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:35:48 GMT
+      Date: Thu, 31 Dec 2026 20:38:16 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -5750,7 +5750,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: eaff3804-1e7b-43b8-8107-a77fe37ab5db
+      X-Request-Id: ecb28be1-a7ab-4490-8bba-6abe79d5c52b
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -5758,7 +5758,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:35:48-05:00",
+              "request_time": "2026-12-31T15:38:15-05:00",
               "url": "https://aqs.epa.gov/data/api/qaCollocatedAssessments/byPQAO?email=<redacted>&key=<redacted>&param=88101&bdate=20130101&edate=20130131&pqao=0013",
               "rows": 30
             }
@@ -7026,7 +7026,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:35:48
+  recorded_at: 2026-12-31 20:38:16
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/qaAnnualPerformanceEvaluations/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170101&edate=20171231&pqao=0013
@@ -7036,7 +7036,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:35:53 GMT
+      Date: Thu, 31 Dec 2026 20:38:20 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -7049,7 +7049,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 3499c6f3-8c98-413d-b716-fa552d2fb44c
+      X-Request-Id: 42582973-2eda-49cd-ba74-f7dbc4e30934
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -7057,7 +7057,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:35:53-05:00",
+              "request_time": "2026-12-31T15:38:20-05:00",
               "url": "https://aqs.epa.gov/data/api/qaAnnualPerformanceEvaluations/byPQAO?email=<redacted>&key=<redacted>&param=44201&bdate=20170101&edate=20171231&pqao=0013",
               "rows": 52
             }
@@ -10185,7 +10185,7 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:35:53
+  recorded_at: 2026-12-31 20:38:20
 - request:
     method: GET
     uri: https://aqs.epa.gov/data/api/transactionsQaAnnualPerformanceEvaluations/byPQAO?email=%3Credacted%3E&key=%3Credacted%3E&param=44201&bdate=20170101&edate=20171231&pqao=0013
@@ -10195,7 +10195,7 @@ http_interactions:
       Cache-Control: max-age=0, private, must-revalidate
       Content-Encoding: gzip
       Content-Type: application/json; charset=utf-8
-      Date: Wed, 30 Dec 2026 21:36:00 GMT
+      Date: Thu, 31 Dec 2026 20:38:27 GMT
       Server: Apache
       Status: 200 OK
       Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -10208,7 +10208,7 @@ http_interactions:
       - DENY
       - SAMEORIGIN
       X-Powered-By: Air Quality Systems API, version 2
-      X-Request-Id: 3bb990d1-1204-44f5-8bd2-c7a44d418eb9
+      X-Request-Id: 970d1f83-c711-4916-81ac-973619df06e5
       X-XSS-Protection: 1; mode=block
     body:
       string: |-
@@ -10216,7 +10216,7 @@ http_interactions:
           "Header": [
             {
               "status": "Success",
-              "request_time": "2026-12-30T16:35:59-05:00",
+              "request_time": "2026-12-31T15:38:26-05:00",
               "url": "https://aqs.epa.gov/data/api/transactionsQaAnnualPerformanceEvaluations/byPQAO?email=<redacted>&key=<redacted>&param=44201&bdate=20170101&edate=20171231&pqao=0013",
               "rows": 52
             }
@@ -12512,5 +12512,5 @@ http_interactions:
             }
           ]
         }
-  recorded_at: 2026-12-30 21:36:00
+  recorded_at: 2026-12-31 20:38:27
 recorded_with: VCR-vcr/2.1.0

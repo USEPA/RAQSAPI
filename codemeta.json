@@ -135,18 +135,6 @@
     },
     {
       "@type": "SoftwareApplication",
-      "identifier": "formatR",
-      "name": "formatR",
-      "provider": {
-        "@id": "https://cran.r-project.org",
-        "@type": "Organization",
-        "name": "Comprehensive R Archive Network (CRAN)",
-        "url": "https://cran.r-project.org"
-      },
-      "sameAs": "https://CRAN.R-project.org/package=formatR"
-    },
-    {
-      "@type": "SoftwareApplication",
       "identifier": "goodpractice",
       "name": "goodpractice",
       "provider": {
@@ -414,7 +402,7 @@
     "SystemRequirements": "package manual and Vignettes require pandoc\n                    (>= 1.14) (http://pandoc.org)"
   },
   "keywords": ["UnitedStateEnvironmentalProtectionAgency", "Environmental-data-retrieval", "Air-Quality-System", "AQS-DataMart", "Air-monitoring", "Environmental-monitoring", "r03", "airmonitoring", "aqs", "datamart", "environmental-data-retrieval", "environmental-monitoring", "usepa", "rpackage", "rprogramming"],
-  "fileSize": "1351.729KB",
+  "fileSize": "13925.017KB",
   "citation": [
     {
       "@type": "CreativeWork",

@@ -319,7 +319,7 @@ aqs_removeheader <- function(.AQSobject) {
   if (is.null(.AQSobject)) {
     return(.AQSobject)
   } else if (isa(x = .AQSobject, what = "AQS_DATAMART_APIv2")) {
-    AQSobject <- .AQSobject$Data
+    .AQSobject <- .AQSobject$Data
   } else if (isa(x = .AQSobject[[1]], what = "AQS_DATAMART_APIv2") && is.list(.AQSobject)) {
     .AQSobject %<>%
       lapply("[[", "Data") %>%
